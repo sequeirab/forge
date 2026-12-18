@@ -6,6 +6,7 @@ Usage (from the repository root, after building):
 
 Decks come from ai-lab/decks and are copied into Forge's constructed-deck folder
 (FORGE_DECK_DIR, default ~/.forge/decks/constructed, which is where Forge looks on Linux).
+FORGE_JAR / FORGE_CWD point at a frozen snapshot (see ai-lab/snapshot.sh) so the tree can be rebuilt mid-run.
 Each worker is one JVM playing CHUNK games; the last "Match Result" line of its output is the tally.
 Lookahead profiles print a ROLLOUT-STATS line at exit, recorded in the info column.
 """
@@ -14,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JAR = os.environ.get("FORGE_JAR", os.path.join(ROOT, "forge-gui-desktop", "target", "forge.jar"))
-CWD = os.path.join(ROOT, "forge-gui")
+CWD = os.environ.get("FORGE_CWD", os.path.join(ROOT, "forge-gui"))
 DECK_DIR = os.environ.get("FORGE_DECK_DIR", os.path.expanduser("~/.forge/decks/constructed"))
 DEFAULT_DECKS = ["WAR 12 Samut Tyrant Smasher", "WAR 31 Sorin Vengeful", "WAR 24 Gideon Blackblade"]
 CHUNK = 5

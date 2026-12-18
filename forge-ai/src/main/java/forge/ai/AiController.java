@@ -1302,10 +1302,18 @@ public class AiController {
         // When player != defender, AI should declare blockers for its benefit.
         block.assignBlockersForCombat(combat);
         if (defender == player && !forge.ai.simulation.RolloutAttackPlanner.inRollout() && getBoolProperty(AiProps.EXP_ROLLOUT_BLOCKS)) {
-            forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+            configureRollout();
             forge.ai.simulation.RolloutAttackPlanner.improveBlocks(defender, combat,
                     getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_SAMPLES), getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_MARGIN));
         }
+    }
+
+    /** Copies this profile's rollout settings into the planner before it runs (one planner user per game). */
+    private void configureRollout() {
+        forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+        forge.ai.simulation.RolloutAttackPlanner.horizon = getIntProperty(AiProps.EXP_ROLLOUT_HORIZON);
+        forge.ai.simulation.RolloutAttackPlanner.enumerateMax = getIntProperty(AiProps.EXP_ROLLOUT_ENUMERATE_MAX);
+        forge.ai.simulation.RolloutAttackPlanner.planeswalkerTargets = getBoolProperty(AiProps.EXP_ROLLOUT_PW_TARGETS);
     }
 
     public void declareAttackers(Player attacker, Combat combat) {
@@ -1319,7 +1327,7 @@ public class AiController {
         aiAtk.reinforceWithBanding(combat);
 
         if (!forge.ai.simulation.RolloutAttackPlanner.inRollout() && getBoolProperty(AiProps.EXP_ROLLOUT_ATTACKS)) {
-            forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+            configureRollout();
             forge.ai.simulation.RolloutAttackPlanner.improve(attacker, combat,
                     getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_SAMPLES), getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_MARGIN));
         }
@@ -1421,7 +1429,7 @@ public class AiController {
                 && game.getStack().isEmpty() && !choice.isLandAbility()) {
             List<SpellAbility> candidates = Lists.newArrayList(choice);
             candidates.addAll(collectAlternativePlays(choice, getIntProperty(AiProps.EXP_ROLLOUT_SPELL_ALTERNATIVES)));
-            forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+            configureRollout();
             choice = forge.ai.simulation.RolloutAttackPlanner.improveSpell(player, candidates,
                     getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_SAMPLES), getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_MARGIN));
         }

@@ -33,6 +33,7 @@ public final class RolloutAttackPlanner {
     private static final int MAX_STEPS = 4000;
     private static final int MAX_ATTACK_CANDIDATES = 10;
     private static final int MAX_BLOCK_CANDIDATES = 12;
+    private static final int MAX_PW_CANDIDATES = 6;
 
     public static long decisions, changed, blockDecisions, blockChanged, rollouts, failures, millis;
     private static boolean hooked;
@@ -130,8 +131,52 @@ public final class RolloutAttackPlanner {
                 addCandidate(candidates, m);
             }
         }
-        if (candidates.size() > MAX_ATTACK_CANDIDATES) {
-            candidates = new ArrayList<>(candidates.subList(0, MAX_ATTACK_CANDIDATES));
+        int cap = MAX_ATTACK_CANDIDATES;
+        if (enumerateMax > 0 && possible.size() <= enumerateMax) {
+            // every subset, each attacker keeping the stock plan's target if it had one
+            for (int mask = 0; mask < (1 << possible.size()); mask++) {
+                Map<Card, GameEntity> m = new LinkedHashMap<>();
+                for (int k = 0; k < possible.size(); k++) {
+                    if ((mask & (1 << k)) != 0) {
+                        Card c = possible.get(k);
+                        m.put(c, base.getOrDefault(c, defender));
+                    }
+                }
+                addCandidate(candidates, m);
+            }
+            cap = Math.max(cap, candidates.size());
+        }
+        if (candidates.size() > cap) {
+            candidates = new ArrayList<>(candidates.subList(0, cap));
+        }
+        if (planeswalkerTargets && defender != null) {
+            // per planeswalker: the whole stock plan at it, and each stock attacker redirected to it alone
+            // (with no stock attack: each possible attacker alone at it); added after the cap
+            int added = 0;
+            for (Card pw : defender.getPlaneswalkersInPlay()) {
+                List<Map<Card, GameEntity>> pwPlans = new ArrayList<>();
+                Map<Card, GameEntity> allAt = new LinkedHashMap<>();
+                for (Card c : base.keySet()) {
+                    if (CombatUtil.canAttack(c, pw)) {
+                        allAt.put(c, pw);
+                    }
+                }
+                if (!allAt.isEmpty()) {
+                    pwPlans.add(allAt);
+                }
+                for (Card c : base.isEmpty() ? possible : new ArrayList<>(base.keySet())) {
+                    if (CombatUtil.canAttack(c, pw)) {
+                        Map<Card, GameEntity> m = new LinkedHashMap<>(base);
+                        m.put(c, pw);
+                        pwPlans.add(m);
+                    }
+                }
+                for (Map<Card, GameEntity> m : pwPlans) {
+                    if (added < MAX_PW_CANDIDATES && addCandidate(candidates, m)) {
+                        added++;
+                    }
+                }
+            }
         }
         if (candidates.size() < 2) {
             return;
@@ -174,6 +219,12 @@ public final class RolloutAttackPlanner {
     private static Map<Card, Card> currentBlock;
     /** When true the copies keep the real hidden cards: the planner cheats by seeing the opponent's hand and draws. */
     public static boolean peek;
+    /** Turns each rollout is played forward: 1 = through the end of the next turn. */
+    public static int horizon = 1;
+    /** When at most this many creatures can attack, try every subset of them (0 = off). */
+    public static int enumerateMax;
+    /** Also try sending attackers at the opponent's planeswalkers. */
+    public static boolean planeswalkerTargets;
 
     // ------------------------------------------------------------------ blocks
 
@@ -385,15 +436,17 @@ public final class RolloutAttackPlanner {
         } else {
             ph.simResumePriority();
         }
+        int endTurn = startTurn + Math.max(1, horizon);
+        int maxSteps = MAX_STEPS * Math.max(1, horizon);
         int steps = 0;
-        while (!copy.isGameOver() && steps++ < MAX_STEPS) {
-            if (ph.getTurn() > startTurn + 1
-                    || ph.getTurn() == startTurn + 1 && ph.getPhase() == PhaseType.END_OF_TURN) {
+        while (!copy.isGameOver() && steps++ < maxSteps) {
+            if (ph.getTurn() > endTurn
+                    || ph.getTurn() == endTurn && ph.getPhase() == PhaseType.END_OF_TURN) {
                 break;
             }
             ph.mainLoopStep();
         }
-        if (steps >= MAX_STEPS) {
+        if (steps >= maxSteps) {
             failures++;
             return null;
         }
@@ -446,13 +499,14 @@ public final class RolloutAttackPlanner {
         return best;
     }
 
-    private static void addCandidate(List<Map<Card, GameEntity>> list, Map<Card, GameEntity> m) {
+    private static boolean addCandidate(List<Map<Card, GameEntity>> list, Map<Card, GameEntity> m) {
         for (Map<Card, GameEntity> other : list) {
-            if (other.keySet().equals(m.keySet())) {
-                return;
+            if (other.equals(m)) {
+                return false;
             }
         }
         list.add(m);
+        return true;
     }
 
     private static void addBlockCandidate(List<Map<Card, Card>> list, Map<Card, Card> m) {
@@ -475,26 +529,7 @@ public final class RolloutAttackPlanner {
                 determinize(copy, me, rng);
             }
             force.apply(copier);
-
-            PhaseHandler ph = copy.getPhaseHandler();
-            int startTurn = ph.getTurn();
-            ph.simBeginCurrentPhase();
-            int steps = 0;
-            while (!copy.isGameOver() && steps++ < MAX_STEPS) {
-                if (ph.getTurn() > startTurn + 1
-                        || ph.getTurn() == startTurn + 1 && ph.getPhase() == PhaseType.END_OF_TURN) {
-                    break;
-                }
-                ph.mainLoopStep();
-            }
-            if (steps >= MAX_STEPS) {
-                failures++;
-                return null;
-            }
-            if (copy.isGameOver()) {
-                return (double) (me.hasWon() ? WIN : -WIN);
-            }
-            return (double) new GameStateEvaluator().getScoreForGameState(copy, me).value;
+            return playOut(copy, me, true);
         } catch (Throwable t) {
             failures++;
             return null;

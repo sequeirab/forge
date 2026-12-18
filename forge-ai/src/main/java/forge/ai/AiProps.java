@@ -157,7 +157,13 @@ public enum AiProps {
     EXP_ROLLOUT_BLOCKS("false"),
     EXP_ROLLOUT_PEEK("false"),
     EXP_ROLLOUT_SPELLS("false"),
-    EXP_ROLLOUT_SPELL_ALTERNATIVES("2");
+    EXP_ROLLOUT_SPELL_ALTERNATIVES("2"),
+    // Turns to play each rollout forward: 1 = through the end of the next turn, 2 = one more full turn, ...
+    EXP_ROLLOUT_HORIZON("1"),
+    // Try every subset of possible attackers when at most this many creatures can attack (0 = off).
+    EXP_ROLLOUT_ENUMERATE_MAX("0"),
+    // Also try attack plans aimed at the opponent's planeswalkers.
+    EXP_ROLLOUT_PW_TARGETS("false");
 
 
     private final String strDefaultVal;
