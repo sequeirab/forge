@@ -1314,6 +1314,7 @@ public class AiController {
         forge.ai.simulation.RolloutAttackPlanner.horizon = getIntProperty(AiProps.EXP_ROLLOUT_HORIZON);
         forge.ai.simulation.RolloutAttackPlanner.enumerateMax = getIntProperty(AiProps.EXP_ROLLOUT_ENUMERATE_MAX);
         forge.ai.simulation.RolloutAttackPlanner.planeswalkerTargets = getBoolProperty(AiProps.EXP_ROLLOUT_PW_TARGETS);
+        forge.ai.simulation.RolloutAttackPlanner.lifeWeight = getIntProperty(AiProps.EXP_ROLLOUT_LIFE_WEIGHT);
     }
 
     public void declareAttackers(Player attacker, Combat combat) {

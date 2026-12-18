@@ -225,6 +225,8 @@ public final class RolloutAttackPlanner {
     public static int enumerateMax;
     /** Also try sending attackers at the opponent's planeswalkers. */
     public static boolean planeswalkerTargets;
+    /** Extra score per point of life difference (0 = the stock evaluator alone). */
+    public static int lifeWeight;
 
     // ------------------------------------------------------------------ blocks
 
@@ -453,7 +455,18 @@ public final class RolloutAttackPlanner {
         if (copy.isGameOver()) {
             return (double) (me.hasWon() ? WIN : -WIN);
         }
-        return (double) new GameStateEvaluator().getScoreForGameState(copy, me).value;
+        double score = new GameStateEvaluator().getScoreForGameState(copy, me).value;
+        if (lifeWeight != 0) {
+            // the stock evaluator gives 2 points a life point against ~140 for a 2/2, so short rollouts
+            // undervalue damage; add weight * (my life - average opponent life)
+            int oppLife = 0, opps = 0;
+            for (Player o : me.getOpponents()) {
+                oppLife += o.getLife();
+                opps++;
+            }
+            score += lifeWeight * (me.getLife() - (opps > 0 ? (double) oppLife / opps : 0));
+        }
+        return score;
     }
 
     // ------------------------------------------------------------------ shared search
