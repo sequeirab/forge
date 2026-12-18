@@ -147,9 +147,17 @@ public enum AiProps {
     SIDEBOARDING_CHANCE_ON_WIN("0"),
     SIDEBOARDING_IN_LIMITED_FORMATS("false"),
     SIDEBOARDING_SHARED_TYPE_ONLY("false"),
-    SIDEBOARDING_PLANESWALKER_EQ_CREATURE("false");
+    SIDEBOARDING_PLANESWALKER_EQ_CREATURE("false"),
     // Experimental features, must be promoted or removed after extensive testing and, ideally, defaulting
-    // <-- There are no experimental options here -->
+    // Rollout attacks: try candidate attack plans on game copies, play each forward through the
+    // opponent's next turn with the normal AI on both sides, and keep the plan with the best average outcome.
+    EXP_ROLLOUT_ATTACKS("false"),
+    EXP_ROLLOUT_ATTACK_SAMPLES("4"),
+    EXP_ROLLOUT_ATTACK_MARGIN("0"),
+    EXP_ROLLOUT_BLOCKS("false"),
+    EXP_ROLLOUT_PEEK("false"),
+    EXP_ROLLOUT_SPELLS("false"),
+    EXP_ROLLOUT_SPELL_ALTERNATIVES("2");
 
 
     private final String strDefaultVal;

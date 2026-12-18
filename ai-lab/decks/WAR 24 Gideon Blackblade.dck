@@ -1,0 +1,24 @@
+[metadata]
+Name=WAR 24 Gideon Blackblade
+Title=Gideon Blackblade
+Difficulty=hard
+Description=White weenie with a walker that is also a 4/4. Learn how a planeswalker can be a creature on its own turn.\n-Gideon
+Icon=Gideon, Martial Paragon.jpg
+Profile=Guided_Aggro
+Deck Type=constructed
+[Main]
+3 Gideon Blackblade|WAR
+2 Ajani, Caller of the Pride|FDN
+4 Law-Rune Enforcer|WAR
+4 Savannah Lions|FDN
+4 Pouncing Lynx|WAR
+4 Ajani's Pridemate|WAR
+3 Makeshift Battalion|WAR
+3 Dauntless Veteran|FDN
+2 Sunblade Angel|WAR
+2 Serra Angel|FDN
+3 Gideon's Triumph|WAR
+2 Battlefield Promotion|WAR
+2 Prison Realm|WAR
+22 Plains|WAR
+[Sideboard]

@@ -1180,6 +1180,23 @@ public class PhaseHandler implements java.io.Serializable, IHasForgeLog {
         return false;
     }
 
+    /**
+     * Simulation support: on a copied game whose phase was set with devModeSet, perform the current
+     * phase's turn-based actions (e.g. declare attackers) and hand priority to the active player, so
+     * that mainLoopStep() can carry the copy forward like a normal game.
+     */
+    public final void simBeginCurrentPhase() {
+        setPriority(playerTurn);
+        givePriorityToPlayer = true;
+        onPhaseBegin();
+    }
+
+    /** Simulation support: give priority back to the active player without redoing the phase's turn-based actions. */
+    public final void simResumePriority() {
+        setPriority(playerTurn);
+        givePriorityToPlayer = true;
+    }
+
     public final boolean devAdvanceToPhase(PhaseType targetPhase) {
         return devAdvanceToPhase(targetPhase, null);
     }

@@ -1,0 +1,22 @@
+[metadata]
+Name=WAR 03 Recruit Goblin
+Title=Recruit: Goblin Skirmisher
+Difficulty=easy
+Description=Cheap red creatures and a few burn spells. Learn to respect damage to the face.\n-A Gruul goblin
+Icon=Goblins.jpg
+Profile=Guided_Recruit
+Deck Type=constructed
+[Main]
+4 Grim Initiate|WAR
+4 Goblin Assailant|WAR
+4 Courageous Goblin|FDN
+4 Goblin Boarders|FDN
+4 Raging Kronch|WAR
+3 Goblin Assault Team|WAR
+3 Turret Ogre|WAR
+2 Chainwhip Cyclops|WAR
+4 Jaya's Greeting|WAR
+2 Heartfire|WAR
+2 Samut's Sprint|WAR
+24 Mountain|WAR
+[Sideboard]

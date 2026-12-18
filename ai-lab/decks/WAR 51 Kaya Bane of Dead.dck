@@ -1,0 +1,27 @@
+[metadata]
+Name=WAR 51 Kaya Bane of Dead
+Title=Kaya, Bane of the Dead
+Difficulty=expert
+Description=Orzhov vampires and lifedrain. Every one of her creatures bleeds you. Race the drain or die slowly.
+-Kaya
+Icon=Sorin.jpg
+Profile=Guided_Boss
+Deck Type=constructed
+[Main]
+2 Kaya, Bane of the Dead|WAR
+1 Sorin, Vengeful Bloodlord|WAR
+4 Cruel Celebrant|WAR
+4 Vampire Opportunist|WAR
+4 Sanguine Syphoner|FDN
+3 Marauding Blight-Priest|FDN
+3 Vampire Nighthawk|FDN
+3 Fiendish Panda|FDN
+2 Elenda, Saint of Dusk|FDN
+2 High-Society Hunter|FDN
+3 Despark|WAR
+3 Ob Nixilis's Cruelty|WAR
+2 Prison Realm|WAR
+4 Scoured Barrens|FDN
+10 Swamp|WAR
+10 Plains|WAR
+[Sideboard]

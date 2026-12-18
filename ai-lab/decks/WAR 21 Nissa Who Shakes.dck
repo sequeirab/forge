@@ -1,0 +1,26 @@
+[metadata]
+Name=WAR 21 Nissa Who Shakes
+Title=Nissa, Who Shakes the World
+Difficulty=hard
+Description=Mono-green ramp into giant threats. If Nissa lives two turns, you lose. Learn to pressure walkers immediately.\n-Nissa
+Icon=Nissa, Worldwaker.jpg
+Profile=Guided_Boss
+Deck Type=constructed
+[Main]
+3 Nissa, Who Shakes the World|WAR
+2 Vivien, Champion of the Wilds|WAR
+4 Llanowar Elves|FDN
+4 Paradise Druid|WAR
+3 Evolution Sage|WAR
+3 Bloom Hulk|WAR
+3 Thundering Ceratok|WAR
+2 Wardscale Crocodile|WAR
+2 God-Eternal Rhonas|WAR
+2 Primordial Wurm|WAR
+1 Quilled Greatwurm|FDN
+3 Band Together|WAR
+2 Nissa's Triumph|WAR
+2 Storm the Citadel|WAR
+23 Forest|WAR
+1 Karn's Bastion|WAR
+[Sideboard]

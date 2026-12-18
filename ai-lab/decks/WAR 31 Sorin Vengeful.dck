@@ -1,0 +1,27 @@
+[metadata]
+Name=WAR 31 Sorin Vengeful
+Title=Sorin, Vengeful Bloodlord
+Difficulty=expert
+Description=Orzhov lifelink. Every attack heals him. Learn to race a deck that refuses to die.\n-Sorin
+Icon=Sorin Markov.jpg
+Profile=Guided_Boss
+Deck Type=constructed
+[Main]
+3 Sorin, Vengeful Bloodlord|WAR
+1 Kaya, Bane of the Dead|WAR
+2 Liliana, Dreadhorde General|WAR
+4 Cruel Celebrant|WAR
+4 Vampire Opportunist|WAR
+3 Ajani's Pridemate|WAR
+3 Vampire Nighthawk|FDN
+3 Grateful Apparition|WAR
+2 Elenda, Saint of Dusk|FDN
+2 God-Eternal Oketra|WAR
+3 Despark|WAR
+3 Ob Nixilis's Cruelty|WAR
+2 Prison Realm|WAR
+2 Oath of Kaya|WAR
+4 Scoured Barrens|FDN
+10 Plains|WAR
+9 Swamp|WAR
+[Sideboard]

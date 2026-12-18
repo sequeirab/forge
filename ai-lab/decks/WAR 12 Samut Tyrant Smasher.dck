@@ -1,0 +1,25 @@
+[metadata]
+Name=WAR 12 Samut Tyrant Smasher
+Title=Samut, Tyrant Smasher
+Difficulty=medium
+Description=Gruul haste. Everything attacks the turn it lands. Learn to keep blockers home.\n-Samut
+Icon=Forest Dragon.jpg
+Profile=Default
+Deck Type=constructed
+[Main]
+2 Samut, Tyrant Smasher|WAR
+4 Kronch Wrangler|WAR
+4 Ambush Wolf|FDN
+4 Arlinn's Wolf|WAR
+4 Raging Kronch|WAR
+3 Rubblebelt Rioters|WAR
+3 Eager Trufflesnout|FDN
+2 Gorehorn Raider|FDN
+2 Thundering Ceratok|WAR
+3 Domri's Ambush|WAR
+3 Jaya's Greeting|WAR
+2 Bite Down|FDN
+4 Rugged Highlands|FDN
+10 Forest|WAR
+10 Mountain|WAR
+[Sideboard]

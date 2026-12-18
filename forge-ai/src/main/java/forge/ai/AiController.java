@@ -1295,17 +1295,34 @@ public class AiController {
 
     // declares blockers for given defender in a given combat
     public void declareBlockersFor(Player defender, Combat combat) {
+        if (forge.ai.simulation.RolloutAttackPlanner.applyForcedBlocks(defender, combat)) {
+            return; // inside a rollout copy: the block plan under test was declared
+        }
         AiBlockController block = new AiBlockController(defender, defender != player);
         // When player != defender, AI should declare blockers for its benefit.
         block.assignBlockersForCombat(combat);
+        if (defender == player && !forge.ai.simulation.RolloutAttackPlanner.inRollout() && getBoolProperty(AiProps.EXP_ROLLOUT_BLOCKS)) {
+            forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+            forge.ai.simulation.RolloutAttackPlanner.improveBlocks(defender, combat,
+                    getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_SAMPLES), getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_MARGIN));
+        }
     }
 
     public void declareAttackers(Player attacker, Combat combat) {
+        if (forge.ai.simulation.RolloutAttackPlanner.applyForced(attacker, combat)) {
+            return; // inside a rollout copy: the plan under test was declared
+        }
         // 12/2/10(sol) the decision making here has moved to getAttackers()
         AiAttackController aiAtk = new AiAttackController(attacker);
         lastAttackAggression = aiAtk.declareAttackers(combat);
 
         aiAtk.reinforceWithBanding(combat);
+
+        if (!forge.ai.simulation.RolloutAttackPlanner.inRollout() && getBoolProperty(AiProps.EXP_ROLLOUT_ATTACKS)) {
+            forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+            forge.ai.simulation.RolloutAttackPlanner.improve(attacker, combat,
+                    getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_SAMPLES), getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_MARGIN));
+        }
 
         // Per CR 508.1d, the decision to pay attack costs (e.g. Propaganda)
         // is made at declaration time. Remove attackers the AI can't pay for.
@@ -1349,6 +1366,9 @@ public class AiController {
     }
 
     public List<SpellAbility> chooseSpellAbilityToPlay() {
+        if (forge.ai.simulation.RolloutAttackPlanner.consumeForcedPass(player)) {
+            return null; // inside a rollout copy: the plan under test is to pass here
+        }
         AiCache.clear();
         // Reset cached predicted combat, as it may be stale. It will be
         // re-created if needed and used for any AI logic that needs it.
@@ -1394,7 +1414,51 @@ public class AiController {
             }
         }
 
-        return singleSpellAbilityList(getSpellAbilityToPlay());
+        SpellAbility choice = getSpellAbilityToPlay();
+        if (choice != null && !forge.ai.simulation.RolloutAttackPlanner.inRollout()
+                && getBoolProperty(AiProps.EXP_ROLLOUT_SPELLS)
+                && game.getPhaseHandler().isPlayerTurn(player) && game.getPhaseHandler().getPhase().isMain()
+                && game.getStack().isEmpty() && !choice.isLandAbility()) {
+            List<SpellAbility> candidates = Lists.newArrayList(choice);
+            candidates.addAll(collectAlternativePlays(choice, getIntProperty(AiProps.EXP_ROLLOUT_SPELL_ALTERNATIVES)));
+            forge.ai.simulation.RolloutAttackPlanner.peek = getBoolProperty(AiProps.EXP_ROLLOUT_PEEK);
+            choice = forge.ai.simulation.RolloutAttackPlanner.improveSpell(player, candidates,
+                    getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_SAMPLES), getIntProperty(AiProps.EXP_ROLLOUT_ATTACK_MARGIN));
+        }
+        return singleSpellAbilityList(choice);
+    }
+
+    /** Other plays the heuristics would also accept right now (targets chosen), for the rollout planner. */
+    private List<SpellAbility> collectAlternativePlays(SpellAbility exclude, int max) {
+        List<SpellAbility> out = Lists.newArrayList();
+        if (max <= 0) {
+            return out;
+        }
+        CardCollection cards = ComputerUtilCard.dedupeCards(ComputerUtilAbility.getAvailableCards(game, player));
+        List<SpellAbility> all = ComputerUtilAbility.getSpellAbilities(cards, player);
+        try {
+            all.sort(ComputerUtilAbility.saEvaluator);
+        } catch (IllegalArgumentException ex) {
+            // ordering only affects which alternatives are tried first
+        }
+        for (SpellAbility sa : ComputerUtilAbility.getOriginalAndAltCostAbilities(all, player)) {
+            if (out.size() >= max) {
+                break;
+            }
+            if (sa == exclude || sa.isLandAbility() || sa.getApi() == ApiType.Counter
+                    || sa.getHostCard() == exclude.getHostCard() || sa.isManaAbility()) {
+                continue;
+            }
+            try {
+                sa.setActivatingPlayer(player);
+                if (canPlayAndPayFor(sa) == AiPlayDecision.WillPlay) {
+                    out.add(sa);
+                }
+            } catch (RuntimeException ex) {
+                // a card the heuristics cannot evaluate here is simply not offered
+            }
+        }
+        return out;
     }
 
     private boolean isSafeToHoldLandDropForMain2(Card landToPlay) {
