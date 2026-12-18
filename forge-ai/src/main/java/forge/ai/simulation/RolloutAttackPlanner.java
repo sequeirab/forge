@@ -382,7 +382,8 @@ public final class RolloutAttackPlanner {
             }
             System.out.println(sb);
         }
-        if (best != 0 && valid[0] && mean[best] <= mean[0] + margin) {
+        // keep the stock choice when it could not be evaluated or nothing beats it by the margin
+        if (best != 0 && (!valid[0] || mean[best] <= mean[0] + margin)) {
             best = 0;
         }
         spellDecisions++;
@@ -416,12 +417,18 @@ public final class RolloutAttackPlanner {
                 }
                 if (sim.simulateSpellAbility(sa).value == Integer.MIN_VALUE) {
                     failures++;
+                    if (Boolean.getBoolean("rollout.debug")) {
+                        System.out.println("ROLLOUT-FAIL simulate " + sa);
+                    }
                     return null;
                 }
             }
             return playOut(copy, me, false);
         } catch (Throwable t) {
             failures++;
+            if (Boolean.getBoolean("rollout.debug")) {
+                System.out.println("ROLLOUT-FAIL " + t);
+            }
             return null;
         } finally {
             FORCED_PASS.remove();
@@ -450,6 +457,9 @@ public final class RolloutAttackPlanner {
         }
         if (steps >= maxSteps) {
             failures++;
+            if (Boolean.getBoolean("rollout.debug")) {
+                System.out.println("ROLLOUT-FAIL step limit");
+            }
             return null;
         }
         if (copy.isGameOver()) {
@@ -506,7 +516,8 @@ public final class RolloutAttackPlanner {
             }
             System.out.println(sb);
         }
-        if (best != 0 && valid[0] && mean[best] <= mean[0] + margin) {
+        // keep the stock choice when it could not be evaluated or nothing beats it by the margin
+        if (best != 0 && (!valid[0] || mean[best] <= mean[0] + margin)) {
             best = 0;
         }
         return best;
@@ -545,6 +556,9 @@ public final class RolloutAttackPlanner {
             return playOut(copy, me, true);
         } catch (Throwable t) {
             failures++;
+            if (Boolean.getBoolean("rollout.debug")) {
+                System.out.println("ROLLOUT-FAIL " + t);
+            }
             return null;
         } finally {
             FORCED_ATTACK.remove();
