@@ -169,7 +169,10 @@ public enum AiProps {
     // Spell lookahead may also compare other abilities of the same permanent (planeswalker loyalty abilities).
     EXP_ROLLOUT_SPELL_SAME_CARD("false"),
     // Cheat: smooth this AI's mana on every shuffle even when the game rule for AI cheats is off.
-    EXP_CHEAT_SHUFFLE_ALWAYS("false");
+    EXP_CHEAT_SHUFFLE_ALWAYS("false"),
+    // Weakening dials for low difficulty levels: percent chance to skip a wanted non-land play / a planned attack.
+    EXP_BLUNDER_PLAY_CHANCE("0"),
+    EXP_BLUNDER_ATTACK_CHANCE("0");
 
 
     private final String strDefaultVal;

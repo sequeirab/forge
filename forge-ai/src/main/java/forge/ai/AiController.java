@@ -1327,6 +1327,12 @@ public class AiController {
 
         aiAtk.reinforceWithBanding(combat);
 
+        // EXP_BLUNDER_ATTACK_CHANCE: a weaker (beginner) opponent sometimes holds back an attack it planned
+        int blunderAttack = getIntProperty(AiProps.EXP_BLUNDER_ATTACK_CHANCE);
+        if (blunderAttack > 0 && !combat.getAttackers().isEmpty() && MyRandom.percentTrue(blunderAttack)) {
+            combat.clearAttackers();
+        }
+
         if (!forge.ai.simulation.RolloutAttackPlanner.inRollout() && getBoolProperty(AiProps.EXP_ROLLOUT_ATTACKS)) {
             configureRollout();
             forge.ai.simulation.RolloutAttackPlanner.improve(attacker, combat,
@@ -1424,6 +1430,11 @@ public class AiController {
         }
 
         SpellAbility choice = getSpellAbilityToPlay();
+        // EXP_BLUNDER_PLAY_CHANCE: a weaker (beginner) opponent sometimes skips a non-land play it wanted to make
+        int blunderPlay = getIntProperty(AiProps.EXP_BLUNDER_PLAY_CHANCE);
+        if (blunderPlay > 0 && choice != null && !choice.isLandAbility() && MyRandom.percentTrue(blunderPlay)) {
+            choice = null;
+        }
         if (choice != null && !forge.ai.simulation.RolloutAttackPlanner.inRollout()
                 && getBoolProperty(AiProps.EXP_ROLLOUT_SPELLS)
                 && game.getPhaseHandler().isPlayerTurn(player) && game.getPhaseHandler().getPhase().isMain()
