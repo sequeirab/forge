@@ -3,7 +3,7 @@ Name=M11 Beginner Control
 Description=Counter, bounce and freeze the early threats; ramp (Intermediate/Amateur: green mana) into big finishers and steal the opponent's best creature with Mind Control.
 [Main]
 2 Mana Leak|M11
-3 Cancel|M11
+1 Cancel|M11
 2 Negate|M11
 3 Unsummon|M11
 1 Ice Cage|M11
@@ -18,4 +18,5 @@ Description=Counter, bounce and freeze the early threats; ramp (Intermediate/Ama
 2 Maritime Guard|M11
 2 Armored Cancrix|M11
 2 Diminish|M11
+2 Alluring Siren|M11
 24 Island|M11

@@ -10,10 +10,10 @@ Lands: 22 | 23 | 23
 4 Barony Vampire
 3 Bloodthrone Vampire
 3 Viscera Seer
-3 Bog Raiders
+4 Bog Raiders
 3 Nether Horror
 2 Nightwing Shade
-2 Doom Blade
+1 Doom Blade
 2 Assassinate
 3 Unholy Strength
 2 Sign in Blood

@@ -29,7 +29,6 @@ Lands: 24 | 23 | 23
 3 Chandra's Spitfire
 3 Prodigal Pyromancer
 2 Fire Servant
-2 Preordain
 3 Aether Adept
 3 Azure Drake
 3 Fiery Hellhound
@@ -38,6 +37,7 @@ Lands: 24 | 23 | 23
 2 Lava Axe
 2 Vulshok Berserker
 2 Canyon Minotaur
+2 Ember Hauler
 
 [Intermediate]
 4 Lightning Bolt
@@ -50,9 +50,9 @@ Lands: 24 | 23 | 23
 2 Preordain
 2 Mana Leak
 3 Aether Adept
-2 Azure Drake
-2 Jace's Ingenuity
 1 Ancient Hellkite
 1 Magma Phoenix
 3 Fiery Hellhound
 1 Chandra Nalaar *
+2 Lava Axe
+2 Vulshok Berserker

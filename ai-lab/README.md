@@ -156,6 +156,14 @@ pair like WU, `pairs` to cycle through all ten, or `auto`), `boosters=N` (build 
 These ratings use the stock AI on both sides. In the game each level also gets its own AI, so the gaps add up.
 Re-check the combined steps (deck + AI) with real head-to-heads once the line-ups are final.
 
+## M11 archetype decks
+
+`ai-lab/archetypes/M11/` holds 10 archetype templates (a plan, a signature card, and a card list for Beginner,
+Amateur and Intermediate); `python3 ai-lab/build_archetype_decks.py` checks the level rules and writes the 30
+decks to `ai-lab/npc-decks/M11-archetypes/`. Against the M11 intro packs (stock AI on both sides) the levels
+average 49% / 62% / 69%. See `ai-lab/archetypes/M11/README.md` for the deck anatomy, rules and ratings. These
+replace the earlier generated decks in `ai-lab/npc-decks/M11/` as the recommended NPC decks.
+
 ## How the lookahead works
 
 `forge-ai/src/main/java/forge/ai/simulation/RolloutAttackPlanner.java`, switched on by profile properties

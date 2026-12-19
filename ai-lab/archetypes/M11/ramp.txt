@@ -9,7 +9,7 @@ Lands: 25 | 24 | 24
 3 Llanowar Elves
 3 Sylvan Ranger
 3 Cultivate
-4 Spined Wurm
+2 Spined Wurm
 3 Yavimaya Wurm
 3 Garruk's Companion
 4 Runeclaw Bear
@@ -19,7 +19,7 @@ Lands: 25 | 24 | 24
 2 Duskdale Wurm
 1 Plummet
 1 Protean Hydra *
-1 Wall of Vines
+3 Wall of Vines
 1 Fog
 
 [Amateur]
@@ -32,13 +32,13 @@ Lands: 25 | 24 | 24
 2 Duskdale Wurm
 2 Garruk's Packleader
 2 Earth Servant
-3 Lightning Bolt
-2 Chandra's Outrage
+2 Lightning Bolt
+1 Chandra's Outrage
 2 Fireball
 2 Cudgel Troll
 1 Overwhelming Stampede
 1 Protean Hydra *
-1 Runeclaw Bear
+3 Runeclaw Bear
 
 [Intermediate]
 4 Llanowar Elves
@@ -50,10 +50,10 @@ Lands: 25 | 24 | 24
 3 Garruk's Packleader
 2 Yavimaya Wurm
 2 Duskdale Wurm
-2 Spined Wurm
+1 Spined Wurm
 3 Lightning Bolt
 3 Chandra's Outrage
 2 Fireball
 1 Overwhelming Stampede
 1 Inferno Titan *
-1 Runeclaw Bear
+2 Runeclaw Bear

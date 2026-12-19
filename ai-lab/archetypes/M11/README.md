@@ -68,24 +68,37 @@ Lands: 23 | 22 | 23          (basic lands, split by the spells' colored mana sym
 1 Vengeful Archon *          (* = signature card)
 ```
 
-## First rating (stock AI on both sides, 40 games per deck vs the 5 M11 intro packs)
+## Ratings (stock AI on both sides, 80 games per deck vs the 5 M11 intro packs)
 
-`ai-lab/result_decks_M11_archetypes.csv`, per deck ±15%:
+`ai-lab/result_decks_M11_archetypes.csv`; each deck ±10%, each level average ±3%.
 
 | Archetype | Beginner | Amateur | Intermediate |
 |---|---|---|---|
-| Skies | 80% | 75% | 80% |
-| Control | 85% | 57% | 78% |
-| Lifegain | 60% | 68% | 68% |
-| Ramp Stompy | 60% | 57% | 72% |
-| Grave Robbers | 60% | 52% | 57% |
-| Aura Voltron | 57% | 52% | 52% |
-| Vampire Horde | 50% | 57% | 65% |
-| Spellslinger Burn | 48% | 38% | 62% |
-| Goblin Rush | 35% | 52% | 72% |
-| Mill | 15% | 20% | 22% |
-| **Level average** | **55%** | **53%** | **63%** |
+| Aura Voltron | 55% | 64% | 71% |
+| Control | 46% | 61% | 70% |
+| Evasion Tempo | 40% | 69% | 68% |
+| Goblin Rush | 54% | 57% | 72% |
+| Grave Robbers | 50% | 56% | 57% |
+| Lifegain | 51% | 61% | 68% |
+| Ramp Stompy | 57% | 62% | 78% |
+| Skies | 52% | 61% | 75% |
+| Spellslinger Burn | 38% | 65% | 59% |
+| Vampire Horde | 50% | 59% | 74% |
+| **Level average** | **49%** | **62%** | **69%** |
 
-Not tuned yet: Beginner is not weaker than Amateur (Beginner Control and Skies are too strong), and
-Mill loses at every level. Forge's AI plays Mill correctly (it always mills the opponent), but M11 has
-too little mill for a 60-card deck: about 25 cards milled by turn 17 while aggressive decks win on damage.
+Targets were Beginner 40-50%, Amateur 55-60%, Intermediate 65-70%. The intro packs score about 56% in
+the same test, so Beginner decks are a bit below an intro pack and Intermediate clearly above.
+
+How the levels got there (four rating rounds):
+- Mill was dropped: Forge's AI plays it correctly, but M11 has too little mill for 60 cards (15-22% at
+  every level). Evasion Tempo (U, then U-B) took its slots.
+- Beginner: mono-color mana is very consistent, so Beginner decks run 23-25 lands, at most 1-2 copies
+  of the premium commons, and no efficient uncommons in the strongest archetypes.
+- The set's draft rankings barely predict deck strength here (correlation -0.2): speed and how easily
+  Forge's AI pilots a plan matter more. Slow, grindy lists (Grave Robbers) needed cheaper creatures;
+  aura-heavy Voltron needed sturdier threats.
+
+Open points: Grave Robbers barely climbs from Amateur to Intermediate (56% -> 57%), Spellslinger Burn's
+Intermediate list rates below its Amateur list (59% vs 65%), and Intermediate Ramp is high (78%). These
+are within the ±10% per-deck noise of their level, but worth watching. These ratings use the stock AI on
+both sides; in the game each level also has its own AI.

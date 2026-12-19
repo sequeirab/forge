@@ -27,15 +27,16 @@ Lands: 25 | 24 | 24
 2 Acidic Slime
 3 Giant Spider
 4 Cudgel Troll
-3 Spined Wurm
-2 Garruk's Packleader
+1 Spined Wurm
+1 Garruk's Packleader
 4 Doom Blade
-1 Quag Sickness
-3 Liliana's Specter
-2 Nature's Spiral
+4 Liliana's Specter
 2 Disentomb
 1 Royal Assassin
 1 Mitotic Slime *
+2 Assassinate
+1 Nightwing Shade
+2 Child of Night
 
 [Intermediate]
 4 Gravedigger
@@ -51,5 +52,5 @@ Lands: 25 | 24 | 24
 2 Nature's Spiral
 1 Quag Sickness
 1 Grave Titan *
-2 Spined Wurm
-2 Nightwing Shade
+2 Howling Banshee
+2 Child of Night

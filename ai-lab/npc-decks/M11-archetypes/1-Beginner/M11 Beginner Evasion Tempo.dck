@@ -2,9 +2,9 @@
 Name=M11 Beginner Evasion Tempo
 Description=Evasive pressure. Small creatures the opponent can't block (islandwalk, swampwalk, fliers, Merfolk Sovereign) chip away while bounce, counters, removal and discard keep the opponent off balance; Scroll Thief and card draw refill the hand.
 [Main]
-4 Merfolk Spy|M11
-4 Scroll Thief|M11
-3 Maritime Guard|M11
+2 Merfolk Spy|M11
+3 Scroll Thief|M11
+4 Maritime Guard|M11
 3 Aether Adept|M11
 3 Augury Owl|M11
 2 Cloud Elemental|M11
@@ -16,4 +16,5 @@ Description=Evasive pressure. Small creatures the opponent can't block (islandwa
 1 Ice Cage|M11
 1 Merfolk Sovereign|M11
 2 Armored Cancrix|M11
+2 Diminish|M11
 25 Island|M11

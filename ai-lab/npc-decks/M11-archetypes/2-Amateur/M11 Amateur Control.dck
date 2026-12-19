@@ -5,10 +5,10 @@ Description=Counter, bounce and freeze the early threats; ramp (Intermediate/Ama
 2 Llanowar Elves|M11
 3 Cultivate|M11
 2 Sylvan Ranger|M11
-4 Mana Leak|M11
+3 Mana Leak|M11
 2 Cancel|M11
 3 Ice Cage|M11
-2 Mind Control|M11
+1 Mind Control|M11
 2 Jace's Ingenuity|M11
 3 Aether Adept|M11
 3 Giant Spider|M11
@@ -18,5 +18,6 @@ Description=Counter, bounce and freeze the early threats; ramp (Intermediate/Ama
 1 Stormtide Leviathan|M11
 1 Foresee|M11
 1 Conundrum Sphinx|M11
-9 Forest|M11
-16 Island|M11
+2 Runeclaw Bear|M11
+10 Forest|M11
+15 Island|M11

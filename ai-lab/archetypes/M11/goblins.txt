@@ -8,33 +8,34 @@ Lands: 24 | 22 | 22
 [Beginner]
 4 Goblin Piker
 4 Goblin Balloon Brigade
-3 Goblin Tunneler
+4 Goblin Tunneler
 2 Bloodcrazed Goblin
 2 Ember Hauler
 3 Arc Runner
 3 Vulshok Berserker
 2 Canyon Minotaur
 3 Thunder Strike
-2 Lightning Bolt
 2 Volcanic Strength
 2 Lava Axe
 1 Fling
 1 Goblin Chieftain *
 2 Fiery Hellhound
+1 Incite
 
 [Amateur]
 4 Goblin Piker
 4 Goblin Balloon Brigade
-3 Bloodcrazed Goblin
+4 Bloodcrazed Goblin
 3 Ember Hauler
 3 Elite Vanguard
 3 Stormfront Pegasus
 3 Inspired Charge
-3 Lightning Bolt
+2 Lightning Bolt
 3 Chandra's Outrage
-3 Pacifism
+2 Pacifism
 4 Goblin Tunneler
 2 Goblin Chieftain *
+1 Thunder Strike
 
 [Intermediate]
 4 Goblin Piker

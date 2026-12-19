@@ -25,10 +25,10 @@ Lands: 23 | 24 | 24
 4 Ajani's Pridemate
 4 Child of Night
 3 Tireless Missionaries
-3 Goldenglow Moth
+4 Goldenglow Moth
 3 Blood Tithe
-2 Doom Blade
-3 Pacifism
+1 Doom Blade
+2 Pacifism
 3 Wild Griffin
 2 Serra Angel
 2 Gravedigger
@@ -36,7 +36,7 @@ Lands: 23 | 24 | 24
 2 Stormfront Pegasus
 1 Sign in Blood
 1 Serra Ascendant *
-1 Ajani's Mantra
+2 Ajani's Mantra
 
 [Intermediate]
 4 Ajani's Pridemate
