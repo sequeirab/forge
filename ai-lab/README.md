@@ -91,9 +91,9 @@ decks would add on top of these AI steps.
 | ⭐⭐⭐ Intermediate | `RolloutBoth`: lookahead on attacks + blocks | 61% ±6% vs Amateur (240 games) | +80 |
 | ⭐⭐⭐⭐ Advanced | `RolloutAll`: lookahead on attacks + blocks + main-phase spells | 62% ±9% vs Intermediate | +85 |
 | ⭐⭐⭐⭐⭐ Expert | `LadderExpert75`: RolloutAll + mana-smoothed shuffle on 75% of shuffles (cheat) | 69% ±8% vs Advanced | +140 |
-| 💀 Champion | `BossShuffle` (RolloutAll + full mana smoothing) + **8-card opening hand** (game setting) | 65% ±9% vs full-smoothing Expert | +110 |
+| 💀 Champion | `BossShuffle` (RolloutAll + full mana smoothing) + **8-card opening hand** (game setting) | 72% ±8% vs Expert (65% ±9% vs a full-smoothing Expert) | +165 |
 
-Roughly 600 Elo from Beginner to Champion, in even steps. Against `Default` the levels score about
+Roughly 650 Elo from Beginner to Champion, in fairly even steps. Against `Default` the levels score about
 25%, 50%, 61%, 65%, ~75% and ~87-91%.
 
 Dials tried for the top two steps:
@@ -102,8 +102,7 @@ Dials tried for the top two steps:
 - **Extra life does not separate equals.** BossShuffle at 25 life beats Default 91% ±5%, but beats BossShuffle
   at 20 life only 52% ±9%. An extra opening card does separate them: 65% ±9%. Against Default, +1 card,
   +5 life and +10 life are all about the same (87%, 91%, 88%).
-- The Champion step was measured against the full-smoothing Expert. Against `LadderExpert75` it should be a
-  little larger.
+- Every step is inside the 60-75% target (`result_cloud_Ladder_ChampionHand8_vs_Expert75.csv` for the last one).
 
 How to set them up in the game: the profiles are AI-profile names. The Champion's extra card is
 `RegisteredPlayer.setStartingHand(8)` (this also raises its maximum hand size to 8). Starting life is
