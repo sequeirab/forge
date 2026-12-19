@@ -41,7 +41,7 @@ def run(job):
     deck, test_seat, n = job
     profs = [TEST, REF] if test_seat == 1 else [REF, TEST]
     cmd = ["java", "-Djava.awt.headless=true", *jflags, "-Xmx3g", "-jar", JAR, "sim",
-           "-d", deck + ".dck", deck + ".dck", "-a", *profs, "-n", str(n), "-q"]
+           "-d", deck + ".dck", deck + ".dck", "-a", *profs, "-n", str(n), "-c", "1800", "-q"]  # -c: sim stops a game after 120 s by default and scores it a draw
     t = time.time()
     try:
         p = subprocess.run(cmd, cwd=CWD, capture_output=True, text=True, timeout=3600)

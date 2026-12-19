@@ -2186,7 +2186,10 @@ public class AiController {
      * @return an array of {@link forge.game.card.Card} objects.
      */
     public CardCollectionView cheatShuffle(CardCollectionView in) {
-        if (in.size() < 20 || !getBoolProperty(AiProps.CHEAT_WITH_MANA_ON_SHUFFLE) || !getGame().getRules().isAllowCheatShuffle()) {
+        // EXP_CHEAT_SHUFFLE_ALWAYS: a boss-level cheat that smooths this AI's mana even when the game's cheat rule is off
+        boolean cheat = getBoolProperty(AiProps.EXP_CHEAT_SHUFFLE_ALWAYS)
+                || getBoolProperty(AiProps.CHEAT_WITH_MANA_ON_SHUFFLE) && getGame().getRules().isAllowCheatShuffle();
+        if (in.size() < 20 || !cheat) {
             return in;
         }
 

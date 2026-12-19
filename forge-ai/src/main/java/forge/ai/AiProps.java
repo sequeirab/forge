@@ -165,7 +165,9 @@ public enum AiProps {
     // Also try attack plans aimed at the opponent's planeswalkers.
     EXP_ROLLOUT_PW_TARGETS("false"),
     // Extra rollout score per point of life difference (the stock evaluator gives 2 a point).
-    EXP_ROLLOUT_LIFE_WEIGHT("0");
+    EXP_ROLLOUT_LIFE_WEIGHT("0"),
+    // Cheat: smooth this AI's mana on every shuffle even when the game rule for AI cheats is off.
+    EXP_CHEAT_SHUFFLE_ALWAYS("false");
 
 
     private final String strDefaultVal;
