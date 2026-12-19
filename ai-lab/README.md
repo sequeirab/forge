@@ -12,7 +12,70 @@ Grinding auto-play keeps using the stock AI (fast); this work is about the stron
 - **Lookahead attacks (`Rollout` profile): 143-97 = 60% ±6% vs Default** over 240 seat-balanced games
   on Samut / Sorin / Gideon (`result_rollout_attacks_local.csv`). 38% of attack decisions changed, about 4 s per
   decision with 10 JVMs in parallel.
-- Blocks, spells and peek profiles below are built and smoke-tested, **not yet measured** (the local run was cut off).
+- Blocks, spells and peek profiles were measured in the cloud: see Cloud results below.
+
+## Cloud results (Linux, 4 vCPU Xeon 2.3 GHz, 2026-12-19)
+
+All runs: mirror matches vs `Default` on Samut / Sorin / Gideon, seats swapped every other 5-game job, no
+undecided games. Win % is with a 95% margin. ms/decision is the planner's own time per decision during the
+run. 4-6 JVMs shared 4 cores, so it is only roughly comparable between rows. Timed on a quiet machine
+(3 JVMs on 4 cores): **RolloutAll 2.6 s, BossShuffle 1.9 s per decision, about 18 decisions a game**
+(roughly 40 s of thinking per game).
+
+**Bottom line: 80% was not reached by fair play.** The best fair profile, `RolloutAll` (attack, block and
+spell lookahead), wins **65% ±6%** (fresh 240-game confirmation). Pooled over all 840 games of the
+equivalent spell-lookahead profiles it wins 66% ±3%. Adding a mana-smoothing cheat (`BossShuffle`) gives
+**78% ±5%** (fresh 240) / 77% ±4% (pooled 360), at the 80% target's margin. Without lookahead the same
+base wins 48% ±6%, so the lookahead is worth about +17 points.
+
+| Profile | Games | Win % | ms/dec | What changed |
+|---|---|---|---|---|
+| CtlEnumBase | 240 | 48% ±6% | - | control: no lookahead, enum-default base that the Rollout* profiles sit on |
+| RolloutBlock | 60 | 57% ±13% | 5357 | blocks only |
+| RolloutBoth | 240 | 61% ±6% | 3649 | attacks + blocks (same as the local attacks-only 60%) |
+| RolloutPeek | 120 | 61% ±9% | 3779 | RolloutBoth + peek cheat: no gain |
+| RolloutAll_prefix | 120 | 59% ±9% | 2406 | + spells, before the fix below |
+| *screens: RolloutBoth plus one change* | | | | |
+| ScrSamp8 | 120 | 53% ±9% | 8805 | 8 samples instead of 4 |
+| ScrEnum4 | 120 | 57% ±9% | 4548 | every attacker subset when ≤4 can attack |
+| ScrHor2 | 120 | 58% ±9% | 4812 | horizon two full turns |
+| ScrPW | 120 | 63% ±9% | 3909 | planeswalkers as attack targets |
+| ScrLife20 | 120 | 65% ±9% | 3049 | life-difference weight 20 |
+| CmbLife40 | 120 | 53% ±9% | 2922 | life-difference weight 40 |
+| ScrDBase | 120 | 52% ±9% | 3074 | same lookahead on a `Default.ai` base |
+| *spell lookahead, with the fix* | | | | |
+| RolloutAllFix | 120 | 70% ±8% | 2430 | RolloutAll after "keep the stock play when it cannot be simulated" |
+| **RolloutAll_confirm** | **240** | **65% ±6%** | 2943 | **fresh confirmation of RolloutAll** |
+| AllAlt4 | 120 | 57% ±9% | 3258 | 4 spell alternatives instead of 2 |
+| CmbAllLife20 | 120 | 66% ±8% | 2969 | + life weight 20 |
+| AllPW | 120 | 68% ±8% | 3792 | + planeswalker attack targets |
+| AllPW_b / AllPW_c | 120 / 120 | 71% / 57% | 3005 / 2114 | two fresh repeats of AllPW: 64% ±6% together |
+| *cheats* | | | | |
+| BossShuffle | 120 | 74% ±8% | 2685 | RolloutAll + `EXP_CHEAT_SHUFFLE_ALWAYS` (mana-smoothed library) |
+| **BossShuffle_confirm** | **240** | **78% ±5%** | 4140 | **fresh confirmation** |
+
+What helped:
+- The lookahead itself: +13 points for attacks+blocks, +17 with spells (48% → 61% → 65%).
+- Fixing the spell planner: before, when the stock play could not be simulated (about 3% of rollouts, e.g. a
+  "+1/+1 counter then fight" card), it always switched to another play. Keeping the stock play there moved
+  RolloutAll from 59% to 65-70%.
+- The mana-smoothing cheat: about +12 points on top of RolloutAll (65% → 78%). This is Forge's existing
+  `cheatShuffle` (two lands in the opening seven, a steady land curve). The new property applies it to one
+  profile even when the game's AI-cheat rule is off. In a Duel Links-style game it is a "boss skill", not
+  better play.
+
+What did not help (no change beyond noise, several point estimates lower): 8 samples, attacker-subset
+enumeration, a two-turn horizon, planeswalker targets (63% and 68% in screens, 64% in the fresh repeat), life
+weights 20/40, 4 spell alternatives, peeking at hidden cards, a `Default.ai` base. The one-step lookahead
+seems saturated: once the stock AI's own choice is compared with nearby alternatives against an exact model
+of the opponent (peek shows hidden information is not the limit), extra width, depth or samples don't change the result.
+
+Noise warning: 120-game screens are ±9%. The two identical AllPW repeats landed 71% and 57%, and RolloutAll's
+70% screen confirmed at 65%. Treat single screens as "large effect or not", and confirm with fresh games.
+
+Ideas not tried: lookahead for instant-speed plays and targets (the spell planner only runs in its own main phase
+with an empty stack, and never varies a spell's targets); using the improved policy inside the rollouts (2-level
+search, much slower); for the boss tier, other dials (extra opening card, life) on top of BossShuffle.
 
 ## How the lookahead works
 
