@@ -1454,8 +1454,11 @@ public class AiController {
             if (out.size() >= max) {
                 break;
             }
-            if (sa == exclude || sa.isLandAbility() || sa.getApi() == ApiType.Counter
-                    || sa.getHostCard() == exclude.getHostCard() || sa.isManaAbility()) {
+            // other abilities of the same permanent (e.g. a planeswalker's other loyalty ability) only with
+            // EXP_ROLLOUT_SPELL_SAME_CARD; the same card cast another way never
+            boolean sameCard = sa.getHostCard() == exclude.getHostCard();
+            if (sa == exclude || sa.isLandAbility() || sa.getApi() == ApiType.Counter || sa.isManaAbility()
+                    || sameCard && (sa.isSpell() || exclude.isSpell() || !getBoolProperty(AiProps.EXP_ROLLOUT_SPELL_SAME_CARD))) {
                 continue;
             }
             try {

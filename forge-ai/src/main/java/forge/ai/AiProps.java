@@ -166,6 +166,8 @@ public enum AiProps {
     EXP_ROLLOUT_PW_TARGETS("false"),
     // Extra rollout score per point of life difference (the stock evaluator gives 2 a point).
     EXP_ROLLOUT_LIFE_WEIGHT("0"),
+    // Spell lookahead may also compare other abilities of the same permanent (planeswalker loyalty abilities).
+    EXP_ROLLOUT_SPELL_SAME_CARD("false"),
     // Cheat: smooth this AI's mana on every shuffle even when the game rule for AI cheats is off.
     EXP_CHEAT_SHUFFLE_ALWAYS("false");
 
