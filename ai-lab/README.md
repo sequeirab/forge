@@ -77,6 +77,44 @@ Ideas not tried: lookahead for instant-speed plays and targets (the spell planne
 with an empty stack, and never varies a spell's targets); using the improved policy inside the rollouts (2-level
 search, much slower); for the boss tier, other dials (extra opening card, life) on top of BossShuffle.
 
+## Difficulty ladder (cloud, 2026-12-20)
+
+Six levels, each tested **head-to-head against the level below** (mirror decks, seats swapped, 120 games
+unless noted). Target: each step wins 60-75%. Luck caps card-game win rates, so 100% is not a goal.
+Deck quality, the table's other axis, is not tested here because every match is a mirror. Better
+decks would add on top of these AI steps.
+
+| Level | Setup | Step result | ≈ Elo vs level below |
+|---|---|---|---|
+| ⭐ Beginner | `LadderBeginner`: Default + 30% chance to skip a wanted non-land play, 30% chance to skip a planned attack | Default beats it 75% ±8% | -190 |
+| ⭐⭐ Amateur | `Default` (stock Forge AI) | (reference) | 0 |
+| ⭐⭐⭐ Intermediate | `RolloutBoth`: lookahead on attacks + blocks | 61% ±6% vs Amateur (240 games) | +80 |
+| ⭐⭐⭐⭐ Advanced | `RolloutAll`: lookahead on attacks + blocks + main-phase spells | 62% ±9% vs Intermediate | +85 |
+| ⭐⭐⭐⭐⭐ Expert | `LadderExpert75`: RolloutAll + mana-smoothed shuffle on 75% of shuffles (cheat) | 69% ±8% vs Advanced | +140 |
+| 💀 Champion | `BossShuffle` (RolloutAll + full mana smoothing) + **8-card opening hand** (game setting) | 65% ±9% vs full-smoothing Expert | +110 |
+
+Roughly 600 Elo from Beginner to Champion, in even steps. Against `Default` the levels score about
+25%, 50%, 61%, 65%, ~75% and ~87-91%.
+
+Dials tried for the top two steps:
+- Full mana smoothing beats Advanced 78% ±7% (a bit above the band); smoothing half the shuffles gives only
+  52% ±9%; 75% of shuffles gives 69% ±8%.
+- **Extra life does not separate equals.** BossShuffle at 25 life beats Default 91% ±5%, but beats BossShuffle
+  at 20 life only 52% ±9%. An extra opening card does separate them: 65% ±9%. Against Default, +1 card,
+  +5 life and +10 life are all about the same (87%, 91%, 88%).
+- The Champion step was measured against the full-smoothing Expert. Against `LadderExpert75` it should be a
+  little larger.
+
+How to set them up in the game: the profiles are AI-profile names. The Champion's extra card is
+`RegisteredPlayer.setStartingHand(8)` (this also raises its maximum hand size to 8). Starting life is
+`setStartingLife`. In A/B tests: `sim -life L1 L2 -hand H1 H2` per player, or `ab_test.py --boss-life N --boss-hand N`
+for the profile under test. New off-by-default properties: `EXP_BLUNDER_PLAY_CHANCE`, `EXP_BLUNDER_ATTACK_CHANCE`
+(weakening, in percent; no random draw is taken when 0) and `EXP_CHEAT_SHUFFLE_CHANCE` (percent of shuffles
+smoothed when `EXP_CHEAT_SHUFFLE_ALWAYS` is on).
+
+Head-to-head files: `result_cloud_LadderBeginner_vs_Default*.csv`, `result_cloud_Ladder_*.csv`; boss screens vs
+Default: `result_cloud_BossShuffle_{life25,hand8,life30}.csv`.
+
 ## How the lookahead works
 
 `forge-ai/src/main/java/forge/ai/simulation/RolloutAttackPlanner.java`, switched on by profile properties

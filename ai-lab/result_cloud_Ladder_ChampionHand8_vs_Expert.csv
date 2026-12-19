@@ -1,0 +1,25 @@
+deck,test_seat,test_wins,ref_wins,avg_turn,secs,info
+WAR 12 Samut Tyrant Smasher,1,4,1,9.4,370.1235444545746,decisions=51 changed=21 blockDecisions=10 blockChanged=6 spellDecisions=98 spellChanged=24 rollouts=1852 failures=16 ms=342143
+WAR 12 Samut Tyrant Smasher,2,4,1,9.8,336.12776947021484,decisions=56 changed=19 blockDecisions=6 blockChanged=3 spellDecisions=90 spellChanged=11 rollouts=1756 failures=36 ms=308665
+WAR 12 Samut Tyrant Smasher,1,3,2,12.0,515.1408503055573,decisions=65 changed=26 blockDecisions=25 blockChanged=14 spellDecisions=118 spellChanged=29 rollouts=2528 failures=0 ms=481884
+WAR 12 Samut Tyrant Smasher,2,2,3,9.4,412.3245117664337,decisions=53 changed=18 blockDecisions=13 blockChanged=6 spellDecisions=100 spellChanged=30 rollouts=2028 failures=64 ms=384796
+WAR 12 Samut Tyrant Smasher,1,2,3,8.4,240.89227414131165,decisions=37 changed=9 blockDecisions=6 blockChanged=1 spellDecisions=72 spellChanged=11 rollouts=1344 failures=24 ms=221813
+WAR 12 Samut Tyrant Smasher,2,3,2,9.2,383.96839785575867,decisions=55 changed=16 blockDecisions=10 blockChanged=4 spellDecisions=87 spellChanged=17 rollouts=1888 failures=0 ms=363014
+WAR 12 Samut Tyrant Smasher,1,3,2,11.0,366.5334904193878,decisions=56 changed=17 blockDecisions=14 blockChanged=7 spellDecisions=103 spellChanged=25 rollouts=2048 failures=8 ms=345525
+WAR 12 Samut Tyrant Smasher,2,4,1,10.4,410.3590853214264,decisions=60 changed=17 blockDecisions=12 blockChanged=3 spellDecisions=99 spellChanged=16 rollouts=2016 failures=12 ms=388333
+WAR 31 Sorin Vengeful,1,2,3,11.4,1007.8552405834198,decisions=66 changed=17 blockDecisions=23 blockChanged=14 spellDecisions=164 spellChanged=40 rollouts=3060 failures=0 ms=979480
+WAR 31 Sorin Vengeful,2,5,0,11.4,418.80090951919556,decisions=55 changed=11 blockDecisions=15 blockChanged=5 spellDecisions=123 spellChanged=29 rollouts=2044 failures=0 ms=394886
+WAR 31 Sorin Vengeful,1,3,2,12.2,528.4019753932953,decisions=70 changed=19 blockDecisions=16 blockChanged=7 spellDecisions=126 spellChanged=19 rollouts=2592 failures=0 ms=504444
+WAR 31 Sorin Vengeful,2,4,1,10.0,376.9587414264679,decisions=45 changed=12 blockDecisions=14 blockChanged=5 spellDecisions=115 spellChanged=16 rollouts=1948 failures=0 ms=356878
+WAR 31 Sorin Vengeful,1,3,2,13.0,775.142954826355,decisions=69 changed=25 blockDecisions=24 blockChanged=15 spellDecisions=163 spellChanged=19 rollouts=3052 failures=0 ms=747594
+WAR 31 Sorin Vengeful,2,2,3,16.0,2452.4839560985565,decisions=99 changed=34 blockDecisions=40 blockChanged=25 spellDecisions=244 spellChanged=36 rollouts=5068 failures=0 ms=2402828
+WAR 31 Sorin Vengeful,1,3,2,12.4,567.4443325996399,decisions=63 changed=23 blockDecisions=20 blockChanged=8 spellDecisions=124 spellChanged=17 rollouts=2500 failures=0 ms=540166
+WAR 31 Sorin Vengeful,2,3,2,11.0,533.615846157074,decisions=65 changed=21 blockDecisions=20 blockChanged=7 spellDecisions=118 spellChanged=18 rollouts=2460 failures=0 ms=508002
+WAR 24 Gideon Blackblade,1,4,1,10.6,598.7302353382111,decisions=82 changed=40 blockDecisions=38 blockChanged=15 spellDecisions=146 spellChanged=20 rollouts=3164 failures=0 ms=576508
+WAR 24 Gideon Blackblade,2,3,2,9.6,368.88104271888733,decisions=67 changed=39 blockDecisions=24 blockChanged=10 spellDecisions=108 spellChanged=8 rollouts=2276 failures=0 ms=350073
+WAR 24 Gideon Blackblade,1,5,0,11.0,592.414155960083,decisions=86 changed=32 blockDecisions=32 blockChanged=11 spellDecisions=146 spellChanged=21 rollouts=3212 failures=0 ms=568351
+WAR 24 Gideon Blackblade,2,4,1,10.8,529.2655346393585,decisions=79 changed=37 blockDecisions=33 blockChanged=15 spellDecisions=138 spellChanged=17 rollouts=2904 failures=0 ms=507171
+WAR 24 Gideon Blackblade,1,3,2,11.0,572.9448986053467,decisions=85 changed=37 blockDecisions=30 blockChanged=11 spellDecisions=136 spellChanged=11 rollouts=2968 failures=0 ms=549886
+WAR 24 Gideon Blackblade,2,2,3,10.2,535.8847291469574,decisions=73 changed=29 blockDecisions=27 blockChanged=8 spellDecisions=118 spellChanged=14 rollouts=2636 failures=0 ms=511878
+WAR 24 Gideon Blackblade,1,4,1,9.0,485.39350056648254,decisions=70 changed=32 blockDecisions=30 blockChanged=11 spellDecisions=107 spellChanged=11 rollouts=2568 failures=0 ms=462995
+WAR 24 Gideon Blackblade,2,3,2,8.6,469.5381417274475,decisions=67 changed=30 blockDecisions=24 blockChanged=8 spellDecisions=112 spellChanged=10 rollouts=2492 failures=0 ms=451569
