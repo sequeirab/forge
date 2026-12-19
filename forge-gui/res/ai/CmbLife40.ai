@@ -1,0 +1,5 @@
+# AI lab: attacks+blocks lookahead, life weight 40
+EXP_ROLLOUT_ATTACKS=true
+EXP_ROLLOUT_BLOCKS=true
+EXP_ROLLOUT_ATTACK_SAMPLES=4
+EXP_ROLLOUT_LIFE_WEIGHT=40

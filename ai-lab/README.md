@@ -28,14 +28,29 @@ Grinding auto-play keeps using the stock AI (fast); this work is about the stron
   the copy.
 - Each candidate is played `EXP_ROLLOUT_ATTACK_SAMPLES` times on a `GameCopier` copy, forward through the end of the
   next turn with the stock AI on both sides, then scored by `GameStateEvaluator` (win/loss = ±20000). Best mean
-  wins; it must beat the stock choice by `EXP_ROLLOUT_ATTACK_MARGIN`.
+  wins; it must beat the stock choice by `EXP_ROLLOUT_ATTACK_MARGIN`. If the stock choice itself cannot be
+  simulated (some spells fail in `GameSimulator`), the stock choice is kept (before the cloud run the planner
+  then always switched away from it).
+- Options added in the cloud run (all off by default): `EXP_ROLLOUT_HORIZON` (turns to play forward, 1 = through
+  the next turn), `EXP_ROLLOUT_ENUMERATE_MAX` (try every attacker subset when at most this many can attack),
+  `EXP_ROLLOUT_PW_TARGETS` (also try attacks at the opponent's planeswalkers), `EXP_ROLLOUT_LIFE_WEIGHT` (extra score
+  per point of life difference; the stock evaluator gives 2 a point against ~140 for a 2/2),
+  `EXP_ROLLOUT_SPELL_SAME_CARD` (spell lookahead also compares other abilities of the same permanent; not measured)
+  and the cheat `EXP_CHEAT_SHUFFLE_ALWAYS` (Forge's mana-smoothing shuffle for this AI even when the game's AI-cheat
+  rule is off).
 - Hidden information: each copy reshuffles opponents' hand+library (and own library). `EXP_ROLLOUT_PEEK=true`
   skips that (the AI cheats by seeing the real hand and draws).
 - `PhaseHandler.simBeginCurrentPhase()` / `simResumePriority()` let a copy continue like a normal game.
 - `-Drollout.debug=true` prints every decision's candidates and scores.
 
 Profiles in `forge-gui/res/ai/`: `Rollout` (attacks), `RolloutBlock`, `RolloutBoth` (attacks+blocks),
-`RolloutPeek` (attacks+blocks, cheating), `RolloutSpell`, `RolloutAll` (attacks+blocks+spells).
+`RolloutPeek` (attacks+blocks, cheating), `RolloutSpell`, `RolloutAll` (attacks+blocks+spells), and the cloud-run
+experiments `Scr*`, `Cmb*`, `All*`, `CtlEnumBase` and `BossShuffle` (each file's first line says what it is; they can be
+deleted once no longer needed, since every profile shows up in Forge's AI profile list).
+Note: a profile only lists what it changes and everything else falls back to the `AiProps` enum defaults, not to
+`Default.ai` (they differ in 25 properties). The `CtlEnumBase` control (enum defaults, no lookahead) measured 48% ±6%
+vs Default, so the enum base is not stronger by itself. `ai-lab/make_profile.py` writes a profile as `Default.ai` plus
+overrides if that is wanted (`ScrDBase` measured 52% ±9%, vs 61% for the same lookahead on the enum base).
 **Every `.ai` file is loaded at start-up and an unknown property crashes the JVM**: never add a profile with a new
 property while a test using an older jar is running.
 
@@ -47,6 +62,14 @@ cp forge-gui-desktop/target/forge-gui-desktop-*-jar-with-dependencies.jar forge-
 python3 ai-lab/ab_test.py RolloutBoth Default 80 8 ai-lab/result_both.csv      # 80 games per deck x 3 decks
 python3 ai-lab/summarize.py ai-lab/result_both.csv
 ```
+
+For long runs, freeze the jar and `res/` first so that rebuilding or adding profiles cannot break running JVMs:
+`ai-lab/snapshot.sh /some/dir` then `FORGE_JAR=/some/dir/forge.jar FORGE_CWD=/some/dir python3 ai-lab/ab_test.py ...`.
+`ai-lab/table.py result*.csv` prints README table rows.
+
+Linux (cloud) notes: Java 21 and Maven 3 worked as-is; `-Djava.awt.headless=true` is all `sim` needs, and decks go to
+`~/.forge/decks/constructed` (the script copies them). `sim` stops any game after 120 s and scores it a draw that the
+tally skips; `ab_test.py` now passes `-c 1800`. A JVM uses about 1.1-1.3 GB; on 4 cores, 4 workers.
 
 Single game with decisions printed:
 `cd forge-gui && java -Djava.awt.headless=true -Drollout.debug=true -jar ../forge-gui-desktop/target/forge.jar sim -d "WAR 31 Sorin Vengeful.dck" "WAR 31 Sorin Vengeful.dck" -a RolloutBoth Default -n 1 -q`

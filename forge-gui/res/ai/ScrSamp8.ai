@@ -1,0 +1,4 @@
+# AI lab screen: RolloutBoth plus one change
+EXP_ROLLOUT_ATTACKS=true
+EXP_ROLLOUT_BLOCKS=true
+EXP_ROLLOUT_ATTACK_SAMPLES=8

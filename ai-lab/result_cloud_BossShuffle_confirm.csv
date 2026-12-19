@@ -1,0 +1,13 @@
+deck,test_seat,test_wins,ref_wins,avg_turn,secs,info
+WAR 12 Samut Tyrant Smasher,1,5,0,7.8,284.51512241363525,decisions=24 changed=5 blockDecisions=2 blockChanged=0 spellDecisions=39 spellChanged=9 rollouts=812 failures=0 ms=239177
+WAR 12 Samut Tyrant Smasher,2,4,1,9.2,291.3456029891968,decisions=28 changed=10 blockDecisions=4 blockChanged=1 spellDecisions=46 spellChanged=9 rollouts=1004 failures=12 ms=251169
+WAR 12 Samut Tyrant Smasher,1,3,2,9.0,301.65203976631165,decisions=24 changed=11 blockDecisions=3 blockChanged=0 spellDecisions=44 spellChanged=12 rollouts=844 failures=4 ms=256895
+WAR 12 Samut Tyrant Smasher,2,4,1,10.4,294.2553958892822,decisions=33 changed=9 blockDecisions=9 blockChanged=3 spellDecisions=52 spellChanged=10 rollouts=1040 failures=8 ms=250470
+WAR 12 Samut Tyrant Smasher,1,2,3,9.4,218.25455927848816,decisions=20 changed=7 blockDecisions=4 blockChanged=1 spellDecisions=45 spellChanged=7 rollouts=756 failures=24 ms=183169
+WAR 12 Samut Tyrant Smasher,2,4,1,8.6,287.8381781578064,decisions=28 changed=9 blockDecisions=6 blockChanged=2 spellDecisions=39 spellChanged=5 rollouts=884 failures=0 ms=248212
+WAR 12 Samut Tyrant Smasher,1,5,0,8.8,289.18080949783325,decisions=27 changed=9 blockDecisions=3 blockChanged=0 spellDecisions=48 spellChanged=10 rollouts=928 failures=8 ms=249253
+WAR 12 Samut Tyrant Smasher,2,4,1,8.8,196.94669437408447,decisions=24 changed=10 blockDecisions=3 blockChanged=0 spellDecisions=38 spellChanged=4 rollouts=796 failures=0 ms=160027
+WAR 12 Samut Tyrant Smasher,1,3,2,11.2,383.26615929603577,decisions=34 changed=7 blockDecisions=3 blockChanged=2 spellDecisions=51 spellChanged=14 rollouts=1044 failures=8 ms=342238
+WAR 12 Samut Tyrant Smasher,2,4,1,8.4,224.64254665374756,decisions=25 changed=6 blockDecisions=1 blockChanged=0 spellDecisions=41 spellChanged=9 rollouts=812 failures=24 ms=195896
+WAR 12 Samut Tyrant Smasher,1,5,0,9.2,237.0224690437317,decisions=32 changed=10 blockDecisions=0 blockChanged=0 spellDecisions=44 spellChanged=8 rollouts=928 failures=12 ms=206810
+WAR 12 Samut Tyrant Smasher,2,5,0,7.8,266.8360710144043,decisions=29 changed=10 blockDecisions=4 blockChanged=0 spellDecisions=40 spellChanged=9 rollouts=932 failures=8 ms=237621
