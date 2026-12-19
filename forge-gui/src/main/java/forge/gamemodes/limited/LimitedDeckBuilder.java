@@ -44,8 +44,10 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
         return 0.23f;
     }
 
-    private final int numSpellsNeeded = 22;
+    private int deckSize = 40;
+    private int numSpellsNeeded = 22;
     private int landsNeeded = 18;
+    private int creaturesWanted = 16;
 
     protected final DeckColors deckColors;
     protected Predicate<CardRules> hasColor;
@@ -112,6 +114,22 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
         this(list, new DeckColors());
     }
 
+    /**
+     * Build a deck of another size than the default 40 (e.g. 60 with 24 lands); creature count and
+     * mana-curve targets scale with it. Call before buildDeck().
+     */
+    public void setDeckSize(final int size, final int lands) {
+        this.deckSize = size;
+        this.landsNeeded = lands;
+        this.numSpellsNeeded = size - lands;
+        this.creaturesWanted = Math.round(16f * size / 40);
+        Map<Integer, Integer> scaled = new HashMap<>();
+        for (Map.Entry<Integer, Integer> e : targetCMCs.entrySet()) {
+            scaled.put(e.getKey(), Math.round(e.getValue() * (float) size / 40));
+        }
+        this.targetCMCs = scaled;
+    }
+
     @Override
     public CardPool getDeck(final int size, final boolean forAi) {
         return buildDeck().getMain();
@@ -164,7 +182,7 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
         }
 
         // 3. Add creatures, trying to follow mana curve
-        addManaCurveCreatures(onColorCreatures, 16);
+        addManaCurveCreatures(onColorCreatures, creaturesWanted);
 
         // 4.Try to fill up to num needed with on-color non-creature cards
         addNonCreatures(onColorNonCreatures, numSpellsNeeded - deckList.size());
@@ -207,7 +225,7 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
 
         fixDeckSize(clrCnts, landSetCode);
 
-        if (deckList.size() == 40) {
+        if (deckList.size() == deckSize) {
             // add the main deck cards
             final Deck result = new Deck(generateName());
             result.getMain().add(deckList);
@@ -225,7 +243,7 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
             }
             return result;
         } else {
-            throw new RuntimeException("BoosterDraftAI : buildDeck() error, decksize not 40");
+            throw new RuntimeException("BoosterDraftAI : buildDeck() error, decksize not " + deckSize);
         }
     }
 
@@ -272,7 +290,7 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
      *            the set to take basic lands from (pass 'null' for random).
      */
     private void fixDeckSize(final int[] clrCnts, final String landSetCode) {
-        while (deckList.size() > 40) {
+        while (deckList.size() > deckSize) {
             if (logToConsole) {
                 System.out.println("WARNING: Fixing deck size, currently " + deckList.size() + " cards.");
             }
@@ -284,7 +302,7 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
             }
         }
 
-        while (deckList.size() < 40) {
+        while (deckList.size() < deckSize) {
             if (logToConsole) {
                 System.out.println("WARNING: Fixing deck size, currently " + deckList.size() + " cards.");
             }
@@ -373,7 +391,7 @@ public class LimitedDeckBuilder extends DeckGeneratorBase {
         }
         
         for (int i = 0; i < 5; i++) {
-        	int slotsRemaining = 40-deckList.size(); // How many to still distribute
+        	int slotsRemaining = deckSize-deckList.size(); // How many to still distribute
             if (clrCnts[i] > 0) {
                 // calculate proportion of mana symbols for each remaining color
                 float p = (float) clrCnts[i] / (float) totalColor;

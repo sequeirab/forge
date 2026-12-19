@@ -209,6 +209,20 @@ public class SimulateMatch {
         System.out.println("\tq - Quiet flag. Output just the game result, not the entire game log.");
     }
 
+    /** Plays one game of mc with the sim time limit and no output (used by DeckLab). */
+    public static void playQuietly(final Match mc, final Game g) {
+        g.setNoGUIUser();
+        try {
+            TimeLimitedCodeBlock.runWithTimeout(() -> mc.startGame(g), mc.getRules().getSimTimeout(), TimeUnit.SECONDS);
+        } catch (TimeoutException e) {
+            // too slow: scored as a draw below
+        } catch (Exception | StackOverflowError e) {
+            e.printStackTrace();
+        } finally {
+            g.setGameOver(GameEndReason.Draw);
+        }
+    }
+
     public static void simulateSingleMatch(final Match mc, int iGame, boolean outputGamelog) {
         final StopWatch sw = new StopWatch();
         sw.start();
