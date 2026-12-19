@@ -2201,7 +2201,10 @@ public class AiController {
      */
     public CardCollectionView cheatShuffle(CardCollectionView in) {
         // EXP_CHEAT_SHUFFLE_ALWAYS: a boss-level cheat that smooths this AI's mana even when the game's cheat rule is off
+        // (EXP_CHEAT_SHUFFLE_CHANCE: only this percent of shuffles, for a milder version of the cheat)
         boolean cheat = getBoolProperty(AiProps.EXP_CHEAT_SHUFFLE_ALWAYS)
+                && (getIntProperty(AiProps.EXP_CHEAT_SHUFFLE_CHANCE) >= 100
+                    || MyRandom.percentTrue(getIntProperty(AiProps.EXP_CHEAT_SHUFFLE_CHANCE)))
                 || getBoolProperty(AiProps.CHEAT_WITH_MANA_ON_SHUFFLE) && getGame().getRules().isAllowCheatShuffle();
         if (in.size() < 20 || !cheat) {
             return in;

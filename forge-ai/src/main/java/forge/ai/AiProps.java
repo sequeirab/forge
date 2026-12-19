@@ -170,6 +170,8 @@ public enum AiProps {
     EXP_ROLLOUT_SPELL_SAME_CARD("false"),
     // Cheat: smooth this AI's mana on every shuffle even when the game rule for AI cheats is off.
     EXP_CHEAT_SHUFFLE_ALWAYS("false"),
+    // With EXP_CHEAT_SHUFFLE_ALWAYS: percent of shuffles that are smoothed (100 = all).
+    EXP_CHEAT_SHUFFLE_CHANCE("100"),
     // Weakening dials for low difficulty levels: percent chance to skip a wanted non-land play / a planned attack.
     EXP_BLUNDER_PLAY_CHANCE("0"),
     EXP_BLUNDER_ATTACK_CHANCE("0");
