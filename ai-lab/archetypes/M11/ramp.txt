@@ -1,0 +1,56 @@
+Name: Ramp Stompy
+Plan: Accelerate with Llanowar Elves, Sylvan Ranger and Cultivate, then play creatures bigger than
+  anything the opponent has; burn (Amateur/Intermediate) clears blockers.
+Signature: Protean Hydra (Beginner, Amateur), Inferno Titan (Intermediate)
+Colors: G | RG | RG
+Lands: 24 | 24 | 24
+
+[Beginner]
+4 Llanowar Elves
+3 Sylvan Ranger
+3 Cultivate
+4 Spined Wurm
+3 Yavimaya Wurm
+3 Garruk's Companion
+3 Runeclaw Bear
+3 Giant Spider
+2 Greater Basilisk
+2 Giant Growth
+2 Duskdale Wurm
+2 Garruk's Packleader
+1 Plummet
+1 Protean Hydra *
+
+[Amateur]
+4 Llanowar Elves
+3 Cultivate
+2 Sylvan Ranger
+3 Garruk's Companion
+3 Spined Wurm
+3 Yavimaya Wurm
+2 Duskdale Wurm
+2 Garruk's Packleader
+2 Earth Servant
+4 Lightning Bolt
+2 Chandra's Outrage
+2 Fireball
+2 Cudgel Troll
+1 Overwhelming Stampede
+1 Protean Hydra *
+
+[Intermediate]
+4 Llanowar Elves
+1 Birds of Paradise
+3 Cultivate
+3 Garruk's Companion
+3 Cudgel Troll
+2 Obstinate Baloth
+3 Garruk's Packleader
+2 Yavimaya Wurm
+2 Duskdale Wurm
+2 Spined Wurm
+4 Lightning Bolt
+3 Chandra's Outrage
+2 Fireball
+1 Overwhelming Stampede
+1 Inferno Titan *

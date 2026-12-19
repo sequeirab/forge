@@ -1,0 +1,54 @@
+Name: Mill
+Plan: Alternate win. Hide behind high-toughness blockers and Walls while every card drawn mills the
+  opponent (Jace's Erasure); Tome Scour and Traumatize empty the library.
+Signature: Traumatize (Beginner, Amateur), Jace Beleren (Intermediate)
+Colors: U | UB | UB
+Lands: 24 | 24 | 24
+
+[Beginner]
+4 Jace's Erasure
+4 Tome Scour
+3 Foresee
+3 Preordain
+4 Augury Owl
+4 Maritime Guard
+3 Armored Cancrix
+3 Wall of Frost
+1 Jace's Ingenuity
+2 Unsummon
+2 Cancel
+2 Ice Cage
+1 Traumatize *
+
+[Amateur]
+4 Jace's Erasure
+4 Tome Scour
+2 Sign in Blood
+3 Foresee
+2 Jace's Ingenuity
+3 Wall of Frost
+3 Doom Blade
+2 Quag Sickness
+3 Maritime Guard
+3 Armored Cancrix
+2 Mana Leak
+2 Preordain
+1 Ice Cage
+2 Traumatize *
+
+[Intermediate]
+4 Jace's Erasure
+4 Tome Scour
+2 Traumatize
+3 Foresee
+3 Jace's Ingenuity
+3 Wall of Frost
+4 Doom Blade
+2 Mana Leak
+2 Preordain
+3 Armored Cancrix
+2 Ice Cage
+1 Haunting Echoes
+1 Royal Assassin
+1 Maritime Guard
+1 Jace Beleren *

@@ -1,0 +1,58 @@
+Name: Control
+Plan: Counter, bounce and freeze the early threats; ramp (Intermediate/Amateur: green mana) into
+  big finishers and steal the opponent's best creature with Mind Control.
+Signature: Stormtide Leviathan (Beginner), Conundrum Sphinx (Amateur), Frost Titan (Intermediate)
+Colors: U | GU | GU
+Lands: 24 | 25 | 25
+
+[Beginner]
+3 Mana Leak
+2 Cancel
+2 Negate
+3 Unsummon
+3 Ice Cage
+3 Foresee
+2 Preordain
+3 Azure Drake
+2 Cloud Elemental
+3 Harbor Serpent
+2 Phantom Beast
+3 Aether Adept
+2 Mind Control
+2 Air Servant
+1 Stormtide Leviathan *
+
+[Amateur]
+2 Llanowar Elves
+3 Cultivate
+2 Sylvan Ranger
+4 Mana Leak
+2 Cancel
+3 Ice Cage
+2 Mind Control
+2 Jace's Ingenuity
+3 Aether Adept
+3 Giant Spider
+2 Air Servant
+2 Yavimaya Wurm
+2 Duskdale Wurm
+1 Stormtide Leviathan
+1 Foresee
+1 Conundrum Sphinx *
+
+[Intermediate]
+2 Llanowar Elves
+4 Cultivate
+4 Mana Leak
+1 Cancel
+3 Ice Cage
+2 Mind Control
+3 Jace's Ingenuity
+3 Aether Adept
+2 Wall of Frost
+2 Giant Spider
+2 Clone
+2 Conundrum Sphinx
+2 Air Servant
+2 Acidic Slime
+1 Frost Titan *

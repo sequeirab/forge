@@ -1,0 +1,58 @@
+Name: Grave Robbers
+Plan: Attrition midrange. Trade creatures freely, then bring the best ones back (Gravedigger, Rise
+  from the Grave); deathtouch and removal make every trade favourable.
+Signature: Royal Assassin (Beginner), Mitotic Slime (Amateur), Grave Titan (Intermediate)
+Colors: B | BG | BG
+Lands: 24 | 24 | 24
+
+[Beginner]
+4 Gravedigger
+3 Disentomb
+2 Rise from the Grave
+2 Reassembling Skeleton
+3 Rotting Legion
+3 Nether Horror
+3 Bog Raiders
+2 Nightwing Shade
+3 Liliana's Specter
+2 Doom Blade
+3 Assassinate
+2 Quag Sickness
+2 Stabbing Pain
+1 Mind Rot
+1 Royal Assassin *
+
+[Amateur]
+4 Gravedigger
+2 Rise from the Grave
+3 Greater Basilisk
+2 Acidic Slime
+3 Giant Spider
+3 Cudgel Troll
+2 Spined Wurm
+2 Garruk's Packleader
+4 Doom Blade
+3 Quag Sickness
+2 Liliana's Specter
+2 Nature's Spiral
+2 Disentomb
+1 Royal Assassin
+1 Mitotic Slime *
+
+[Intermediate]
+4 Gravedigger
+2 Rise from the Grave
+3 Greater Basilisk
+2 Acidic Slime
+2 Cudgel Troll
+2 Mitotic Slime
+2 Obstinate Baloth
+2 Garruk's Packleader
+4 Doom Blade
+2 Assassinate
+2 Liliana's Specter
+3 Giant Spider
+2 Nature's Spiral
+2 Llanowar Elves
+1 Quag Sickness
+1 Grave Titan *

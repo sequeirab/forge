@@ -1,0 +1,55 @@
+Name: Aura Voltron
+Plan: Build one creature the opponent can't answer: hexproof Sacred Wolf or protection knights,
+  then stack auras and equipment on it and attack.
+Signature: Overwhelming Stampede (Beginner), Knight Exemplar (Amateur), Garruk Wildspeaker (Intermediate)
+Colors: G | GW | GW
+Lands: 23 | 23 | 23
+
+[Beginner]
+4 Sacred Wolf
+4 Runeclaw Bear
+3 Garruk's Companion
+3 Giant Spider
+2 Greater Basilisk
+2 Spined Wurm
+4 Dryad's Favor
+4 Primal Cocoon
+4 Giant Growth
+2 Llanowar Elves
+2 Cudgel Troll
+2 Prized Unicorn
+1 Overwhelming Stampede *
+
+[Amateur]
+4 Sacred Wolf
+3 White Knight
+3 Elite Vanguard
+3 Garruk's Companion
+3 Cudgel Troll
+2 Silvercoat Lion
+4 Armored Ascension
+3 Dryad's Favor
+3 Holy Strength
+3 Primal Cocoon
+3 Pacifism
+1 Sword of Vengeance
+1 Whispersilk Cloak
+1 Knight Exemplar *
+
+[Intermediate]
+4 Sacred Wolf
+3 White Knight
+3 Cudgel Troll
+3 Garruk's Companion
+2 Knight Exemplar
+2 Elite Vanguard
+4 Armored Ascension
+3 Dryad's Favor
+2 Primal Cocoon
+2 Holy Strength
+4 Pacifism
+1 Sword of Vengeance
+1 Honor of the Pure
+1 Whispersilk Cloak
+1 Giant Growth
+1 Garruk Wildspeaker *

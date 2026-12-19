@@ -1,0 +1,54 @@
+Name: Vampire Horde
+Plan: Tribal aggro. Cheap Vampires attack early; Captivating Vampire pumps the team and steals the
+  best enemy creature late. Sacrifice outlets (Bloodthrone Vampire, Viscera Seer) and removal help.
+Signature: Captivating Vampire (Beginner, Amateur), Liliana Vess (Intermediate)
+Colors: B | BR | BR
+Lands: 22 | 23 | 23
+
+[Beginner]
+4 Child of Night
+4 Barony Vampire
+3 Bloodthrone Vampire
+3 Viscera Seer
+3 Bog Raiders
+3 Nether Horror
+2 Nightwing Shade
+2 Doom Blade
+2 Assassinate
+3 Unholy Strength
+2 Sign in Blood
+2 Stabbing Pain
+2 Howling Banshee
+2 Reassembling Skeleton
+1 Captivating Vampire *
+
+[Amateur]
+4 Child of Night
+4 Barony Vampire
+3 Bloodthrone Vampire
+2 Viscera Seer
+3 Liliana's Specter
+3 Howling Banshee
+4 Doom Blade
+3 Lightning Bolt
+2 Chandra's Outrage
+2 Fling
+2 Ember Hauler
+3 Vulshok Berserker
+2 Captivating Vampire *
+
+[Intermediate]
+4 Child of Night
+4 Barony Vampire
+3 Bloodthrone Vampire
+2 Viscera Seer
+3 Captivating Vampire
+1 Nantuko Shade
+3 Liliana's Specter
+3 Howling Banshee
+4 Doom Blade
+4 Lightning Bolt
+2 Chandra's Outrage
+2 Fling
+1 Ember Hauler
+1 Liliana Vess *
