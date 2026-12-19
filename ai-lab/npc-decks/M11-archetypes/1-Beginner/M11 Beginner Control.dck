@@ -2,11 +2,11 @@
 Name=M11 Beginner Control
 Description=Counter, bounce and freeze the early threats; ramp (Intermediate/Amateur: green mana) into big finishers and steal the opponent's best creature with Mind Control.
 [Main]
-3 Mana Leak|M11
-2 Cancel|M11
+2 Mana Leak|M11
+3 Cancel|M11
 2 Negate|M11
 3 Unsummon|M11
-3 Ice Cage|M11
+1 Ice Cage|M11
 3 Foresee|M11
 2 Preordain|M11
 3 Azure Drake|M11
@@ -14,7 +14,8 @@ Description=Counter, bounce and freeze the early threats; ramp (Intermediate/Ama
 3 Harbor Serpent|M11
 2 Phantom Beast|M11
 3 Aether Adept|M11
-2 Mind Control|M11
-2 Air Servant|M11
 1 Stormtide Leviathan|M11
+2 Maritime Guard|M11
+2 Armored Cancrix|M11
+2 Diminish|M11
 24 Island|M11

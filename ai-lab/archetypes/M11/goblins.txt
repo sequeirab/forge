@@ -3,13 +3,13 @@ Plan: Fast aggro. Flood the board with cheap Goblins, pump them with Goblin Chie
   pumps, and finish with burn before the opponent stabilises.
 Signature: Goblin Chieftain (all levels)
 Colors: R | RW | RW
-Lands: 22 | 22 | 22
+Lands: 24 | 22 | 22
 
 [Beginner]
 4 Goblin Piker
 4 Goblin Balloon Brigade
 3 Goblin Tunneler
-4 Bloodcrazed Goblin
+2 Bloodcrazed Goblin
 2 Ember Hauler
 3 Arc Runner
 3 Vulshok Berserker
@@ -18,23 +18,22 @@ Lands: 22 | 22 | 22
 2 Lightning Bolt
 2 Volcanic Strength
 2 Lava Axe
-2 Act of Treason
 1 Fling
 1 Goblin Chieftain *
+2 Fiery Hellhound
 
 [Amateur]
 4 Goblin Piker
 4 Goblin Balloon Brigade
 3 Bloodcrazed Goblin
 3 Ember Hauler
-4 Elite Vanguard
+3 Elite Vanguard
 3 Stormfront Pegasus
 3 Inspired Charge
-4 Lightning Bolt
-2 Chandra's Outrage
+3 Lightning Bolt
+3 Chandra's Outrage
 3 Pacifism
-1 Thunder Strike
-2 Goblin Tunneler
+4 Goblin Tunneler
 2 Goblin Chieftain *
 
 [Intermediate]

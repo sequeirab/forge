@@ -1,0 +1,58 @@
+Name: Evasion Tempo
+Plan: Evasive pressure. Small creatures the opponent can't block (islandwalk, swampwalk, fliers,
+  Merfolk Sovereign) chip away while bounce, counters, removal and discard keep the opponent off
+  balance; Scroll Thief and card draw refill the hand.
+Signature: Merfolk Sovereign (Beginner, Amateur), Jace Beleren (Intermediate)
+Colors: U | UB | UB
+Lands: 25 | 23 | 23
+
+[Beginner]
+4 Merfolk Spy
+4 Scroll Thief
+3 Maritime Guard
+3 Aether Adept
+3 Augury Owl
+2 Cloud Elemental
+3 Azure Drake
+2 Harbor Serpent
+3 Unsummon
+2 Preordain
+2 Mana Leak
+1 Ice Cage
+1 Merfolk Sovereign *
+2 Armored Cancrix
+
+[Amateur]
+4 Merfolk Spy
+3 Scroll Thief
+3 Bog Raiders
+2 Liliana's Specter
+2 Nightwing Shade
+2 Howling Banshee
+3 Aether Adept
+2 Azure Drake
+3 Doom Blade
+2 Assassinate
+2 Mind Rot
+2 Unsummon
+2 Mana Leak
+2 Merfolk Sovereign *
+2 Maritime Guard
+1 Armored Cancrix
+
+[Intermediate]
+4 Merfolk Spy
+4 Scroll Thief
+2 Merfolk Sovereign
+4 Liliana's Specter
+3 Howling Banshee
+2 Bog Raiders
+3 Aether Adept
+1 Azure Drake
+4 Doom Blade
+2 Royal Assassin
+2 Mana Leak
+2 Jace's Ingenuity
+1 Unsummon
+1 Jace Beleren *
+2 Nightwing Shade

@@ -3,52 +3,56 @@ Plan: Evasive aggro. Cheap fliers come down early and attack over the ground; pu
   Pacifism clear the way. Ground creatures only hold the fort.
 Signature: Vengeful Archon (Beginner), Angelic Arbiter (Amateur), Baneslayer Angel (Intermediate)
 Colors: W | WU | WU
-Lands: 23 | 22 | 23
+Lands: 25 | 22 | 23
 
 [Beginner]
-4 Stormfront Pegasus
+2 Stormfront Pegasus
 4 Squadron Hawk
 4 Wild Griffin
-4 Assault Griffin
+2 Assault Griffin
 2 Cloud Crusader
-3 Silvercoat Lion
-2 Palace Guard
+4 Silvercoat Lion
+4 Palace Guard
 2 Siege Mastodon
-2 Pacifism
+1 Pacifism
 3 Mighty Leap
 2 Inspired Charge
 2 Holy Strength
-2 Serra Angel
 1 Vengeful Archon *
+2 Infantry Veteran
 
 [Amateur]
 4 Stormfront Pegasus
-4 Squadron Hawk
+2 Squadron Hawk
 4 Wild Griffin
 4 Assault Griffin
 3 Cloud Crusader
 3 Azure Drake
 2 Augury Owl
-3 Serra Angel
-4 Pacifism
+2 Serra Angel
+2 Pacifism
 2 Mighty Leap
 2 Condemn
 2 Excommunicate
 1 Angelic Arbiter *
+2 Silvercoat Lion
+3 Palace Guard
 
 [Intermediate]
 4 Stormfront Pegasus
-4 Squadron Hawk
+2 Squadron Hawk
 4 Assault Griffin
-4 Cloud Crusader
+3 Cloud Crusader
 3 Serra Angel
 2 Air Servant
 2 Azure Drake
 2 Angelic Arbiter
 1 Conundrum Sphinx
 1 Baneslayer Angel *
-4 Pacifism
+2 Pacifism
 2 Condemn
 2 Mana Leak
 1 Honor of the Pure
 1 Mighty Leap
+4 Wild Griffin
+1 Siege Mastodon

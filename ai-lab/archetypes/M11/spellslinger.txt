@@ -3,7 +3,7 @@ Plan: Burn the opponent's creatures early, then the opponent. Creatures that rew
   (Chandra's Spitfire, Fire Servant) and card selection keep the burn flowing.
 Signature: Magma Phoenix (Beginner), Ancient Hellkite (Amateur), Chandra Nalaar (Intermediate)
 Colors: R | UR | UR
-Lands: 22 | 23 | 23
+Lands: 24 | 23 | 23
 
 [Beginner]
 4 Goblin Piker
@@ -13,7 +13,6 @@ Lands: 22 | 23 | 23
 2 Fiery Hellhound
 3 Bloodcrazed Goblin
 2 Arc Runner
-2 Lightning Bolt
 2 Chandra's Outrage
 4 Lava Axe
 2 Thunder Strike
@@ -27,18 +26,18 @@ Lands: 22 | 23 | 23
 4 Lightning Bolt
 3 Chandra's Outrage
 2 Fireball
-2 Combust
 3 Chandra's Spitfire
 3 Prodigal Pyromancer
 2 Fire Servant
 2 Preordain
-2 Call to Mind
 3 Aether Adept
 3 Azure Drake
-2 Augury Owl
 3 Fiery Hellhound
 2 Mana Leak
 1 Ancient Hellkite *
+2 Lava Axe
+2 Vulshok Berserker
+2 Canyon Minotaur
 
 [Intermediate]
 4 Lightning Bolt
@@ -53,8 +52,7 @@ Lands: 22 | 23 | 23
 3 Aether Adept
 2 Azure Drake
 2 Jace's Ingenuity
-2 Reverberate
 1 Ancient Hellkite
 1 Magma Phoenix
-1 Fiery Hellhound
+3 Fiery Hellhound
 1 Chandra Nalaar *

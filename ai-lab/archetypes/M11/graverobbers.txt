@@ -3,19 +3,18 @@ Plan: Attrition midrange. Trade creatures freely, then bring the best ones back 
   from the Grave); deathtouch and removal make every trade favourable.
 Signature: Royal Assassin (Beginner), Mitotic Slime (Amateur), Grave Titan (Intermediate)
 Colors: B | BG | BG
-Lands: 24 | 24 | 24
+Lands: 25 | 24 | 24
 
 [Beginner]
 4 Gravedigger
-3 Disentomb
+4 Disentomb
 2 Rise from the Grave
 2 Reassembling Skeleton
 3 Rotting Legion
 3 Nether Horror
-3 Bog Raiders
+4 Bog Raiders
 2 Nightwing Shade
-3 Liliana's Specter
-2 Doom Blade
+2 Liliana's Specter
 3 Assassinate
 2 Quag Sickness
 2 Stabbing Pain
@@ -24,16 +23,15 @@ Lands: 24 | 24 | 24
 
 [Amateur]
 4 Gravedigger
-2 Rise from the Grave
-3 Greater Basilisk
+4 Greater Basilisk
 2 Acidic Slime
 3 Giant Spider
-3 Cudgel Troll
-2 Spined Wurm
+4 Cudgel Troll
+3 Spined Wurm
 2 Garruk's Packleader
 4 Doom Blade
-3 Quag Sickness
-2 Liliana's Specter
+1 Quag Sickness
+3 Liliana's Specter
 2 Nature's Spiral
 2 Disentomb
 1 Royal Assassin
@@ -41,7 +39,6 @@ Lands: 24 | 24 | 24
 
 [Intermediate]
 4 Gravedigger
-2 Rise from the Grave
 3 Greater Basilisk
 2 Acidic Slime
 2 Cudgel Troll
@@ -49,10 +46,10 @@ Lands: 24 | 24 | 24
 2 Obstinate Baloth
 2 Garruk's Packleader
 4 Doom Blade
-2 Assassinate
-2 Liliana's Specter
+4 Liliana's Specter
 3 Giant Spider
 2 Nature's Spiral
-2 Llanowar Elves
 1 Quag Sickness
 1 Grave Titan *
+2 Spined Wurm
+2 Nightwing Shade

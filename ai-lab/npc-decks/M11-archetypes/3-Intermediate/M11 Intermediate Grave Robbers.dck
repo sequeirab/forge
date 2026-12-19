@@ -3,7 +3,6 @@ Name=M11 Intermediate Grave Robbers
 Description=Attrition midrange. Trade creatures freely, then bring the best ones back (Gravedigger, Rise from the Grave); deathtouch and removal make every trade favourable.
 [Main]
 4 Gravedigger|M11
-2 Rise from the Grave|M11
 3 Greater Basilisk|M11
 2 Acidic Slime|M11
 2 Cudgel Troll|M11
@@ -11,12 +10,12 @@ Description=Attrition midrange. Trade creatures freely, then bring the best ones
 2 Obstinate Baloth|M11
 2 Garruk's Packleader|M11
 4 Doom Blade|M11
-2 Assassinate|M11
-2 Liliana's Specter|M11
+4 Liliana's Specter|M11
 3 Giant Spider|M11
 2 Nature's Spiral|M11
-2 Llanowar Elves|M11
 1 Quag Sickness|M11
 1 Grave Titan|M11
+2 Spined Wurm|M11
+2 Nightwing Shade|M11
 10 Swamp|M11
 14 Forest|M11

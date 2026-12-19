@@ -15,19 +15,19 @@ Lands: 23 | 24 | 24
 3 Wild Griffin
 2 Palace Guard
 2 Siege Mastodon
-2 Pacifism
 3 Stormfront Pegasus
 3 Holy Strength
 2 Mighty Leap
 1 Serra Ascendant *
+2 Infantry Veteran
 
 [Amateur]
 4 Ajani's Pridemate
 4 Child of Night
 3 Tireless Missionaries
-2 Goldenglow Moth
+3 Goldenglow Moth
 3 Blood Tithe
-3 Doom Blade
+2 Doom Blade
 3 Pacifism
 3 Wild Griffin
 2 Serra Angel
@@ -35,7 +35,8 @@ Lands: 23 | 24 | 24
 2 Assault Griffin
 2 Stormfront Pegasus
 1 Sign in Blood
-2 Serra Ascendant *
+1 Serra Ascendant *
+1 Ajani's Mantra
 
 [Intermediate]
 4 Ajani's Pridemate
@@ -43,12 +44,12 @@ Lands: 23 | 24 | 24
 2 Serra Ascendant
 3 Tireless Missionaries
 3 Blood Tithe
-4 Doom Blade
+3 Doom Blade
 3 Pacifism
-3 Serra Angel
+2 Serra Angel
 2 Gravedigger
 2 Royal Assassin
 2 Assault Griffin
-1 Wild Griffin
+3 Wild Griffin
 2 Condemn
 1 Ajani Goldmane *
