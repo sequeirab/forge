@@ -151,6 +151,13 @@ public class SimulateMatch {
                     rp = new RegisteredPlayer(d);
                 }
                 rp.setPlayer(GamePlayerUtil.createAiPlayer(name, i - 1, profile));
+                // Optional per-player handicaps, in deck order (e.g. "-life 25 20 -hand 8 7"): boss dials for AI tests
+                if (params.containsKey("life") && params.get("life").size() >= i) {
+                    rp.setStartingLife(Integer.parseInt(params.get("life").get(i - 1)));
+                }
+                if (params.containsKey("hand") && params.get("hand").size() >= i) {
+                    rp.setStartingHand(Integer.parseInt(params.get("hand").get(i - 1)));
+                }
                 pp.add(rp);
                 i++;
             }

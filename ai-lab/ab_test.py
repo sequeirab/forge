@@ -2,7 +2,9 @@
 with the profile under test in seat 1 for half the games and seat 2 for the other half.
 
 Usage (from the repository root, after building):
-    python3 ai-lab/ab_test.py <test_profile> <ref_profile> <games_per_deck> <workers> <out.csv> [--decks a,b,c] [-- java flags]
+    python3 ai-lab/ab_test.py <test_profile> <ref_profile> <games_per_deck> <workers> <out.csv> [--decks a,b,c]
+        [--boss-life N] [--boss-hand N] [-- java flags]
+--boss-life / --boss-hand give the profile under test that starting life / opening hand size (sim -life / -hand).
 
 Decks come from ai-lab/decks and are copied into Forge's constructed-deck folder
 (FORGE_DECK_DIR, default ~/.forge/decks/constructed, which is where Forge looks on Linux).
@@ -26,6 +28,13 @@ if "--" in args:
     jflags = args[args.index("--") + 1:]
     args = args[:args.index("--")]
 decks = DEFAULT_DECKS
+# boss handicaps for the profile under test (the reference always gets 20 life / 7 cards)
+boss = {}
+for flag, key, normal in (("--boss-life", "life", "20"), ("--boss-hand", "hand", "7")):
+    if flag in args:
+        i = args.index(flag)
+        boss[key] = (args[i + 1], normal)
+        del args[i:i + 2]
 if "--decks" in args:
     i = args.index("--decks")
     decks = args[i + 1].split(",")
@@ -40,8 +49,11 @@ for f in glob.glob(os.path.join(ROOT, "ai-lab", "decks", "*.dck")):
 def run(job):
     deck, test_seat, n = job
     profs = [TEST, REF] if test_seat == 1 else [REF, TEST]
+    extra = []
+    for key, (val, normal) in boss.items():
+        extra += ["-" + key, *((val, normal) if test_seat == 1 else (normal, val))]
     cmd = ["java", "-Djava.awt.headless=true", *jflags, "-Xmx3g", "-jar", JAR, "sim",
-           "-d", deck + ".dck", deck + ".dck", "-a", *profs, "-n", str(n), "-c", "1800", "-q"]  # -c: sim stops a game after 120 s by default and scores it a draw
+           "-d", deck + ".dck", deck + ".dck", *extra, "-a", *profs, "-n", str(n), "-c", "1800", "-q"]  # -c: sim stops a game after 120 s by default and scores it a draw
     t = time.time()
     try:
         p = subprocess.run(cmd, cwd=CWD, capture_output=True, text=True, timeout=3600)
