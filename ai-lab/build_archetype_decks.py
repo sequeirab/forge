@@ -3,9 +3,10 @@
 Template: header lines (Name, Plan, Signature, Colors: Beginner | Amateur | Intermediate, Lands: ...),
 then one [Level] section per level with "N Card Name" lines; "*" marks the signature card.
 Rules checked per level: only cards of the set, at most 4 copies, the level's colors (Beginner mono),
-spells + lands = 60, rarity budget (Beginner: <=4 uncommon copies, exactly 1 rare, no mythic;
-Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare copies, <=1 mythic).
-Basic lands are split by the colored mana symbols of the spells.
+60 cards, rarity budget for non-land cards (Beginner: <=4 uncommon copies, exactly 1 rare, no mythic;
+Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advanced: <=8 rare, <=2 mythic;
+Expert: <=12 rare, <=3 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
+"Lands:" is the number of basic lands, split by the colored mana symbols of the spells.
 
 Usage: python3 ai-lab/build_archetype_decks.py [SET=M11] [EDITION_FILE="Magic 2011"]
 """
@@ -14,12 +15,15 @@ import collections, glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SET = sys.argv[1] if len(sys.argv) > 1 else "M11"
 EDITION = sys.argv[2] if len(sys.argv) > 2 else "Magic 2011"
-LEVELS = ["Beginner", "Amateur", "Intermediate"]
+LEVELS = ["Beginner", "Amateur", "Intermediate", "Advanced", "Expert", "Champion"]
 BASIC = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
 BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
     "Beginner": (4, (1, 1), 0),
     "Amateur": (None, (0, 2), 0),
     "Intermediate": (None, (0, 4), 1),
+    "Advanced": (None, (0, 8), 2),
+    "Expert": (None, (0, 12), 3),
+    "Champion": (None, (0, 99), 99),
 }
 
 
@@ -79,7 +83,7 @@ def main():
                 continue
             tag = f"{head['Name']} / {level}"
             deck, pips, rar = [], collections.Counter(), collections.Counter()
-            creatures = spells = cmc_sum = sig = 0
+            creatures = spells = cmc_sum = sig = nonbasic = 0
             curve = collections.Counter()
             for n, name, star in lists[level]:
                 c = db.get(norm(name))
@@ -91,7 +95,10 @@ def main():
                 off = set(c["pips"]) - set(colors[li])
                 if off:
                     problems.append(f"{tag}: {name} is off-color ({''.join(off)})")
-                rar[c["rarity"]] += n
+                if "Land" not in c["types"]:
+                    rar[c["rarity"]] += n
+                else:
+                    nonbasic += n
                 sig += star
                 for col, k in c["pips"].items():
                     pips[col] += k * n
@@ -106,8 +113,8 @@ def main():
                 problems.append(f"{tag}: a card is listed twice")
             if level == "Beginner" and len(colors[li]) != 1:
                 problems.append(f"{tag}: Beginner must be mono-color")
-            if spells + lands[li] != 60:
-                problems.append(f"{tag}: {spells} spells + {lands[li]} lands = {spells + lands[li]}")
+            if spells + nonbasic + lands[li] != 60:
+                problems.append(f"{tag}: {spells} spells + {nonbasic} non-basic + {lands[li]} basic lands = {spells + nonbasic + lands[li]}")
             maxu, (minr, maxr), maxm = BUDGET[level]
             if maxu is not None and rar["U"] > maxu:
                 problems.append(f"{tag}: {rar['U']} uncommon copies (max {maxu})")
@@ -131,7 +138,7 @@ def main():
                 f.write(f"[metadata]\nName={title}\nDescription={head['Plan']}\n[Main]\n")
                 for n, nm in deck:
                     f.write(f"{n} {nm}|{SET}\n")
-            rows.append((level, head["Name"], colors[li], creatures, spells - creatures, lands[li],
+            rows.append((level, head["Name"], colors[li], creatures, spells - creatures, lands[li] + nonbasic,
                          cmc_sum / max(spells, 1), [curve[i] for i in range(1, 7)], rar["U"], rar["R"], rar["M"],
                          next(nm for n, nm, s in lists[level] if s) if sig else "-"))
     print(f"{'level':12} {'archetype':18} col  cre spl lnd avgCMC curve(1..6+)        U  R M  signature")

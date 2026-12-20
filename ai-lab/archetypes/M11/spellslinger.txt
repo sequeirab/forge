@@ -2,8 +2,8 @@ Name: Spellslinger Burn
 Plan: Burn the opponent's creatures early, then the opponent. Creatures that reward noncombat damage
   (Chandra's Spitfire, Fire Servant) and card selection keep the burn flowing.
 Signature: Magma Phoenix (Beginner), Ancient Hellkite (Amateur), Chandra Nalaar (Intermediate)
-Colors: R | UR | UR
-Lands: 24 | 23 | 23
+Colors: R | UR | UR | UR | UR | UR
+Lands: 24 | 23 | 23 | 23 | 23 | 23
 
 [Beginner]
 4 Goblin Piker
@@ -43,12 +43,9 @@ Lands: 24 | 23 | 23
 4 Lightning Bolt
 3 Chandra's Outrage
 2 Fireball
-2 Combust
 3 Chandra's Spitfire
 3 Prodigal Pyromancer
 3 Fire Servant
-2 Preordain
-2 Mana Leak
 3 Aether Adept
 1 Ancient Hellkite
 1 Magma Phoenix
@@ -56,3 +53,56 @@ Lands: 24 | 23 | 23
 1 Chandra Nalaar *
 2 Lava Axe
 2 Vulshok Berserker
+2 Ember Hauler
+2 Cyclops Gladiator
+2 Air Servant
+
+[Advanced]
+4 Lightning Bolt
+4 Chandra's Outrage
+2 Fireball
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+3 Fire Servant
+2 Ember Hauler
+2 Cyclops Gladiator
+2 Magma Phoenix
+2 Ancient Hellkite
+2 Chandra Nalaar *
+2 Air Servant
+2 Aether Adept
+2 Fiery Hellhound
+2 Mana Leak
+
+[Expert]
+4 Lightning Bolt
+4 Chandra's Outrage
+3 Fireball
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+3 Fire Servant
+2 Ember Hauler
+3 Cyclops Gladiator
+2 Magma Phoenix
+2 Ancient Hellkite
+2 Chandra Nalaar
+1 Inferno Titan *
+2 Air Servant
+2 Aether Adept
+1 Mana Leak
+
+[Champion]
+4 Lightning Bolt
+4 Chandra's Outrage
+3 Fireball
+3 Chandra's Spitfire
+4 Prodigal Pyromancer
+3 Fire Servant
+4 Cyclops Gladiator
+2 Magma Phoenix
+2 Ancient Hellkite
+2 Chandra Nalaar
+2 Inferno Titan *
+1 Frost Titan
+2 Aether Adept
+1 Combust

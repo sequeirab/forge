@@ -1,0 +1,20 @@
+[metadata]
+Name=M11 Champion Spellslinger Burn
+Description=Burn the opponent's creatures early, then the opponent. Creatures that reward noncombat damage (Chandra's Spitfire, Fire Servant) and card selection keep the burn flowing.
+[Main]
+4 Lightning Bolt|M11
+4 Chandra's Outrage|M11
+3 Fireball|M11
+3 Chandra's Spitfire|M11
+4 Prodigal Pyromancer|M11
+3 Fire Servant|M11
+4 Cyclops Gladiator|M11
+2 Magma Phoenix|M11
+2 Ancient Hellkite|M11
+2 Chandra Nalaar|M11
+2 Inferno Titan|M11
+1 Frost Titan|M11
+2 Aether Adept|M11
+1 Combust|M11
+2 Island|M11
+21 Mountain|M11

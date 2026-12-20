@@ -5,12 +5,9 @@ Description=Burn the opponent's creatures early, then the opponent. Creatures th
 4 Lightning Bolt|M11
 3 Chandra's Outrage|M11
 2 Fireball|M11
-2 Combust|M11
 3 Chandra's Spitfire|M11
 3 Prodigal Pyromancer|M11
 3 Fire Servant|M11
-2 Preordain|M11
-2 Mana Leak|M11
 3 Aether Adept|M11
 1 Ancient Hellkite|M11
 1 Magma Phoenix|M11
@@ -18,5 +15,8 @@ Description=Burn the opponent's creatures early, then the opponent. Creatures th
 1 Chandra Nalaar|M11
 2 Lava Axe|M11
 2 Vulshok Berserker|M11
-4 Island|M11
-19 Mountain|M11
+2 Ember Hauler|M11
+2 Cyclops Gladiator|M11
+2 Air Servant|M11
+3 Island|M11
+20 Mountain|M11

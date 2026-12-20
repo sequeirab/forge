@@ -24,16 +24,6 @@ M11 Amateur Ramp Stompy.dck,Breath of Fire.dck,9,7
 M11 Amateur Ramp Stompy.dck,Power of Prophecy.dck,8,8
 M11 Amateur Ramp Stompy.dck,Reign of Vampirism.dck,11,5
 M11 Amateur Ramp Stompy.dck,Stampede of Beasts.dck,12,4
-M11 Intermediate Aura Voltron.dck,Blades of Victory.dck,9,7
-M11 Intermediate Aura Voltron.dck,Breath of Fire.dck,8,8
-M11 Intermediate Aura Voltron.dck,Power of Prophecy.dck,10,6
-M11 Intermediate Aura Voltron.dck,Reign of Vampirism.dck,16,0
-M11 Intermediate Aura Voltron.dck,Stampede of Beasts.dck,14,2
-M11 Intermediate Spellslinger Burn.dck,Blades of Victory.dck,8,8
-M11 Intermediate Spellslinger Burn.dck,Breath of Fire.dck,7,9
-M11 Intermediate Spellslinger Burn.dck,Power of Prophecy.dck,12,4
-M11 Intermediate Spellslinger Burn.dck,Reign of Vampirism.dck,9,7
-M11 Intermediate Spellslinger Burn.dck,Stampede of Beasts.dck,11,5
 M11 Beginner Control.dck,Blades of Victory.dck,7,9
 M11 Beginner Control.dck,Breath of Fire.dck,7,9
 M11 Beginner Control.dck,Power of Prophecy.dck,6,10
@@ -124,11 +114,6 @@ M11 Intermediate Goblin Rush.dck,Breath of Fire.dck,10,6
 M11 Intermediate Goblin Rush.dck,Power of Prophecy.dck,9,7
 M11 Intermediate Goblin Rush.dck,Reign of Vampirism.dck,12,4
 M11 Intermediate Goblin Rush.dck,Stampede of Beasts.dck,13,3
-M11 Intermediate Skies.dck,Blades of Victory.dck,11,5
-M11 Intermediate Skies.dck,Breath of Fire.dck,11,5
-M11 Intermediate Skies.dck,Power of Prophecy.dck,14,2
-M11 Intermediate Skies.dck,Reign of Vampirism.dck,12,4
-M11 Intermediate Skies.dck,Stampede of Beasts.dck,12,4
 M11 Amateur Grave Robbers.dck,Blades of Victory.dck,3,13
 M11 Amateur Grave Robbers.dck,Breath of Fire.dck,9,7
 M11 Amateur Grave Robbers.dck,Power of Prophecy.dck,9,7
@@ -149,3 +134,168 @@ M11 Intermediate Ramp Stompy.dck,Breath of Fire.dck,13,3
 M11 Intermediate Ramp Stompy.dck,Power of Prophecy.dck,14,2
 M11 Intermediate Ramp Stompy.dck,Reign of Vampirism.dck,14,2
 M11 Intermediate Ramp Stompy.dck,Stampede of Beasts.dck,12,4
+M11 Intermediate Spellslinger Burn.dck,Blades of Victory.dck,5,11
+M11 Intermediate Spellslinger Burn.dck,Breath of Fire.dck,8,8
+M11 Intermediate Spellslinger Burn.dck,Power of Prophecy.dck,7,9
+M11 Intermediate Spellslinger Burn.dck,Reign of Vampirism.dck,7,9
+M11 Intermediate Spellslinger Burn.dck,Stampede of Beasts.dck,13,3
+M11 Intermediate Aura Voltron.dck,Blades of Victory.dck,10,6
+M11 Intermediate Aura Voltron.dck,Breath of Fire.dck,10,6
+M11 Intermediate Aura Voltron.dck,Power of Prophecy.dck,11,5
+M11 Intermediate Aura Voltron.dck,Reign of Vampirism.dck,14,2
+M11 Intermediate Aura Voltron.dck,Stampede of Beasts.dck,13,3
+M11 Intermediate Skies.dck,Blades of Victory.dck,13,3
+M11 Intermediate Skies.dck,Breath of Fire.dck,12,4
+M11 Intermediate Skies.dck,Power of Prophecy.dck,10,6
+M11 Intermediate Skies.dck,Reign of Vampirism.dck,12,4
+M11 Intermediate Skies.dck,Stampede of Beasts.dck,12,4
+M11 Advanced Aura Voltron.dck,Blades of Victory.dck,7,1
+M11 Advanced Aura Voltron.dck,Breath of Fire.dck,5,3
+M11 Advanced Aura Voltron.dck,Power of Prophecy.dck,6,2
+M11 Advanced Aura Voltron.dck,Reign of Vampirism.dck,6,2
+M11 Advanced Aura Voltron.dck,Stampede of Beasts.dck,5,3
+M11 Advanced Control.dck,Blades of Victory.dck,8,0
+M11 Advanced Control.dck,Breath of Fire.dck,4,4
+M11 Advanced Control.dck,Power of Prophecy.dck,6,2
+M11 Advanced Control.dck,Reign of Vampirism.dck,6,2
+M11 Advanced Control.dck,Stampede of Beasts.dck,7,1
+M11 Advanced Evasion Tempo.dck,Blades of Victory.dck,4,4
+M11 Advanced Evasion Tempo.dck,Breath of Fire.dck,5,3
+M11 Advanced Evasion Tempo.dck,Power of Prophecy.dck,7,1
+M11 Advanced Evasion Tempo.dck,Reign of Vampirism.dck,8,0
+M11 Advanced Evasion Tempo.dck,Stampede of Beasts.dck,3,5
+M11 Advanced Goblin Rush.dck,Blades of Victory.dck,6,2
+M11 Advanced Goblin Rush.dck,Breath of Fire.dck,7,1
+M11 Advanced Goblin Rush.dck,Power of Prophecy.dck,6,2
+M11 Advanced Goblin Rush.dck,Reign of Vampirism.dck,6,2
+M11 Advanced Goblin Rush.dck,Stampede of Beasts.dck,7,1
+M11 Advanced Grave Robbers.dck,Blades of Victory.dck,3,5
+M11 Advanced Grave Robbers.dck,Breath of Fire.dck,6,2
+M11 Advanced Grave Robbers.dck,Power of Prophecy.dck,5,3
+M11 Advanced Grave Robbers.dck,Reign of Vampirism.dck,6,2
+M11 Advanced Grave Robbers.dck,Stampede of Beasts.dck,6,2
+M11 Advanced Lifegain.dck,Blades of Victory.dck,8,0
+M11 Advanced Lifegain.dck,Breath of Fire.dck,6,2
+M11 Advanced Lifegain.dck,Power of Prophecy.dck,4,4
+M11 Advanced Lifegain.dck,Reign of Vampirism.dck,6,2
+M11 Advanced Lifegain.dck,Stampede of Beasts.dck,6,2
+M11 Advanced Ramp Stompy.dck,Blades of Victory.dck,5,3
+M11 Advanced Ramp Stompy.dck,Breath of Fire.dck,6,2
+M11 Advanced Ramp Stompy.dck,Power of Prophecy.dck,6,2
+M11 Advanced Ramp Stompy.dck,Reign of Vampirism.dck,8,0
+M11 Advanced Ramp Stompy.dck,Stampede of Beasts.dck,8,0
+M11 Advanced Skies.dck,Blades of Victory.dck,7,1
+M11 Advanced Skies.dck,Breath of Fire.dck,5,3
+M11 Advanced Skies.dck,Power of Prophecy.dck,7,1
+M11 Advanced Skies.dck,Reign of Vampirism.dck,6,2
+M11 Advanced Skies.dck,Stampede of Beasts.dck,7,1
+M11 Advanced Spellslinger Burn.dck,Blades of Victory.dck,6,2
+M11 Advanced Spellslinger Burn.dck,Breath of Fire.dck,3,5
+M11 Advanced Spellslinger Burn.dck,Power of Prophecy.dck,5,3
+M11 Advanced Spellslinger Burn.dck,Reign of Vampirism.dck,7,1
+M11 Advanced Spellslinger Burn.dck,Stampede of Beasts.dck,4,4
+M11 Advanced Vampire Horde.dck,Blades of Victory.dck,5,3
+M11 Advanced Vampire Horde.dck,Breath of Fire.dck,6,2
+M11 Advanced Vampire Horde.dck,Power of Prophecy.dck,7,1
+M11 Advanced Vampire Horde.dck,Reign of Vampirism.dck,7,1
+M11 Advanced Vampire Horde.dck,Stampede of Beasts.dck,7,1
+M11 Expert Aura Voltron.dck,Blades of Victory.dck,8,0
+M11 Expert Aura Voltron.dck,Breath of Fire.dck,5,3
+M11 Expert Aura Voltron.dck,Power of Prophecy.dck,4,4
+M11 Expert Aura Voltron.dck,Reign of Vampirism.dck,4,4
+M11 Expert Aura Voltron.dck,Stampede of Beasts.dck,6,2
+M11 Expert Control.dck,Blades of Victory.dck,8,0
+M11 Expert Control.dck,Breath of Fire.dck,7,1
+M11 Expert Control.dck,Power of Prophecy.dck,8,0
+M11 Expert Control.dck,Reign of Vampirism.dck,7,1
+M11 Expert Control.dck,Stampede of Beasts.dck,6,2
+M11 Expert Evasion Tempo.dck,Blades of Victory.dck,6,2
+M11 Expert Evasion Tempo.dck,Breath of Fire.dck,6,2
+M11 Expert Evasion Tempo.dck,Power of Prophecy.dck,8,0
+M11 Expert Evasion Tempo.dck,Reign of Vampirism.dck,4,4
+M11 Expert Evasion Tempo.dck,Stampede of Beasts.dck,7,1
+M11 Expert Goblin Rush.dck,Blades of Victory.dck,6,2
+M11 Expert Goblin Rush.dck,Breath of Fire.dck,5,3
+M11 Expert Goblin Rush.dck,Power of Prophecy.dck,5,3
+M11 Expert Goblin Rush.dck,Reign of Vampirism.dck,4,4
+M11 Expert Goblin Rush.dck,Stampede of Beasts.dck,8,0
+M11 Expert Grave Robbers.dck,Blades of Victory.dck,7,1
+M11 Expert Grave Robbers.dck,Breath of Fire.dck,7,1
+M11 Expert Grave Robbers.dck,Power of Prophecy.dck,6,2
+M11 Expert Grave Robbers.dck,Reign of Vampirism.dck,6,2
+M11 Expert Grave Robbers.dck,Stampede of Beasts.dck,7,1
+M11 Expert Lifegain.dck,Blades of Victory.dck,8,0
+M11 Expert Lifegain.dck,Breath of Fire.dck,5,3
+M11 Expert Lifegain.dck,Power of Prophecy.dck,5,3
+M11 Expert Lifegain.dck,Reign of Vampirism.dck,4,4
+M11 Expert Lifegain.dck,Stampede of Beasts.dck,6,2
+M11 Expert Ramp Stompy.dck,Blades of Victory.dck,7,1
+M11 Expert Ramp Stompy.dck,Breath of Fire.dck,7,1
+M11 Expert Ramp Stompy.dck,Power of Prophecy.dck,7,1
+M11 Expert Ramp Stompy.dck,Reign of Vampirism.dck,5,3
+M11 Expert Ramp Stompy.dck,Stampede of Beasts.dck,6,2
+M11 Expert Skies.dck,Blades of Victory.dck,6,2
+M11 Expert Skies.dck,Breath of Fire.dck,4,4
+M11 Expert Skies.dck,Power of Prophecy.dck,6,2
+M11 Expert Skies.dck,Reign of Vampirism.dck,5,3
+M11 Expert Skies.dck,Stampede of Beasts.dck,8,0
+M11 Expert Spellslinger Burn.dck,Blades of Victory.dck,5,3
+M11 Expert Spellslinger Burn.dck,Breath of Fire.dck,6,2
+M11 Expert Spellslinger Burn.dck,Power of Prophecy.dck,7,1
+M11 Expert Spellslinger Burn.dck,Reign of Vampirism.dck,6,2
+M11 Expert Spellslinger Burn.dck,Stampede of Beasts.dck,5,3
+M11 Expert Vampire Horde.dck,Blades of Victory.dck,8,0
+M11 Expert Vampire Horde.dck,Breath of Fire.dck,6,2
+M11 Expert Vampire Horde.dck,Power of Prophecy.dck,6,2
+M11 Expert Vampire Horde.dck,Reign of Vampirism.dck,7,1
+M11 Expert Vampire Horde.dck,Stampede of Beasts.dck,5,3
+M11 Champion Aura Voltron.dck,Blades of Victory.dck,7,1
+M11 Champion Aura Voltron.dck,Breath of Fire.dck,7,1
+M11 Champion Aura Voltron.dck,Power of Prophecy.dck,4,4
+M11 Champion Aura Voltron.dck,Reign of Vampirism.dck,7,1
+M11 Champion Aura Voltron.dck,Stampede of Beasts.dck,7,1
+M11 Champion Control.dck,Blades of Victory.dck,6,2
+M11 Champion Control.dck,Breath of Fire.dck,5,3
+M11 Champion Control.dck,Power of Prophecy.dck,7,1
+M11 Champion Control.dck,Reign of Vampirism.dck,7,1
+M11 Champion Control.dck,Stampede of Beasts.dck,7,1
+M11 Champion Evasion Tempo.dck,Blades of Victory.dck,7,1
+M11 Champion Evasion Tempo.dck,Breath of Fire.dck,7,1
+M11 Champion Evasion Tempo.dck,Power of Prophecy.dck,7,1
+M11 Champion Evasion Tempo.dck,Reign of Vampirism.dck,6,2
+M11 Champion Evasion Tempo.dck,Stampede of Beasts.dck,7,1
+M11 Champion Goblin Rush.dck,Blades of Victory.dck,6,2
+M11 Champion Goblin Rush.dck,Breath of Fire.dck,5,3
+M11 Champion Goblin Rush.dck,Power of Prophecy.dck,4,4
+M11 Champion Goblin Rush.dck,Reign of Vampirism.dck,3,5
+M11 Champion Goblin Rush.dck,Stampede of Beasts.dck,6,2
+M11 Champion Grave Robbers.dck,Blades of Victory.dck,5,3
+M11 Champion Grave Robbers.dck,Breath of Fire.dck,4,4
+M11 Champion Grave Robbers.dck,Power of Prophecy.dck,5,3
+M11 Champion Grave Robbers.dck,Reign of Vampirism.dck,6,2
+M11 Champion Grave Robbers.dck,Stampede of Beasts.dck,8,0
+M11 Champion Lifegain.dck,Blades of Victory.dck,6,2
+M11 Champion Lifegain.dck,Breath of Fire.dck,8,0
+M11 Champion Lifegain.dck,Power of Prophecy.dck,6,2
+M11 Champion Lifegain.dck,Reign of Vampirism.dck,6,2
+M11 Champion Lifegain.dck,Stampede of Beasts.dck,7,1
+M11 Champion Ramp Stompy.dck,Blades of Victory.dck,6,2
+M11 Champion Ramp Stompy.dck,Breath of Fire.dck,7,1
+M11 Champion Ramp Stompy.dck,Power of Prophecy.dck,4,4
+M11 Champion Ramp Stompy.dck,Reign of Vampirism.dck,7,1
+M11 Champion Ramp Stompy.dck,Stampede of Beasts.dck,8,0
+M11 Champion Skies.dck,Blades of Victory.dck,6,2
+M11 Champion Skies.dck,Breath of Fire.dck,7,1
+M11 Champion Skies.dck,Power of Prophecy.dck,5,3
+M11 Champion Skies.dck,Reign of Vampirism.dck,8,0
+M11 Champion Skies.dck,Stampede of Beasts.dck,8,0
+M11 Champion Spellslinger Burn.dck,Blades of Victory.dck,5,3
+M11 Champion Spellslinger Burn.dck,Breath of Fire.dck,8,0
+M11 Champion Spellslinger Burn.dck,Power of Prophecy.dck,5,3
+M11 Champion Spellslinger Burn.dck,Reign of Vampirism.dck,6,2
+M11 Champion Spellslinger Burn.dck,Stampede of Beasts.dck,5,3
+M11 Champion Vampire Horde.dck,Blades of Victory.dck,5,3
+M11 Champion Vampire Horde.dck,Breath of Fire.dck,6,2
+M11 Champion Vampire Horde.dck,Power of Prophecy.dck,7,1
+M11 Champion Vampire Horde.dck,Reign of Vampirism.dck,7,1
+M11 Champion Vampire Horde.dck,Stampede of Beasts.dck,6,2

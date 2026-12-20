@@ -2,8 +2,8 @@ Name: Aura Voltron
 Plan: Build one creature the opponent can't answer: hexproof Sacred Wolf or protection knights,
   then stack auras and equipment on it and attack.
 Signature: Overwhelming Stampede (Beginner), Knight Exemplar (Amateur), Garruk Wildspeaker (Intermediate)
-Colors: G | GW | GW
-Lands: 23 | 23 | 23
+Colors: G | GW | GW | GW | GW | GW
+Lands: 23 | 23 | 23 | 19 | 19 | 19
 
 [Beginner]
 4 Sacred Wolf
@@ -42,12 +42,59 @@ Lands: 23 | 23 | 23
 3 Cudgel Troll
 3 Garruk's Companion
 2 Knight Exemplar
-2 Elite Vanguard
 4 Armored Ascension
 1 Dryad's Favor
 4 Pacifism
 1 Sword of Vengeance
-1 Honor of the Pure
 1 Garruk Wildspeaker *
 4 Serra Angel
 4 Garruk's Packleader
+1 Obstinate Baloth
+2 Llanowar Elves
+
+[Advanced]
+4 Sacred Wolf
+3 White Knight
+3 Knight Exemplar
+3 Garruk's Companion
+2 Cudgel Troll
+2 Llanowar Elves
+4 Armored Ascension
+4 Pacifism
+2 Sword of Vengeance
+2 Obstinate Baloth
+4 Serra Angel
+2 Garruk's Packleader
+2 Garruk Wildspeaker *
+4 Sunpetal Grove
+
+[Expert]
+4 Sacred Wolf
+2 White Knight
+4 Knight Exemplar
+3 Garruk's Companion
+3 Llanowar Elves
+4 Armored Ascension
+4 Pacifism
+2 Sword of Vengeance
+3 Obstinate Baloth
+4 Serra Angel
+2 Garruk Wildspeaker *
+1 Baneslayer Angel
+1 Overwhelming Stampede
+4 Sunpetal Grove
+
+[Champion]
+4 Sacred Wolf
+4 Knight Exemplar
+3 Garruk's Companion
+4 Llanowar Elves
+4 Armored Ascension
+4 Pacifism
+2 Sword of Vengeance
+4 Obstinate Baloth
+3 Serra Angel
+2 Garruk Wildspeaker *
+2 Baneslayer Angel
+1 Ajani Goldmane
+4 Sunpetal Grove

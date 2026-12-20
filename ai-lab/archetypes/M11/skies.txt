@@ -2,8 +2,8 @@ Name: Skies
 Plan: Evasive aggro. Cheap fliers come down early and attack over the ground; pump spells and
   Pacifism clear the way. Ground creatures only hold the fort.
 Signature: Vengeful Archon (Beginner), Angelic Arbiter (Amateur), Baneslayer Angel (Intermediate)
-Colors: W | WU | WU
-Lands: 25 | 22 | 23
+Colors: W | WU | WU | WU | WU | WU
+Lands: 25 | 22 | 23 | 20 | 19 | 20
 
 [Beginner]
 2 Stormfront Pegasus
@@ -49,10 +49,57 @@ Lands: 25 | 22 | 23
 2 Angelic Arbiter
 1 Conundrum Sphinx
 1 Baneslayer Angel *
-2 Pacifism
+4 Pacifism
 2 Condemn
 2 Mana Leak
 1 Honor of the Pure
-1 Mighty Leap
 4 Wild Griffin
-1 Siege Mastodon
+
+[Advanced]
+4 Stormfront Pegasus
+4 Wild Griffin
+4 Assault Griffin
+2 Cloud Crusader
+4 Serra Angel
+2 Air Servant
+2 Angelic Arbiter
+2 Conundrum Sphinx
+2 Honor of the Pure
+2 Baneslayer Angel *
+4 Pacifism
+2 Condemn
+2 Mana Leak
+4 Glacial Fortress
+
+[Expert]
+4 Stormfront Pegasus
+4 Wild Griffin
+3 Assault Griffin
+2 Cloud Crusader
+4 Serra Angel
+2 Air Servant
+2 Angelic Arbiter
+2 Conundrum Sphinx
+3 Honor of the Pure
+2 Baneslayer Angel
+1 Sun Titan *
+4 Pacifism
+2 Condemn
+2 Mana Leak
+4 Glacial Fortress
+
+[Champion]
+4 Stormfront Pegasus
+4 Wild Griffin
+2 Assault Griffin
+4 Serra Angel
+3 Baneslayer Angel *
+1 Sun Titan
+2 Angelic Arbiter
+2 Conundrum Sphinx
+4 Honor of the Pure
+2 Knight Exemplar
+4 Pacifism
+2 Condemn
+2 Mana Leak
+4 Glacial Fortress

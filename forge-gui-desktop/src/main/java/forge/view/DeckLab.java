@@ -31,7 +31,8 @@ import forge.player.GamePlayerUtil;
  *     [drop=N: leave out each color's N best-ranked cards] (see gen() for the options)
  * decklab rate GAMES_PER_SEAT GAUNTLET_DIR AI_PROFILE DECK.dck ...
  *     plays every deck against every gauntlet deck, GAMES_PER_SEAT games in each seat, both sides
- *     using AI_PROFILE (or CANDIDATE_AI:GAUNTLET_AI); prints one "RATE deck opponent wins losses" line per pairing.
+ *     using AI_PROFILE (or CANDIDATE_AI:GAUNTLET_AI, each optionally with +hand=N / +life=N handicaps);
+ *     prints one "RATE deck opponent wins losses" line per pairing.
  * </pre>
  */
 public final class DeckLab {
@@ -182,13 +183,27 @@ public final class DeckLab {
         return names.toArray(new String[0]);
     }
 
+    private static void applyHandicaps(final RegisteredPlayer rp, final String[] spec) {
+        for (int k = 1; k < spec.length; k++) {
+            String[] kv = spec[k].split("=");
+            if ("hand".equals(kv[0])) {
+                rp.setStartingHand(Integer.parseInt(kv[1]));
+            } else if ("life".equals(kv[0])) {
+                rp.setStartingLife(Integer.parseInt(kv[1]));
+            }
+        }
+    }
+
     private static void rate(final String[] a) {
         int games = Integer.parseInt(a[0]);
         File[] gauntlet = new File(a[1]).listFiles((d, n) -> n.endsWith(".dck"));
         // "Default" = same AI for both; "RolloutBoth:Default" = candidates' AI : gauntlet's AI
+        // each side: PROFILE[+hand=N][+life=N], e.g. "BossShuffle+hand=8:LadderExpert75"
         String[] profiles = a[2].split(":");
-        String profile = profiles[0];
-        String oppProfile = profiles.length > 1 ? profiles[1] : profiles[0];
+        String[] meSpec = profiles[0].split("\\+");
+        String[] oppSpec = (profiles.length > 1 ? profiles[1] : profiles[0]).split("\\+");
+        String profile = meSpec[0];
+        String oppProfile = oppSpec[0];
         Arrays.sort(gauntlet);
         for (int i = 3; i < a.length; i++) {
             File cand = new File(a[i]);
@@ -204,6 +219,8 @@ public final class DeckLab {
                     rpMe.setPlayer(me);
                     RegisteredPlayer rpThem = new RegisteredPlayer(o);
                     rpThem.setPlayer(them);
+                    applyHandicaps(rpMe, meSpec);
+                    applyHandicaps(rpThem, oppSpec);
                     if (seat == 0) {
                         pp.add(rpMe);
                         pp.add(rpThem);

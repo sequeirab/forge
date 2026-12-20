@@ -2,8 +2,8 @@ Name: Grave Robbers
 Plan: Attrition midrange. Trade creatures freely, then bring the best ones back (Gravedigger, Rise
   from the Grave); deathtouch and removal make every trade favourable.
 Signature: Royal Assassin (Beginner), Mitotic Slime (Amateur), Grave Titan (Intermediate)
-Colors: B | BG | BG
-Lands: 25 | 24 | 24
+Colors: B | BG | BG | BG | BG | BG
+Lands: 25 | 24 | 24 | 24 | 24 | 24
 
 [Beginner]
 4 Gravedigger
@@ -54,3 +54,49 @@ Lands: 25 | 24 | 24
 1 Grave Titan *
 2 Howling Banshee
 2 Child of Night
+
+[Advanced]
+4 Gravedigger
+2 Child of Night
+4 Liliana's Specter
+3 Greater Basilisk
+2 Acidic Slime
+2 Cudgel Troll
+3 Mitotic Slime
+3 Obstinate Baloth
+2 Garruk's Packleader
+4 Doom Blade
+2 Royal Assassin
+2 Grave Titan *
+1 Nature's Spiral
+2 Llanowar Elves
+
+[Expert]
+4 Gravedigger
+2 Child of Night
+4 Liliana's Specter
+3 Greater Basilisk
+2 Acidic Slime
+3 Mitotic Slime
+4 Obstinate Baloth
+2 Royal Assassin
+2 Garruk's Packleader
+4 Doom Blade
+2 Grave Titan *
+1 Liliana Vess
+3 Llanowar Elves
+
+[Champion]
+4 Gravedigger
+4 Liliana's Specter
+3 Greater Basilisk
+3 Mitotic Slime
+4 Obstinate Baloth
+2 Royal Assassin
+4 Doom Blade
+3 Grave Titan *
+1 Liliana Vess
+1 Primeval Titan
+4 Llanowar Elves
+2 Acidic Slime
+1 Garruk Wildspeaker
