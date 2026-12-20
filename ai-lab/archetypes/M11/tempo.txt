@@ -61,16 +61,16 @@ Lands: 25 | 23 | 23 | 19 | 19 | 19
 [Advanced]
 4 Merfolk Spy
 4 Scroll Thief
-4 Merfolk Sovereign
+3 Merfolk Sovereign
 4 Liliana's Specter
 2 Howling Banshee
 3 Aether Adept
-4 Doom Blade
+3 Doom Blade
 2 Royal Assassin
 2 Mana Leak
-2 Jace's Ingenuity
-2 Jace Beleren *
-2 Maritime Guard
+3 Jace's Ingenuity
+1 Jace Beleren *
+4 Maritime Guard
 2 Nightwing Shade
 4 Drowned Catacomb
 
@@ -79,16 +79,17 @@ Lands: 25 | 23 | 23 | 19 | 19 | 19
 4 Scroll Thief
 4 Merfolk Sovereign
 4 Liliana's Specter
+2 Howling Banshee
 3 Aether Adept
-4 Doom Blade
+3 Doom Blade
 2 Royal Assassin
 2 Mana Leak
-2 Jace's Ingenuity
+1 Jace's Ingenuity
 2 Jace Beleren *
-1 Liliana Vess
 2 Conundrum Sphinx
-3 Maritime Guard
+3 Nightwing Shade
 4 Drowned Catacomb
+1 Maritime Guard
 
 [Champion]
 4 Merfolk Spy
@@ -100,8 +101,9 @@ Lands: 25 | 23 | 23 | 19 | 19 | 19
 2 Royal Assassin
 2 Mana Leak
 2 Jace Beleren *
-2 Liliana Vess
+1 Liliana Vess
 2 Conundrum Sphinx
-1 Frost Titan
-3 Maritime Guard
 4 Drowned Catacomb
+2 Howling Banshee
+2 Nightwing Shade
+1 Jace's Ingenuity

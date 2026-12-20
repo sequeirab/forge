@@ -4,8 +4,8 @@ Template: header lines (Name, Plan, Signature, Colors: Beginner | Amateur | Inte
 then one [Level] section per level with "N Card Name" lines; "*" marks the signature card.
 Rules checked per level: only cards of the set, at most 4 copies, the level's colors (Beginner mono),
 60 cards, rarity budget for non-land cards (Beginner: <=4 uncommon copies, exactly 1 rare, no mythic;
-Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advanced: <=8 rare, <=2 mythic;
-Expert: <=12 rare, <=3 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
+Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advanced: <=6 rare, <=1 mythic;
+Expert: <=9 rare, <=2 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
 "Lands:" is the number of basic lands, split by the colored mana symbols of the spells.
 
 Usage: python3 ai-lab/build_archetype_decks.py [SET=M11] [EDITION_FILE="Magic 2011"]
@@ -21,8 +21,8 @@ BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
     "Beginner": (4, (1, 1), 0),
     "Amateur": (None, (0, 2), 0),
     "Intermediate": (None, (0, 4), 1),
-    "Advanced": (None, (0, 8), 2),
-    "Expert": (None, (0, 12), 3),
+    "Advanced": (None, (0, 6), 1),
+    "Expert": (None, (0, 9), 2),
     "Champion": (None, (0, 99), 99),
 }
 

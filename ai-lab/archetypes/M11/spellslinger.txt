@@ -58,51 +58,48 @@ Lands: 24 | 23 | 23 | 23 | 23 | 23
 2 Air Servant
 
 [Advanced]
-4 Lightning Bolt
+3 Lightning Bolt
 4 Chandra's Outrage
 2 Fireball
-3 Chandra's Spitfire
-3 Prodigal Pyromancer
+4 Chandra's Spitfire
+4 Prodigal Pyromancer
 3 Fire Servant
-2 Ember Hauler
+4 Ember Hauler
 2 Cyclops Gladiator
 2 Magma Phoenix
-2 Ancient Hellkite
-2 Chandra Nalaar *
-2 Air Servant
+1 Ancient Hellkite
+1 Chandra Nalaar *
+4 Fiery Hellhound
 2 Aether Adept
-2 Fiery Hellhound
-2 Mana Leak
+1 Canyon Minotaur
 
 [Expert]
-4 Lightning Bolt
+3 Lightning Bolt
 4 Chandra's Outrage
-3 Fireball
-3 Chandra's Spitfire
-3 Prodigal Pyromancer
+2 Fireball
+4 Chandra's Spitfire
+4 Prodigal Pyromancer
 3 Fire Servant
-2 Ember Hauler
-3 Cyclops Gladiator
+3 Ember Hauler
+4 Cyclops Gladiator
 2 Magma Phoenix
-2 Ancient Hellkite
-2 Chandra Nalaar
+1 Chandra Nalaar
 1 Inferno Titan *
-2 Air Servant
+3 Fiery Hellhound
 2 Aether Adept
-1 Mana Leak
+1 Canyon Minotaur
 
 [Champion]
 4 Lightning Bolt
 4 Chandra's Outrage
 3 Fireball
-3 Chandra's Spitfire
+4 Chandra's Spitfire
 4 Prodigal Pyromancer
 3 Fire Servant
 4 Cyclops Gladiator
 2 Magma Phoenix
-2 Ancient Hellkite
-2 Chandra Nalaar
-2 Inferno Titan *
-1 Frost Titan
+1 Chandra Nalaar
+1 Inferno Titan *
+4 Fiery Hellhound
 2 Aether Adept
-1 Combust
+1 Ember Hauler
