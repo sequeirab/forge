@@ -31,10 +31,18 @@ to `ai-lab/npc-decks/M11-archetypes/`. Edit a template and re-run to change a de
 | Beginner | mono | yes | up to 4 copies | exactly 1 (the signature) | none |
 | Amateur | two | yes | yes | up to 2 copies | none |
 | Intermediate | two | yes | yes | up to 4 copies | up to 1 |
+| Advanced | two | yes | yes | up to 8 copies | up to 2 |
+| Expert | two | yes | yes | up to 12 copies | up to 3 |
+| Champion | two | yes | yes | no limit | no limit |
+
+Rare dual lands (M11's five checklands) do not count toward the rarity budget, so the allied-color
+archetypes (Skies, Vampires, Evasion Tempo, Ramp, Voltron) play them from Advanced on.
 
 Beginner decks show their theme but stay loose: two copies of the premium commons at most, more
 filler. Amateur has the full common/uncommon package with real multiples; Intermediate adds the
-rares, a mythic signature and the best removal.
+rares, a mythic signature and the best removal. Advanced, Expert and Champion keep each archetype's
+plan and upgrade it: more copies of its key rares, mythic finishers (Titans, Baneslayer Angel,
+planeswalkers) and dual lands, so each NPC's deck is recognisably the same plan, only stronger.
 
 ## Archetypes
 
@@ -54,6 +62,12 @@ Amateur/Intermediate.
 | Ramp Stompy | G | R-G | Elves and Cultivate into huge creatures | Protean Hydra / Protean Hydra / Inferno Titan |
 | Aura Voltron | G | G-W | hexproof or protected creature plus auras | Overwhelming Stampede / Knight Exemplar / Garruk Wildspeaker |
 
+Signatures at the top levels (Advanced / Expert / Champion): Skies Baneslayer Angel / Sun Titan /
+Baneslayer Angel; Lifegain Ajani Goldmane / Baneslayer Angel / Baneslayer Angel; Spellslinger Chandra
+Nalaar / Inferno Titan / Inferno Titan; Goblin Rush Goblin Chieftain (all); Vampires Liliana Vess /
+Grave Titan / Grave Titan; Grave Robbers Grave Titan (all); Evasion Tempo Jace Beleren (all); Control
+Frost Titan (all); Ramp Inferno Titan (all); Voltron Garruk Wildspeaker (all).
+
 ## Template format
 
 ```
@@ -68,23 +82,26 @@ Lands: 23 | 22 | 23          (basic lands, split by the spells' colored mana sym
 1 Vengeful Archon *          (* = signature card)
 ```
 
-## Ratings (stock AI on both sides, 80 games per deck vs the 5 M11 intro packs)
+## Ratings (stock AI on both sides vs the 5 M11 intro packs)
 
-`ai-lab/result_decks_M11_archetypes.csv`; each deck ±10%, each level average ±3%.
+`ai-lab/result_decks_M11_archetypes.csv`: 80 games per deck for the first three levels (±10% per
+deck, ±3% per level), 40 for the top three (±14% per deck, ±4% per level). Against the intro packs
+the top levels compress (the intro packs are an easy yardstick by then); the head-to-head ladder tests
+in `ai-lab/README.md` measure the real steps.
 
-| Archetype | Beginner | Amateur | Intermediate |
-|---|---|---|---|
-| Aura Voltron | 55% | 64% | 71% |
-| Control | 46% | 61% | 70% |
-| Evasion Tempo | 40% | 69% | 68% |
-| Goblin Rush | 54% | 57% | 72% |
-| Grave Robbers | 50% | 56% | 57% |
-| Lifegain | 51% | 61% | 68% |
-| Ramp Stompy | 57% | 62% | 78% |
-| Skies | 52% | 61% | 75% |
-| Spellslinger Burn | 38% | 65% | 59% |
-| Vampire Horde | 50% | 59% | 74% |
-| **Level average** | **49%** | **62%** | **69%** |
+| Archetype | Beginner | Amateur | Intermediate | Advanced | Expert | Champion |
+|---|---|---|---|---|---|---|
+| Aura Voltron | 55% | 64% | 72% | 72% | 68% | 80% |
+| Control | 46% | 61% | 70% | 78% | 90% | 80% |
+| Evasion Tempo | 40% | 69% | 68% | 68% | 78% | 85% |
+| Goblin Rush | 54% | 57% | 72% | 80% | 70% | 60% |
+| Grave Robbers | 50% | 56% | 57% | 65% | 82% | 70% |
+| Lifegain | 51% | 61% | 68% | 75% | 70% | 82% |
+| Ramp Stompy | 57% | 62% | 78% | 82% | 80% | 80% |
+| Skies | 52% | 61% | 74% | 80% | 72% | 85% |
+| Spellslinger Burn | 38% | 65% | 50% | 62% | 72% | 72% |
+| Vampire Horde | 50% | 59% | 74% | 80% | 80% | 78% |
+| **Level average** | **49%** | **62%** | **68%** | **74%** | **76%** | **77%** |
 
 Targets were Beginner 40-50%, Amateur 55-60%, Intermediate 65-70%. The intro packs score about 56% in
 the same test, so Beginner decks are a bit below an intro pack and Intermediate clearly above.
