@@ -164,6 +164,22 @@ decks to `ai-lab/npc-decks/M11-archetypes/`. Against the M11 intro packs (stock 
 average 49% / 62% / 69%. See `ai-lab/archetypes/M11/README.md` for the deck anatomy, rules and ratings. These
 replace the earlier generated decks in `ai-lab/npc-decks/M11/` as the recommended NPC decks.
 
+## M11 levels with their own decks (AI + deck, head-to-head)
+
+Each level plays its own AI with its own M11 archetype decks; every deck of a level meets every deck of
+the level below (100 pairings, 4 games each, seats swapped).
+
+| Step | Higher level | Lower level | Higher level wins |
+|---|---|---|---|
+| Amateur over Beginner | `Default` + Amateur decks | `LadderBeginner` (30% mistakes) + Beginner decks | 80% ±4% (too big) |
+| Amateur over Beginner | `Default` + Amateur decks | **`LadderBeginner15`** (15% mistakes) + Beginner decks | **74% ±4%** |
+| Intermediate over Amateur | `RolloutBoth` + Intermediate decks | `Default` + Amateur decks | **62% ±5%** |
+
+With decks, the Beginner level should use `LadderBeginner15`: the decks already supply part of the gap,
+and the 30% version overshoots. The Intermediate step is at the low end of the band: with the lookahead AI
+two Intermediate decks underperform (Spellslinger Burn 35%, Aura Voltron 45% against the Amateur decks)
+while Goblin Rush wins 80%. Files: `result_ladder_M11_*.csv`.
+
 ## How the lookahead works
 
 `forge-ai/src/main/java/forge/ai/simulation/RolloutAttackPlanner.java`, switched on by profile properties

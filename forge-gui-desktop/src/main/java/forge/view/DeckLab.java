@@ -31,7 +31,7 @@ import forge.player.GamePlayerUtil;
  *     [drop=N: leave out each color's N best-ranked cards] (see gen() for the options)
  * decklab rate GAMES_PER_SEAT GAUNTLET_DIR AI_PROFILE DECK.dck ...
  *     plays every deck against every gauntlet deck, GAMES_PER_SEAT games in each seat, both sides
- *     using AI_PROFILE; prints one "RATE deck opponent wins losses" line per pairing.
+ *     using AI_PROFILE (or CANDIDATE_AI:GAUNTLET_AI); prints one "RATE deck opponent wins losses" line per pairing.
  * </pre>
  */
 public final class DeckLab {
@@ -185,7 +185,10 @@ public final class DeckLab {
     private static void rate(final String[] a) {
         int games = Integer.parseInt(a[0]);
         File[] gauntlet = new File(a[1]).listFiles((d, n) -> n.endsWith(".dck"));
-        String profile = a[2];
+        // "Default" = same AI for both; "RolloutBoth:Default" = candidates' AI : gauntlet's AI
+        String[] profiles = a[2].split(":");
+        String profile = profiles[0];
+        String oppProfile = profiles.length > 1 ? profiles[1] : profiles[0];
         Arrays.sort(gauntlet);
         for (int i = 3; i < a.length; i++) {
             File cand = new File(a[i]);
@@ -195,7 +198,7 @@ public final class DeckLab {
                 int wins = 0, losses = 0;
                 for (int seat = 0; seat < 2; seat++) {
                     LobbyPlayer me = GamePlayerUtil.createAiPlayer("Candidate", 0, profile);
-                    LobbyPlayer them = GamePlayerUtil.createAiPlayer("Gauntlet", 1, profile);
+                    LobbyPlayer them = GamePlayerUtil.createAiPlayer("Gauntlet", 1, oppProfile);
                     List<RegisteredPlayer> pp = new ArrayList<>();
                     RegisteredPlayer rpMe = new RegisteredPlayer(d);
                     rpMe.setPlayer(me);

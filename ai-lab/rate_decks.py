@@ -2,6 +2,7 @@
 same AI profile on both sides. Uses `forge.jar decklab rate`, split over W JVMs.
 
 Usage: python3 ai-lab/rate_decks.py GAMES_PER_SEAT WORKERS GAUNTLET_DIR OUT.csv DECK_DIR_OR_FILE... [--ai Default]
+--ai CANDIDATE_AI:GAUNTLET_AI gives the two sides different AI profiles (e.g. --ai RolloutBoth:Default).
 Prints and writes one row per (deck, opponent); summarize with ai-lab/deck_report.py.
 """
 import csv, glob, os, subprocess, sys

@@ -14,7 +14,7 @@ for d, (w, l) in deck.items():
 def pct(w, l):
     n = w + l; p = w / n if n else 0
     return f"{p:.0%} ±{1.96 * math.sqrt(p * (1 - p) / max(n, 1)):.0%} ({w}-{l})"
-print("By level (win % vs the 5 M11 intro packs):")
+print("By level (win % vs the gauntlet decks):")
 for g in ["Beginner", "Amateur", "Intermediate", "Intro packs"]:
     if g in grp:
         print(f"  {g:13} {pct(*grp[g])}")
