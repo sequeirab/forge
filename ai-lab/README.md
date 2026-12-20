@@ -165,25 +165,39 @@ replace the earlier generated decks in `ai-lab/npc-decks/M11/` as the recommende
 
 ## M11 levels with their own decks (AI + deck, head-to-head)
 
-The complete M11 stage: each level plays its own AI with its own archetype decks
-(`ai-lab/npc-decks/M11-archetypes/`), and every deck of a level meets every deck of the level below,
-seats swapped. Target: each step 60-75%.
+The complete M11 stage. Each level plays its own AI with its own archetype decks
+(`ai-lab/npc-decks/M11-archetypes/`); every deck of a level meets every deck of the level below, seats
+swapped. Target: each step 60-75%.
+
+| Level | AI profile | Decks |
+|---|---|---|
+| Beginner | `LadderBeginner15`: stock AI, skips 15% of wanted plays and planned attacks | 1-Beginner |
+| Amateur | `Default`: stock AI | 2-Amateur |
+| Intermediate | `RolloutBoth`: lookahead on attacks and blocks | 3-Intermediate |
+| Advanced | `LadderAdvanced60`: lookahead on attacks, blocks and spells + mana smoothing on 60% of shuffles | 4-Advanced |
+| Expert | `LadderExpert100`: the same + mana smoothing on every shuffle | 5-Expert |
+| Champion | `LadderExpert100` + an 8-card opening hand (game setting) | 6-Champion |
 
 | Step | Higher level | Lower level | Higher level wins | Games |
 |---|---|---|---|---|
 | Amateur over Beginner | `Default` + Amateur decks | `LadderBeginner15` + Beginner decks | **74% ±4%** | 400 |
 | Intermediate over Amateur | `RolloutBoth` + Intermediate decks | `Default` + Amateur decks | **67% ±5%** | 400 |
-| Advanced over Intermediate | `RolloutAll` + Advanced decks | `RolloutBoth` + Intermediate decks | **60% ±7%** | 200 |
-| Expert over Advanced | `LadderExpert75` + Expert decks | `RolloutAll` + Advanced decks | **68% ±6%** | 200 |
-| Champion over Expert | `BossShuffle` + 8-card hand + Champion decks | `LadderExpert75` + Expert decks | **68% ±6%** | 200 |
+| Advanced over Intermediate | `LadderAdvanced60` + Advanced decks | `RolloutBoth` + Intermediate decks | **68% ±5%** | 400 |
+| Expert over Advanced | `LadderExpert100` + Expert decks | `LadderAdvanced60` + Advanced decks | **63% ±5%** | 400 |
+| Champion over Expert | `LadderExpert100` + 8-card hand + Champion decks | `LadderExpert100` + Expert decks | **67% ±7%** | 200 |
 
-All five steps are inside the band. Notes:
-- Beginner uses `LadderBeginner15` (15% skipped plays/attacks): with decks, the 30% version gave 80%.
-- The Champion's 8-card opening hand is a game setting (`RegisteredPlayer.setStartingHand(8)`), not part
-  of the profile; `decklab rate` takes it as `BossShuffle+hand=8`.
-- Advanced over Intermediate is the narrowest step (60%, the band's floor; 200 games, ±7%).
-- Deck and AI gaps do not simply add up: the decks alone give 54-60% per top step (stock AI on both
-  sides, `result_decks_M11_h2h_*.csv`) and the AIs alone 61-72%, yet the combined steps land at 60-68%.
+All five steps are inside the band. How it got there:
+- Beginner uses the 15% mistake rate: with decks, the 30% version (`LadderBeginner`) gave 80%.
+- Advanced with plain `RolloutAll` beat Intermediate only 58% ±5% (400 games, `result_ladder_M11_Advanced_vs_Intermediate.csv`);
+  stronger Advanced decks would have made Expert's decks no better than Advanced's, so Advanced got the
+  first step of the cheat ramp instead: mana smoothing on 60% of shuffles (68%).
+- Expert at 75% or 90% smoothing then beat that Advanced only 60% / 54% (200 games each): partial
+  smoothing differences are too small once both sides smooth. Full smoothing gives 63% over 400 games.
+- The Champion's extra opening card is `RegisteredPlayer.setStartingHand(8)` (also raises its maximum hand
+  size to 8); `decklab rate` takes it as `LadderExpert100+hand=8`. (The runs used the `BossShuffle`
+  profile, which has the same settings as `LadderExpert100`.)
+- Deck and AI gaps do not simply add up; the decks alone give 54-60% per top step (stock AI on both sides,
+  `result_decks_M11_h2h_*.csv`).
 
 Decks alone also rise at every level: 49% / 62% / 68% against the M11 intro packs for Beginner /
 Amateur / Intermediate, then Advanced beats Intermediate decks 60%, Expert beats Advanced 54% and
