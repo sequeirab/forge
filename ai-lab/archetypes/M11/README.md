@@ -31,8 +31,8 @@ to `ai-lab/npc-decks/M11-archetypes/`. Edit a template and re-run to change a de
 | Beginner | mono | yes | up to 4 copies | exactly 1 (the signature) | none |
 | Amateur | two | yes | yes | up to 2 copies | none |
 | Intermediate | two | yes | yes | up to 4 copies | up to 1 |
-| Advanced | two | yes | yes | up to 8 copies | up to 2 |
-| Expert | two | yes | yes | up to 12 copies | up to 3 |
+| Advanced | two | yes | yes | up to 6 copies | up to 1 |
+| Expert | two | yes | yes | up to 9 copies | up to 2 |
 | Champion | two | yes | yes | no limit | no limit |
 
 Rare dual lands (M11's five checklands) do not count toward the rarity budget, so the allied-color
@@ -41,32 +41,37 @@ archetypes (Skies, Vampires, Evasion Tempo, Ramp, Voltron) play them from Advanc
 Beginner decks show their theme but stay loose: two copies of the premium commons at most, more
 filler. Amateur has the full common/uncommon package with real multiples; Intermediate adds the
 rares, a mythic signature and the best removal. Advanced, Expert and Champion keep each archetype's
-plan and upgrade it: more copies of its key rares, mythic finishers (Titans, Baneslayer Angel,
-planeswalkers) and dual lands, so each NPC's deck is recognisably the same plan, only stronger.
+plan and upgrade it, so each NPC's deck is recognisably the same plan, only stronger:
+
+- Advanced: the Intermediate list plus more copies of its key rares, one mythic and dual lands.
+- Expert: more rares and a second mythic, but one premium removal spell fewer than Advanced/Champion.
+- Champion: the Expert list with the full removal suite and extra copies of the archetype's most
+  efficient cards.
+
+Lesson from testing: rarity is not strength in Forge's hands. Cheap efficient creatures and removal
+beat extra Titans and planeswalkers, which make lists clunky. "More mythics" alone left Champion no
+better than Expert (48-51%); the removal step and efficiency upgrades are what separate the top levels.
 
 ## Archetypes
 
 Each color has two Beginner archetypes, and each of M11's ten two-color pairs is used once at
 Amateur/Intermediate.
 
-| Archetype | Beginner | Amateur / Intermediate | Plan | Signature (B / A / I) |
+| Archetype | Beginner | Amateur to Champion | Plan | Signature (Beg / Am / Int / Adv / Exp / Ch) |
 |---|---|---|---|---|
-| Skies | W | W-U | evasive aggro: cheap fliers, pump, Pacifism | Vengeful Archon / Angelic Arbiter / Baneslayer Angel |
-| Lifegain | W | W-B | gain life every turn, grow Ajani's Pridemate, drain | Serra Ascendant / Serra Ascendant / Ajani Goldmane |
-| Spellslinger Burn | R | U-R | burn creatures, then the player; damage-reward creatures | Magma Phoenix / Ancient Hellkite / Chandra Nalaar |
-| Goblin Rush | R | R-W | fast Goblin swarm, team pumps, burn to finish | Goblin Chieftain (all) |
-| Vampire Horde | B | B-R | tribal aggro with sacrifice outlets | Captivating Vampire / Captivating Vampire / Liliana Vess |
-| Grave Robbers | B | B-G | attrition: trade, then rebuy with Gravedigger | Royal Assassin / Mitotic Slime / Grave Titan |
-| Mill | U | U-B | walls and Jace's Erasure, empty the library | Traumatize / Traumatize / Jace Beleren |
-| Control | U | G-U | counter, bounce, Mind Control; ramp into finishers | Stormtide Leviathan / Conundrum Sphinx / Frost Titan |
-| Ramp Stompy | G | R-G | Elves and Cultivate into huge creatures | Protean Hydra / Protean Hydra / Inferno Titan |
-| Aura Voltron | G | G-W | hexproof or protected creature plus auras | Overwhelming Stampede / Knight Exemplar / Garruk Wildspeaker |
+| Control | U | G-U | Counter, bounce and freeze the early threats; ramp (Intermediate/Amateur: green mana) into big finishers and steal the opponent's best creature with Mind Control | Stormtide Leviathan / Conundrum Sphinx / Frost Titan / Frost Titan / Frost Titan / Frost Titan |
+| Goblin Rush | R | R-W | Fast aggro | Goblin Chieftain / Goblin Chieftain / Goblin Chieftain / Goblin Chieftain / Goblin Chieftain / Goblin Chieftain |
+| Grave Robbers | B | B-G | Attrition midrange | Royal Assassin / Mitotic Slime / Grave Titan / Grave Titan / Grave Titan / Grave Titan |
+| Lifegain | W | W-B | Synergy | Serra Ascendant / Serra Ascendant / Ajani Goldmane / Ajani Goldmane / Baneslayer Angel / Baneslayer Angel |
+| Ramp Stompy | G | R-G | Accelerate with Llanowar Elves, Sylvan Ranger and Cultivate, then play creatures bigger than anything the opponent has; burn (Amateur/Intermediate) clears blockers | Protean Hydra / Protean Hydra / Inferno Titan / Inferno Titan / Inferno Titan / Inferno Titan |
+| Skies | W | W-U | Evasive aggro | Vengeful Archon / Angelic Arbiter / Baneslayer Angel / Baneslayer Angel / Baneslayer Angel / Baneslayer Angel |
+| Spellslinger Burn | R | U-R | Burn the opponent's creatures early, then the opponent | Magma Phoenix / Ancient Hellkite / Chandra Nalaar / Chandra Nalaar / Inferno Titan / Inferno Titan |
+| Evasion Tempo | U | U-B | Evasive pressure | Merfolk Sovereign / Merfolk Sovereign / Jace Beleren / Jace Beleren / Jace Beleren / Jace Beleren |
+| Vampire Horde | B | B-R | Tribal aggro | Captivating Vampire / Captivating Vampire / Liliana Vess / Liliana Vess / Grave Titan / Grave Titan |
+| Aura Voltron | G | G-W | Build one creature the opponent can't answer: hexproof Sacred Wolf or protection knights, then stack auras and equipment on it and attack | Overwhelming Stampede / Knight Exemplar / Garruk Wildspeaker / Garruk Wildspeaker / Garruk Wildspeaker / Garruk Wildspeaker |
 
-Signatures at the top levels (Advanced / Expert / Champion): Skies Baneslayer Angel / Sun Titan /
-Baneslayer Angel; Lifegain Ajani Goldmane / Baneslayer Angel / Baneslayer Angel; Spellslinger Chandra
-Nalaar / Inferno Titan / Inferno Titan; Goblin Rush Goblin Chieftain (all); Vampires Liliana Vess /
-Grave Titan / Grave Titan; Grave Robbers Grave Titan (all); Evasion Tempo Jace Beleren (all); Control
-Frost Titan (all); Ramp Inferno Titan (all); Voltron Garruk Wildspeaker (all).
+Mill was dropped after the first rating (15-22% at every level: M11 has too little mill for 60
+cards); Evasion Tempo took the blue Beginner slot and the U-B pair.
 
 ## Template format
 
@@ -115,7 +120,22 @@ How the levels got there (four rating rounds):
   Forge's AI pilots a plan matter more. Slow, grindy lists (Grave Robbers) needed cheaper creatures;
   aura-heavy Voltron needed sturdier threats.
 
-Open points: Grave Robbers barely climbs from Amateur to Intermediate (56% -> 57%), Spellslinger Burn's
-Intermediate list rates below its Amateur list (59% vs 65%), and Intermediate Ramp is high (78%). These
-are within the ±10% per-deck noise of their level, but worth watching. These ratings use the stock AI on
-both sides; in the game each level also has its own AI.
+Open points: per-deck numbers are noisy (±10-15%), and some archetypes are simply weaker than
+others at the same level (Spellslinger Burn and Grave Robbers at the top, against the Expert decks 42%),
+so a single NPC can rate below the average deck of the level beneath. The level averages climb
+consistently. These ratings use the stock AI on both sides; in the game each level also has its own AI.
+
+## Deck ladder: each level's decks against the level below (stock AI on both sides)
+
+Every deck of a level plays every deck of the level below, seats swapped. Files
+`ai-lab/result_decks_M11_h2h_*.csv`.
+
+| Step | Higher level's decks win |
+|---|---|
+| Advanced over Intermediate | 60% ±5% (400 games) |
+| Expert over Advanced | 54% ±3% (800 games) |
+| Champion over Expert | 54% ±3% (799 games) |
+
+For the first three levels the intro-pack ratings above show the climb (49% -> 62% -> 68%). The gaps at
+the top are small because M11's card pool runs out of upgrades; the level's AI (and the cheats at
+Expert/Champion) carry most of those steps, see the head-to-heads in `ai-lab/README.md`.
