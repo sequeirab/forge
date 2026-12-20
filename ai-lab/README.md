@@ -158,27 +158,36 @@ Re-check the combined steps (deck + AI) with real head-to-heads once the line-up
 
 ## M11 archetype decks
 
-`ai-lab/archetypes/M11/` holds 10 archetype templates (a plan, a signature card, and a card list for Beginner,
-Amateur and Intermediate); `python3 ai-lab/build_archetype_decks.py` checks the level rules and writes the 30
-decks to `ai-lab/npc-decks/M11-archetypes/`. Against the M11 intro packs (stock AI on both sides) the levels
-average 49% / 62% / 69%. See `ai-lab/archetypes/M11/README.md` for the deck anatomy, rules and ratings. These
+`ai-lab/archetypes/M11/` holds 10 archetype templates (a plan, a signature card, and a card list for each of
+the six levels); `python3 ai-lab/build_archetype_decks.py` checks the level rules and writes the 60 decks to
+`ai-lab/npc-decks/M11-archetypes/`. See `ai-lab/archetypes/M11/README.md` for the deck anatomy, rules and ratings. These
 replace the earlier generated decks in `ai-lab/npc-decks/M11/` as the recommended NPC decks.
 
 ## M11 levels with their own decks (AI + deck, head-to-head)
 
-Each level plays its own AI with its own M11 archetype decks; every deck of a level meets every deck of
-the level below (100 pairings, 4 games each, seats swapped).
+The complete M11 stage: each level plays its own AI with its own archetype decks
+(`ai-lab/npc-decks/M11-archetypes/`), and every deck of a level meets every deck of the level below,
+seats swapped. Target: each step 60-75%.
 
-| Step | Higher level | Lower level | Higher level wins |
-|---|---|---|---|
-| Amateur over Beginner | `Default` + Amateur decks | `LadderBeginner` (30% mistakes) + Beginner decks | 80% ±4% (too big) |
-| Amateur over Beginner | `Default` + Amateur decks | **`LadderBeginner15`** (15% mistakes) + Beginner decks | **74% ±4%** |
-| Intermediate over Amateur | `RolloutBoth` + Intermediate decks | `Default` + Amateur decks | **62% ±5%** |
+| Step | Higher level | Lower level | Higher level wins | Games |
+|---|---|---|---|---|
+| Amateur over Beginner | `Default` + Amateur decks | `LadderBeginner15` + Beginner decks | **74% ±4%** | 400 |
+| Intermediate over Amateur | `RolloutBoth` + Intermediate decks | `Default` + Amateur decks | **67% ±5%** | 400 |
+| Advanced over Intermediate | `RolloutAll` + Advanced decks | `RolloutBoth` + Intermediate decks | **60% ±7%** | 200 |
+| Expert over Advanced | `LadderExpert75` + Expert decks | `RolloutAll` + Advanced decks | **68% ±6%** | 200 |
+| Champion over Expert | `BossShuffle` + 8-card hand + Champion decks | `LadderExpert75` + Expert decks | **68% ±6%** | 200 |
 
-With decks, the Beginner level should use `LadderBeginner15`: the decks already supply part of the gap,
-and the 30% version overshoots. The Intermediate step is at the low end of the band: with the lookahead AI
-two Intermediate decks underperform (Spellslinger Burn 35%, Aura Voltron 45% against the Amateur decks)
-while Goblin Rush wins 80%. Files: `result_ladder_M11_*.csv`.
+All five steps are inside the band. Notes:
+- Beginner uses `LadderBeginner15` (15% skipped plays/attacks): with decks, the 30% version gave 80%.
+- The Champion's 8-card opening hand is a game setting (`RegisteredPlayer.setStartingHand(8)`), not part
+  of the profile; `decklab rate` takes it as `BossShuffle+hand=8`.
+- Advanced over Intermediate is the narrowest step (60%, the band's floor; 200 games, ±7%).
+- Deck and AI gaps do not simply add up: the decks alone give 54-60% per top step (stock AI on both
+  sides, `result_decks_M11_h2h_*.csv`) and the AIs alone 61-72%, yet the combined steps land at 60-68%.
+
+Decks alone also rise at every level: 49% / 62% / 68% against the M11 intro packs for Beginner /
+Amateur / Intermediate, then Advanced beats Intermediate decks 60%, Expert beats Advanced 54% and
+Champion beats Expert 54% (stock AI on both sides). See `ai-lab/archetypes/M11/README.md`.
 
 ## How the lookahead works
 

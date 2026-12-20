@@ -1,0 +1,101 @@
+deck,opponent,wins,losses
+M11 Advanced Aura Voltron.dck,M11 Intermediate Aura Voltron.dck,2,0
+M11 Advanced Aura Voltron.dck,M11 Intermediate Control.dck,1,1
+M11 Advanced Aura Voltron.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Aura Voltron.dck,M11 Intermediate Goblin Rush.dck,1,1
+M11 Advanced Aura Voltron.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Aura Voltron.dck,M11 Intermediate Lifegain.dck,2,0
+M11 Advanced Aura Voltron.dck,M11 Intermediate Ramp Stompy.dck,1,1
+M11 Advanced Aura Voltron.dck,M11 Intermediate Skies.dck,1,1
+M11 Advanced Aura Voltron.dck,M11 Intermediate Spellslinger Burn.dck,2,0
+M11 Advanced Aura Voltron.dck,M11 Intermediate Vampire Horde.dck,1,1
+M11 Advanced Grave Robbers.dck,M11 Intermediate Aura Voltron.dck,0,2
+M11 Advanced Grave Robbers.dck,M11 Intermediate Control.dck,1,1
+M11 Advanced Grave Robbers.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Grave Robbers.dck,M11 Intermediate Goblin Rush.dck,0,2
+M11 Advanced Grave Robbers.dck,M11 Intermediate Grave Robbers.dck,1,1
+M11 Advanced Grave Robbers.dck,M11 Intermediate Lifegain.dck,2,0
+M11 Advanced Grave Robbers.dck,M11 Intermediate Ramp Stompy.dck,2,0
+M11 Advanced Grave Robbers.dck,M11 Intermediate Skies.dck,0,2
+M11 Advanced Grave Robbers.dck,M11 Intermediate Spellslinger Burn.dck,2,0
+M11 Advanced Grave Robbers.dck,M11 Intermediate Vampire Horde.dck,2,0
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Aura Voltron.dck,1,1
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Control.dck,0,2
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Goblin Rush.dck,1,1
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Grave Robbers.dck,0,2
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Lifegain.dck,2,0
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Ramp Stompy.dck,1,1
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Skies.dck,1,1
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Spellslinger Burn.dck,2,0
+M11 Advanced Spellslinger Burn.dck,M11 Intermediate Vampire Horde.dck,2,0
+M11 Advanced Control.dck,M11 Intermediate Aura Voltron.dck,1,1
+M11 Advanced Control.dck,M11 Intermediate Control.dck,1,1
+M11 Advanced Control.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Control.dck,M11 Intermediate Goblin Rush.dck,2,0
+M11 Advanced Control.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Control.dck,M11 Intermediate Lifegain.dck,2,0
+M11 Advanced Control.dck,M11 Intermediate Ramp Stompy.dck,1,1
+M11 Advanced Control.dck,M11 Intermediate Skies.dck,1,1
+M11 Advanced Control.dck,M11 Intermediate Spellslinger Burn.dck,0,2
+M11 Advanced Control.dck,M11 Intermediate Vampire Horde.dck,1,1
+M11 Advanced Lifegain.dck,M11 Intermediate Aura Voltron.dck,0,2
+M11 Advanced Lifegain.dck,M11 Intermediate Control.dck,1,1
+M11 Advanced Lifegain.dck,M11 Intermediate Evasion Tempo.dck,1,1
+M11 Advanced Lifegain.dck,M11 Intermediate Goblin Rush.dck,1,1
+M11 Advanced Lifegain.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Lifegain.dck,M11 Intermediate Lifegain.dck,1,1
+M11 Advanced Lifegain.dck,M11 Intermediate Ramp Stompy.dck,0,2
+M11 Advanced Lifegain.dck,M11 Intermediate Skies.dck,0,2
+M11 Advanced Lifegain.dck,M11 Intermediate Spellslinger Burn.dck,2,0
+M11 Advanced Lifegain.dck,M11 Intermediate Vampire Horde.dck,1,1
+M11 Advanced Vampire Horde.dck,M11 Intermediate Aura Voltron.dck,1,1
+M11 Advanced Vampire Horde.dck,M11 Intermediate Control.dck,2,0
+M11 Advanced Vampire Horde.dck,M11 Intermediate Evasion Tempo.dck,1,1
+M11 Advanced Vampire Horde.dck,M11 Intermediate Goblin Rush.dck,1,1
+M11 Advanced Vampire Horde.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Vampire Horde.dck,M11 Intermediate Lifegain.dck,2,0
+M11 Advanced Vampire Horde.dck,M11 Intermediate Ramp Stompy.dck,1,1
+M11 Advanced Vampire Horde.dck,M11 Intermediate Skies.dck,1,1
+M11 Advanced Vampire Horde.dck,M11 Intermediate Spellslinger Burn.dck,2,0
+M11 Advanced Vampire Horde.dck,M11 Intermediate Vampire Horde.dck,1,1
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Aura Voltron.dck,0,2
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Control.dck,2,0
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Goblin Rush.dck,0,2
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Lifegain.dck,1,1
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Ramp Stompy.dck,0,2
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Skies.dck,1,1
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Spellslinger Burn.dck,1,1
+M11 Advanced Evasion Tempo.dck,M11 Intermediate Vampire Horde.dck,2,0
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Aura Voltron.dck,1,1
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Control.dck,0,2
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Goblin Rush.dck,1,1
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Grave Robbers.dck,1,1
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Lifegain.dck,2,0
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Ramp Stompy.dck,1,1
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Skies.dck,0,2
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Spellslinger Burn.dck,1,1
+M11 Advanced Ramp Stompy.dck,M11 Intermediate Vampire Horde.dck,1,1
+M11 Advanced Goblin Rush.dck,M11 Intermediate Aura Voltron.dck,0,2
+M11 Advanced Goblin Rush.dck,M11 Intermediate Control.dck,0,2
+M11 Advanced Goblin Rush.dck,M11 Intermediate Evasion Tempo.dck,1,1
+M11 Advanced Goblin Rush.dck,M11 Intermediate Goblin Rush.dck,1,1
+M11 Advanced Goblin Rush.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Goblin Rush.dck,M11 Intermediate Lifegain.dck,1,1
+M11 Advanced Goblin Rush.dck,M11 Intermediate Ramp Stompy.dck,2,0
+M11 Advanced Goblin Rush.dck,M11 Intermediate Skies.dck,2,0
+M11 Advanced Goblin Rush.dck,M11 Intermediate Spellslinger Burn.dck,0,2
+M11 Advanced Goblin Rush.dck,M11 Intermediate Vampire Horde.dck,1,1
+M11 Advanced Skies.dck,M11 Intermediate Aura Voltron.dck,2,0
+M11 Advanced Skies.dck,M11 Intermediate Control.dck,1,1
+M11 Advanced Skies.dck,M11 Intermediate Evasion Tempo.dck,2,0
+M11 Advanced Skies.dck,M11 Intermediate Goblin Rush.dck,2,0
+M11 Advanced Skies.dck,M11 Intermediate Grave Robbers.dck,2,0
+M11 Advanced Skies.dck,M11 Intermediate Lifegain.dck,0,2
+M11 Advanced Skies.dck,M11 Intermediate Ramp Stompy.dck,1,1
+M11 Advanced Skies.dck,M11 Intermediate Skies.dck,0,2
+M11 Advanced Skies.dck,M11 Intermediate Spellslinger Burn.dck,2,0
+M11 Advanced Skies.dck,M11 Intermediate Vampire Horde.dck,1,1
