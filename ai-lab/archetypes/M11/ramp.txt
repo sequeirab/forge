@@ -82,8 +82,8 @@ Lands: 25 | 24 | 24 | 20 | 20 | 20
 4 Garruk's Companion
 3 Cudgel Troll
 4 Obstinate Baloth
-3 Garruk's Packleader
-4 Lightning Bolt
+4 Garruk's Packleader
+3 Lightning Bolt
 3 Chandra's Outrage
 2 Fireball
 1 Overwhelming Stampede

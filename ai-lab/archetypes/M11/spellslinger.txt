@@ -73,7 +73,7 @@ Lands: 24 | 23 | 23 | 23 | 23 | 23
 2 Aether Adept
 
 [Expert]
-4 Lightning Bolt
+3 Lightning Bolt
 4 Chandra's Outrage
 2 Fireball
 4 Chandra's Spitfire
@@ -84,7 +84,7 @@ Lands: 24 | 23 | 23 | 23 | 23 | 23
 2 Magma Phoenix
 1 Chandra Nalaar
 1 Inferno Titan *
-3 Fiery Hellhound
+4 Fiery Hellhound
 2 Aether Adept
 
 [Champion]

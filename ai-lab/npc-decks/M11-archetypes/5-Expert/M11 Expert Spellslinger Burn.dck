@@ -2,7 +2,7 @@
 Name=M11 Expert Spellslinger Burn
 Description=Burn the opponent's creatures early, then the opponent. Creatures that reward noncombat damage (Chandra's Spitfire, Fire Servant) and card selection keep the burn flowing.
 [Main]
-4 Lightning Bolt|M11
+3 Lightning Bolt|M11
 4 Chandra's Outrage|M11
 2 Fireball|M11
 4 Chandra's Spitfire|M11
@@ -13,7 +13,7 @@ Description=Burn the opponent's creatures early, then the opponent. Creatures th
 2 Magma Phoenix|M11
 1 Chandra Nalaar|M11
 1 Inferno Titan|M11
-3 Fiery Hellhound|M11
+4 Fiery Hellhound|M11
 2 Aether Adept|M11
 1 Island|M11
 22 Mountain|M11

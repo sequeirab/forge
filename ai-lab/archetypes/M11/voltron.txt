@@ -72,10 +72,10 @@ Lands: 23 | 23 | 23 | 19 | 19 | 19
 4 Sacred Wolf
 3 White Knight
 4 Knight Exemplar
-3 Garruk's Companion
+4 Garruk's Companion
 3 Llanowar Elves
 4 Armored Ascension
-4 Pacifism
+3 Pacifism
 2 Sword of Vengeance
 3 Obstinate Baloth
 4 Serra Angel

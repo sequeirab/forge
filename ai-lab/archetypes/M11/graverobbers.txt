@@ -75,13 +75,13 @@ Lands: 25 | 24 | 24 | 24 | 24 | 24
 4 Gravedigger
 2 Child of Night
 4 Liliana's Specter
-3 Greater Basilisk
+4 Greater Basilisk
 2 Acidic Slime
 2 Cudgel Troll
 3 Mitotic Slime
 4 Obstinate Baloth
 2 Garruk's Packleader
-4 Doom Blade
+3 Doom Blade
 2 Royal Assassin
 2 Grave Titan *
 2 Llanowar Elves

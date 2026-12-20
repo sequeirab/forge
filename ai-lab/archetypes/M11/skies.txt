@@ -74,7 +74,7 @@ Lands: 25 | 22 | 23 | 20 | 19 | 19
 [Expert]
 4 Stormfront Pegasus
 4 Wild Griffin
-3 Assault Griffin
+4 Assault Griffin
 2 Cloud Crusader
 4 Serra Angel
 3 Air Servant
@@ -82,7 +82,7 @@ Lands: 25 | 22 | 23 | 20 | 19 | 19
 2 Conundrum Sphinx
 3 Honor of the Pure
 2 Baneslayer Angel *
-4 Pacifism
+3 Pacifism
 2 Condemn
 2 Mana Leak
 4 Glacial Fortress

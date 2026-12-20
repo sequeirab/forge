@@ -78,13 +78,13 @@ Lands: 22 | 23 | 23 | 19 | 19 | 19
 2 Nantuko Shade
 2 Royal Assassin
 3 Liliana's Specter
-4 Doom Blade
+3 Doom Blade
 4 Lightning Bolt
 2 Chandra's Outrage
 1 Liliana Vess
 1 Grave Titan *
 4 Dragonskull Summit
-1 Howling Banshee
+2 Howling Banshee
 
 [Champion]
 4 Child of Night
