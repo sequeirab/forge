@@ -66,9 +66,9 @@ Lands: 24 | 25 | 25 | 25 | 25 | 25
 4 Cultivate
 4 Mana Leak
 2 Ice Cage
-3 Mind Control
+4 Mind Control
 1 Jace's Ingenuity
-4 Aether Adept
+3 Aether Adept
 4 Giant Spider
 2 Clone
 2 Conundrum Sphinx
@@ -81,9 +81,9 @@ Lands: 24 | 25 | 25 | 25 | 25 | 25
 4 Cultivate
 4 Mana Leak
 2 Ice Cage
-3 Mind Control
+4 Mind Control
 2 Jace's Ingenuity
-3 Aether Adept
+2 Aether Adept
 2 Clone
 3 Conundrum Sphinx
 3 Obstinate Baloth
@@ -92,15 +92,14 @@ Lands: 24 | 25 | 25 | 25 | 25 | 25
 
 [Champion]
 4 Llanowar Elves
-1 Birds of Paradise
 4 Cultivate
 4 Mana Leak
-2 Ice Cage
+1 Ice Cage
 4 Mind Control
 2 Jace's Ingenuity
+2 Aether Adept
 2 Clone
-3 Conundrum Sphinx
+4 Conundrum Sphinx
 4 Obstinate Baloth
 2 Frost Titan *
-2 Primeval Titan
-1 Garruk Wildspeaker
+2 Air Servant

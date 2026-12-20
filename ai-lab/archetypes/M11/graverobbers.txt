@@ -65,12 +65,11 @@ Lands: 25 | 24 | 24 | 24 | 24 | 24
 2 Mitotic Slime
 2 Obstinate Baloth
 3 Garruk's Packleader
-3 Doom Blade
+4 Doom Blade
 2 Royal Assassin
 1 Grave Titan *
 1 Nature's Spiral
 2 Llanowar Elves
-1 Giant Spider
 
 [Expert]
 4 Gravedigger
@@ -82,23 +81,22 @@ Lands: 25 | 24 | 24 | 24 | 24 | 24
 3 Mitotic Slime
 4 Obstinate Baloth
 2 Garruk's Packleader
-3 Doom Blade
+4 Doom Blade
 2 Royal Assassin
 2 Grave Titan *
 2 Llanowar Elves
-1 Giant Spider
 
 [Champion]
 4 Gravedigger
+2 Child of Night
 4 Liliana's Specter
 3 Greater Basilisk
-2 Acidic Slime
-2 Cudgel Troll
-3 Mitotic Slime
+1 Acidic Slime
+3 Cudgel Troll
+4 Mitotic Slime
 4 Obstinate Baloth
-3 Royal Assassin
+1 Garruk's Packleader
 4 Doom Blade
-3 Grave Titan *
-1 Liliana Vess
-1 Garruk Wildspeaker
+2 Royal Assassin
+2 Grave Titan *
 2 Llanowar Elves

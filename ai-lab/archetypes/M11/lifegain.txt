@@ -60,7 +60,7 @@ Lands: 23 | 24 | 24 | 24 | 24 | 24
 3 Serra Ascendant
 4 Tireless Missionaries
 3 Blood Tithe
-3 Doom Blade
+4 Doom Blade
 4 Pacifism
 3 Serra Angel
 2 Royal Assassin
@@ -68,7 +68,6 @@ Lands: 23 | 24 | 24 | 24 | 24 | 24
 2 Gravedigger
 1 Condemn
 1 Wild Griffin
-1 Goldenglow Moth
 
 [Expert]
 4 Ajani's Pridemate
@@ -76,7 +75,7 @@ Lands: 23 | 24 | 24 | 24 | 24 | 24
 4 Serra Ascendant
 3 Tireless Missionaries
 2 Blood Tithe
-3 Doom Blade
+4 Doom Blade
 4 Pacifism
 3 Serra Angel
 2 Royal Assassin
@@ -85,19 +84,17 @@ Lands: 23 | 24 | 24 | 24 | 24 | 24
 2 Gravedigger
 1 Honor of the Pure
 1 Wild Griffin
-1 Goldenglow Moth
 
 [Champion]
 4 Ajani's Pridemate
 4 Child of Night
 4 Serra Ascendant
-2 Tireless Missionaries
+3 Tireless Missionaries
 2 Blood Tithe
 4 Doom Blade
 4 Pacifism
-3 Serra Angel
-3 Royal Assassin
-2 Ajani Goldmane
+4 Serra Angel
+2 Royal Assassin
+1 Ajani Goldmane
 2 Baneslayer Angel *
-1 Grave Titan
-1 Gravedigger
+2 Gravedigger

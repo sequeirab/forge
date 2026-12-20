@@ -56,11 +56,11 @@ Lands: 23 | 23 | 23 | 19 | 19 | 19
 4 Sacred Wolf
 4 White Knight
 2 Knight Exemplar
-4 Garruk's Companion
+3 Garruk's Companion
 2 Cudgel Troll
 2 Llanowar Elves
 4 Armored Ascension
-3 Pacifism
+4 Pacifism
 2 Sword of Vengeance
 2 Obstinate Baloth
 4 Serra Angel
@@ -72,10 +72,10 @@ Lands: 23 | 23 | 23 | 19 | 19 | 19
 4 Sacred Wolf
 3 White Knight
 4 Knight Exemplar
-4 Garruk's Companion
+3 Garruk's Companion
 3 Llanowar Elves
 4 Armored Ascension
-3 Pacifism
+4 Pacifism
 2 Sword of Vengeance
 3 Obstinate Baloth
 4 Serra Angel
@@ -85,15 +85,15 @@ Lands: 23 | 23 | 23 | 19 | 19 | 19
 
 [Champion]
 4 Sacred Wolf
+2 White Knight
 4 Knight Exemplar
 3 Garruk's Companion
-4 Llanowar Elves
-3 Armored Ascension
+3 Llanowar Elves
+4 Armored Ascension
 4 Pacifism
 2 Sword of Vengeance
 4 Obstinate Baloth
 4 Serra Angel
 2 Garruk Wildspeaker *
-2 Baneslayer Angel
-1 Ajani Goldmane
 4 Sunpetal Grove
+1 Baneslayer Angel

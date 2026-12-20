@@ -62,13 +62,12 @@ Lands: 22 | 23 | 23 | 19 | 19 | 19
 1 Nantuko Shade
 4 Liliana's Specter
 3 Howling Banshee
-3 Doom Blade
+4 Doom Blade
 4 Lightning Bolt
 2 Chandra's Outrage
 1 Fling
 1 Liliana Vess *
 4 Dragonskull Summit
-1 Bog Raiders
 
 [Expert]
 4 Child of Night
@@ -79,27 +78,27 @@ Lands: 22 | 23 | 23 | 19 | 19 | 19
 2 Nantuko Shade
 2 Royal Assassin
 3 Liliana's Specter
-3 Doom Blade
+4 Doom Blade
 4 Lightning Bolt
 2 Chandra's Outrage
 1 Liliana Vess
 1 Grave Titan *
 4 Dragonskull Summit
 1 Howling Banshee
-1 Bog Raiders
 
 [Champion]
 4 Child of Night
 4 Barony Vampire
-3 Bloodthrone Vampire
-2 Viscera Seer
+4 Bloodthrone Vampire
+1 Viscera Seer
 4 Captivating Vampire
-3 Nantuko Shade
-2 Royal Assassin
+1 Nantuko Shade
+1 Royal Assassin
+4 Liliana's Specter
 4 Doom Blade
 4 Lightning Bolt
 2 Chandra's Outrage
-2 Liliana Vess
-2 Grave Titan *
-1 Inferno Titan
+1 Liliana Vess
+1 Grave Titan *
 4 Dragonskull Summit
+2 Howling Banshee

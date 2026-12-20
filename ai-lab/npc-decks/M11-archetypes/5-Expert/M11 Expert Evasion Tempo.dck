@@ -8,7 +8,7 @@ Description=Evasive pressure. Small creatures the opponent can't block (islandwa
 4 Liliana's Specter|M11
 2 Howling Banshee|M11
 3 Aether Adept|M11
-3 Doom Blade|M11
+4 Doom Blade|M11
 2 Royal Assassin|M11
 2 Mana Leak|M11
 1 Jace's Ingenuity|M11
@@ -16,6 +16,5 @@ Description=Evasive pressure. Small creatures the opponent can't block (islandwa
 2 Conundrum Sphinx|M11
 3 Nightwing Shade|M11
 4 Drowned Catacomb|M11
-1 Maritime Guard|M11
-12 Island|M11
-7 Swamp|M11
+11 Island|M11
+8 Swamp|M11

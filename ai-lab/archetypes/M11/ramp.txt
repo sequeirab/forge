@@ -67,14 +67,13 @@ Lands: 25 | 24 | 24 | 20 | 20 | 20
 3 Obstinate Baloth
 3 Garruk's Packleader
 3 Duskdale Wurm
-3 Lightning Bolt
+4 Lightning Bolt
 3 Chandra's Outrage
 2 Fireball
 1 Overwhelming Stampede
 1 Inferno Titan *
 1 Protean Hydra
 4 Rootbound Crag
-1 Runeclaw Bear
 
 [Expert]
 4 Llanowar Elves
@@ -84,27 +83,24 @@ Lands: 25 | 24 | 24 | 20 | 20 | 20
 3 Cudgel Troll
 4 Obstinate Baloth
 3 Garruk's Packleader
-3 Lightning Bolt
+4 Lightning Bolt
 3 Chandra's Outrage
 2 Fireball
 1 Overwhelming Stampede
 2 Inferno Titan *
 4 Rootbound Crag
 1 Duskdale Wurm
-1 Runeclaw Bear
 
 [Champion]
 4 Llanowar Elves
 4 Birds of Paradise
+2 Cultivate
 4 Garruk's Companion
-3 Cudgel Troll
+4 Cudgel Troll
 4 Obstinate Baloth
-2 Garruk's Packleader
+3 Garruk's Packleader
 4 Lightning Bolt
 3 Chandra's Outrage
-1 Fireball
+2 Fireball
 2 Inferno Titan *
-2 Primeval Titan
-1 Garruk Wildspeaker
-2 Overwhelming Stampede
 4 Rootbound Crag

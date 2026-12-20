@@ -58,7 +58,7 @@ Lands: 24 | 23 | 23 | 23 | 23 | 23
 2 Air Servant
 
 [Advanced]
-3 Lightning Bolt
+4 Lightning Bolt
 4 Chandra's Outrage
 2 Fireball
 4 Chandra's Spitfire
@@ -71,10 +71,9 @@ Lands: 24 | 23 | 23 | 23 | 23 | 23
 1 Chandra Nalaar *
 4 Fiery Hellhound
 2 Aether Adept
-1 Canyon Minotaur
 
 [Expert]
-3 Lightning Bolt
+4 Lightning Bolt
 4 Chandra's Outrage
 2 Fireball
 4 Chandra's Spitfire
@@ -87,19 +86,18 @@ Lands: 24 | 23 | 23 | 23 | 23 | 23
 1 Inferno Titan *
 3 Fiery Hellhound
 2 Aether Adept
-1 Canyon Minotaur
 
 [Champion]
 4 Lightning Bolt
 4 Chandra's Outrage
-3 Fireball
+2 Fireball
 4 Chandra's Spitfire
 4 Prodigal Pyromancer
-3 Fire Servant
+4 Fire Servant
+2 Ember Hauler
 4 Cyclops Gladiator
-2 Magma Phoenix
+3 Magma Phoenix
 1 Chandra Nalaar
 1 Inferno Titan *
-4 Fiery Hellhound
-2 Aether Adept
-1 Ember Hauler
+3 Fiery Hellhound
+1 Aether Adept
