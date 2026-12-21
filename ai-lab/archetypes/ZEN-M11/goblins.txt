@@ -77,11 +77,11 @@ Lands: 22 | 22 | 22 | 20 | 20 | 20
 3 Plated Geopede
 3 Burst Lightning
 2 Kor Skyfisher
-3 Journey to Nowhere
+4 Journey to Nowhere
 4 Goblin Guide
 2 Warren Instigator *
 2 Goblin Ruinblaster
-3 Goblin Piker
+2 Goblin Piker
 4 Goblin Chieftain
 4 Lightning Bolt
 2 Arid Mesa

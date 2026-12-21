@@ -82,12 +82,12 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 2 Drowned Catacomb
 
 [Expert]
-2 Welkin Tern
+1 Welkin Tern
 2 Windrider Eel
 1 Merfolk Seastalkers
 3 Surrakar Marauder
 4 Vampire Nighthawk
-2 Hideous End
+3 Hideous End
 2 Into the Roil
 3 Guul Draz Specter
 2 Spell Pierce

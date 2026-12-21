@@ -85,10 +85,10 @@ Lands: 24 | 24 | 24 | 22 | 22 | 22
 2 Disfigure
 2 Grim Discovery
 4 Vampire Nighthawk
-2 Mold Shambler
+1 Mold Shambler
 4 Bloodghast
 4 Gravedigger
-2 Doom Blade
+3 Doom Blade
 2 Mitotic Slime
 2 Obstinate Baloth
 2 Grave Titan *

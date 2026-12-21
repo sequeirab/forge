@@ -90,8 +90,7 @@ Lands: 24 | 24 | 22 | 20 | 20 | 20
 3 Oracle of Mul Daya
 2 Terra Stomper
 3 Llanowar Elves
-2 Lightning Bolt
-1 Garruk's Companion
+3 Lightning Bolt
 3 Obstinate Baloth
 2 Kazandu Refuge
 2 Rootbound Crag

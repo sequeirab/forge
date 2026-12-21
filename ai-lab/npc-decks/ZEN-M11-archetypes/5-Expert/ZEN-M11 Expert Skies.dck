@@ -3,10 +3,10 @@ Name=ZEN-M11 Expert Skies
 Description=Evasive aggro. Cheap fliers (Kor Skyfisher, Stormfront Pegasus, Welkin Tern) attack over the ground while Journey to Nowhere and Pacifism clear the way; Emeria Angel and Sphinxes close the game.
 [Main]
 4 Kor Skyfisher|ZEN
-3 Journey to Nowhere|ZEN
+4 Journey to Nowhere|ZEN
 3 Kor Aeronaut|ZEN
 2 Shepherd of the Lost|ZEN
-2 Welkin Tern|ZEN
+1 Welkin Tern|ZEN
 2 Into the Roil|ZEN
 3 Emeria Angel|ZEN
 2 Sphinx of Jwar Isle|ZEN
@@ -18,5 +18,5 @@ Description=Evasive aggro. Cheap fliers (Kor Skyfisher, Stormfront Pegasus, Welk
 2 Mana Leak|M11
 2 Sejiri Refuge|ZEN
 2 Glacial Fortress|M11
-15 Plains|ZEN
-4 Island|ZEN
+16 Plains|ZEN
+3 Island|ZEN

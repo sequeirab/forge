@@ -84,9 +84,9 @@ Lands: 22 | 23 | 21 | 19 | 19 | 19
 1 Kalitas, Bloodchief of Ghet *
 1 Sorin Markov
 4 Child of Night
-2 Barony Vampire
+1 Barony Vampire
 3 Captivating Vampire
-3 Lightning Bolt
+4 Lightning Bolt
 1 Doom Blade
 2 Akoum Refuge
 2 Dragonskull Summit

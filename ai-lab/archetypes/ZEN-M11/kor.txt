@@ -81,9 +81,8 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 3 Kor Aeronaut
 4 Armament Master
 4 Adventuring Gear
-3 Journey to Nowhere
+4 Journey to Nowhere
 2 Disfigure
-1 Kor Hookmaster
 2 Shepherd of the Lost
 3 Child of Night
 2 White Knight

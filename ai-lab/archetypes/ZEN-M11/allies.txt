@@ -84,10 +84,9 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 2 Stonework Puma
 3 Tajuru Archer
 4 Kazandu Blademaster
-1 Ondu Cleric
 4 Turntimber Ranger
 3 Kabira Evangel
-3 Journey to Nowhere
+4 Journey to Nowhere
 2 Kor Skyfisher
 3 Llanowar Elves
 2 Pacifism

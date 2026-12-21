@@ -87,8 +87,8 @@ Lands: 24 | 25 | 25 | 23 | 23 | 23
 2 Oracle of Mul Daya
 1 Merfolk Seastalkers
 4 Mana Leak
-3 Mind Control
-2 Jace's Ingenuity
+4 Mind Control
+1 Jace's Ingenuity
 2 Cultivate
 2 Llanowar Elves
 2 Frost Titan *

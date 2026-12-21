@@ -81,10 +81,10 @@ Lands: 24 | 23 | 21 | 19 | 19 | 19
 
 [Expert]
 4 Kor Skyfisher
-3 Journey to Nowhere
+4 Journey to Nowhere
 3 Kor Aeronaut
 2 Shepherd of the Lost
-2 Welkin Tern
+1 Welkin Tern
 2 Into the Roil
 3 Emeria Angel
 2 Sphinx of Jwar Isle

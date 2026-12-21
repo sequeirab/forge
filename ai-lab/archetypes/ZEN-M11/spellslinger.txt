@@ -81,11 +81,11 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 3 Punishing Fire
 3 Torch Slinger
 3 Plated Geopede
-3 Bladetusk Boar
+2 Bladetusk Boar
 1 Welkin Tern
 3 Hellkite Charger
 2 Chandra Ablaze *
-3 Lightning Bolt
+4 Lightning Bolt
 3 Chandra's Spitfire
 3 Prodigal Pyromancer
 2 Fire Servant
