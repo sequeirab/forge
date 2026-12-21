@@ -8,13 +8,20 @@ Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advance
 Expert: <=9 rare, <=2 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
 "Lands:" is the number of basic lands, split by the colored mana symbols of the spells.
 
-Usage: python3 ai-lab/build_archetype_decks.py [SET=M11] [EDITION_FILE="Magic 2011"]
+Usage: python3 ai-lab/build_archetype_decks.py [STAGE]   (STAGE = M11 or ZEN-M11, see STAGES)
+A stage reads ai-lab/archetypes/<STAGE>/*.txt and writes ai-lab/npc-decks/<STAGE>-archetypes/.
+Multi-set stages print each card from the first set that has it and require a minimum share of
+non-land card copies from the stage's new set.
 """
 import collections, glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SET = sys.argv[1] if len(sys.argv) > 1 else "M11"
-EDITION = sys.argv[2] if len(sys.argv) > 2 else "Magic 2011"
+STAGES = {  # stage: ([(set code, edition file), ...] in printing priority, (new set, minimum share))
+    "M11": ([("M11", "Magic 2011")], None),
+    "ZEN-M11": ([("ZEN", "Zendikar"), ("M11", "Magic 2011")], ("ZEN", 0.5)),
+}
+STAGE = sys.argv[1] if len(sys.argv) > 1 else "M11"
+SETS, SHARE = STAGES[STAGE]
 LEVELS = ["Beginner", "Amateur", "Intermediate", "Advanced", "Expert", "Champion"]
 BASIC = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
 BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
@@ -32,23 +39,30 @@ def norm(n):
 
 
 def load_set():
-    cards, sec = {}, None
-    for line in open(os.path.join(ROOT, "forge-gui/res/editions", EDITION + ".txt"), encoding="utf-8"):
-        line = line.strip()
-        if line.startswith("["):
-            sec = line
-            continue
-        m = re.match(r"\S+\s+(\S)\s+(.+?)(\s+@.*)?$", line) if sec == "[cards]" and line else None
-        if not m or norm(m.group(2)) in cards:
-            continue
-        name = m.group(2).strip()
-        fn = re.sub(r"[^a-z0-9 _]", "", norm(name)).replace(" ", "_")
-        s = open(os.path.join(ROOT, "forge-gui/res/cardsfolder", fn[0], fn + ".txt"), encoding="utf-8").read()
-        cost = (re.search(r"^ManaCost:(.*)$", s, re.M) or [None, ""])[1].strip()
-        types = re.search(r"^Types:(.*)$", s, re.M).group(1)
-        cmc = sum(int(t) for t in cost.split() if t.isdigit()) + sum(1 for t in cost.split() if t in BASIC)
-        pips = collections.Counter(t for t in cost.split() if t in BASIC)
-        cards[norm(name)] = dict(name=name, rarity=m.group(1), types=types, cmc=cmc, pips=pips)
+    """All cards of the stage's sets; each card keeps the first set (and that printing's rarity) that has it."""
+    cards = {}
+    for code, edition in SETS:
+        sec = None
+        for line in open(os.path.join(ROOT, "forge-gui/res/editions", edition + ".txt"), encoding="utf-8"):
+            line = line.strip()
+            if line.startswith("["):
+                sec = line
+                continue
+            m = re.match(r"\S+\s+(\S)\s+(.+?)(\s+@.*)?$", line) if sec == "[cards]" and line else None
+            if not m:
+                continue
+            name = m.group(2).strip()
+            if norm(name) in cards:
+                cards[norm(name)]["sets"].add(code)
+                continue
+            fn = re.sub(r"[^a-z0-9 _]", "", norm(name).replace("-", " ")).replace(" ", "_")
+            s = open(os.path.join(ROOT, "forge-gui/res/cardsfolder", fn[0], fn + ".txt"), encoding="utf-8").read()
+            cost = (re.search(r"^ManaCost:(.*)$", s, re.M) or [None, ""])[1].strip()
+            types = re.search(r"^Types:(.*)$", s, re.M).group(1)
+            cmc = sum(int(t) for t in cost.split() if t.isdigit()) + sum(1 for t in cost.split() if t in BASIC)
+            pips = collections.Counter(t for t in cost.split() if t in BASIC)
+            cards[norm(name)] = dict(name=name, rarity=m.group(1), types=types, cmc=cmc, pips=pips, set=code,
+                                     sets={code})
     return cards
 
 
@@ -72,9 +86,9 @@ def parse(path):
 
 def main():
     db = load_set()
-    out_root = os.path.join(ROOT, "ai-lab/npc-decks", SET + "-archetypes")
+    out_root = os.path.join(ROOT, "ai-lab/npc-decks", STAGE + "-archetypes")
     problems, rows = [], []
-    for path in sorted(glob.glob(os.path.join(ROOT, "ai-lab/archetypes", SET, "*.txt"))):
+    for path in sorted(glob.glob(os.path.join(ROOT, "ai-lab/archetypes", STAGE, "*.txt"))):
         head, lists = parse(path)
         colors = [c.strip() for c in head["Colors"].split("|")]
         lands = [int(x) for x in head["Lands"].split("|")]
@@ -83,12 +97,12 @@ def main():
                 continue
             tag = f"{head['Name']} / {level}"
             deck, pips, rar = [], collections.Counter(), collections.Counter()
-            creatures = spells = cmc_sum = sig = nonbasic = 0
+            creatures = spells = cmc_sum = sig = nonbasic = newset = 0
             curve = collections.Counter()
             for n, name, star in lists[level]:
                 c = db.get(norm(name))
                 if not c:
-                    problems.append(f"{tag}: {name} is not in {SET}")
+                    problems.append(f"{tag}: {name} is not in {STAGE}")
                     continue
                 if n > 4:
                     problems.append(f"{tag}: {n} copies of {name}")
@@ -107,8 +121,12 @@ def main():
                     cmc_sum += c["cmc"] * n
                     curve[min(c["cmc"], 6)] += n
                     creatures += n if "Creature" in c["types"] else 0
-                deck.append((n, c["name"]))
-            names = [nm for _, nm in deck]
+                if SHARE and "Land" not in c["types"] and SHARE[0] in c["sets"]:
+                    newset += n
+                deck.append((n, c["name"], c["set"]))
+            names = [nm for _, nm, _ in deck]
+            if SHARE and spells and newset / spells < SHARE[1]:
+                problems.append(f"{tag}: only {newset}/{spells} non-land cards from {SHARE[0]} (need {SHARE[1]:.0%})")
             if len(set(names)) != len(names):
                 problems.append(f"{tag}: a card is listed twice")
             if level == "Beginner" and len(colors[li]) != 1:
@@ -130,14 +148,14 @@ def main():
             split[max(split, key=split.get)] += lands[li] - sum(split.values())
             for c, k in split.items():
                 if k:
-                    deck.append((k, BASIC[c]))
+                    deck.append((k, BASIC[c], SETS[0][0]))
             d = os.path.join(out_root, f"{li + 1}-{level}")
             os.makedirs(d, exist_ok=True)
-            title = f"{SET} {level} {head['Name']}"
+            title = f"{STAGE} {level} {head['Name']}"
             with open(os.path.join(d, title + ".dck"), "w") as f:
                 f.write(f"[metadata]\nName={title}\nDescription={head['Plan']}\n[Main]\n")
-                for n, nm in deck:
-                    f.write(f"{n} {nm}|{SET}\n")
+                for n, nm, code in deck:
+                    f.write(f"{n} {nm}|{code}\n")
             rows.append((level, head["Name"], colors[li], creatures, spells - creatures, lands[li] + nonbasic,
                          cmc_sum / max(spells, 1), [curve[i] for i in range(1, 7)], rar["U"], rar["R"], rar["M"],
                          next(nm for n, nm, s in lists[level] if s) if sig else "-"))
