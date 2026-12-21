@@ -30,11 +30,11 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 3 Stonework Puma
 3 Tajuru Archer
 2 Kazandu Blademaster
-3 Ondu Cleric
+4 Ondu Cleric
 4 Makindi Shieldmate
 1 Turntimber Ranger
 1 Kabira Evangel *
-2 Journey to Nowhere
+1 Journey to Nowhere
 2 Kor Skyfisher
 3 Llanowar Elves
 2 Giant Growth

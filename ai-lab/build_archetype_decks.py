@@ -152,10 +152,13 @@ def main():
             d = os.path.join(out_root, f"{li + 1}-{level}")
             os.makedirs(d, exist_ok=True)
             title = f"{STAGE} {level} {head['Name']}"
-            with open(os.path.join(d, title + ".dck"), "w") as f:
-                f.write(f"[metadata]\nName={title}\nDescription={head['Plan']}\n[Main]\n")
-                for n, nm, code in deck:
-                    f.write(f"{n} {nm}|{code}\n")
+            text = f"[metadata]\nName={title}\nDescription={head['Plan']}\n[Main]\n"
+            text += "".join(f"{n} {nm}|{code}\n" for n, nm, code in deck)
+            path_out = os.path.join(d, title + ".dck")
+            # only rewrite changed decks, so rebuilding never touches files a running rating is reading
+            if not os.path.exists(path_out) or open(path_out).read() != text:
+                with open(path_out, "w") as f:
+                    f.write(text)
             rows.append((level, head["Name"], colors[li], creatures, spells - creatures, lands[li] + nonbasic,
                          cmc_sum / max(spells, 1), [curve[i] for i in range(1, 7)], rar["U"], rar["R"], rar["M"],
                          next(nm for n, nm, s in lists[level] if s) if sig else "-"))

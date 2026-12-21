@@ -33,9 +33,9 @@ Lands: 22 | 22 | 22 | 20 | 20 | 20
 1 Goblin Guide
 2 Goblin Ruinblaster
 4 Goblin Piker
-3 Goblin Balloon Brigade
+4 Goblin Balloon Brigade
 1 Goblin Chieftain *
-3 Lightning Bolt
+2 Lightning Bolt
 2 Elite Vanguard
 2 Inspired Charge
 

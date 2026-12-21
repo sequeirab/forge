@@ -34,10 +34,10 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 2 Windrider Eel
 2 Bladetusk Boar
 1 Hellkite Charger
-3 Lightning Bolt
+2 Lightning Bolt
 3 Chandra's Spitfire
 3 Prodigal Pyromancer
-2 Fire Servant
+3 Fire Servant
 1 Ancient Hellkite *
 2 Chandra's Outrage
 2 Fiery Hellhound
