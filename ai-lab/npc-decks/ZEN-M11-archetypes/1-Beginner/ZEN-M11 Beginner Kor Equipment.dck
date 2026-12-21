@@ -1,0 +1,21 @@
+[metadata]
+Name=ZEN-M11 Beginner Kor Equipment
+Description=Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear, Trusty Machete); Kor Outfitter attaches it for free and Armament Master turns every Equipment into +2/+2 for the team. Black adds removal.
+[Main]
+4 Kor Outfitter|ZEN
+3 Kor Hookmaster|ZEN
+3 Cliff Threader|ZEN
+2 Kor Skyfisher|ZEN
+3 Kor Cartographer|ZEN
+2 Kor Sanctifiers|ZEN
+2 Kor Duelist|ZEN
+1 Armament Master|ZEN
+4 Adventuring Gear|ZEN
+2 Trusty Machete|ZEN
+2 Journey to Nowhere|ZEN
+2 Pillarfield Ox|ZEN
+2 Silvercoat Lion|M11
+2 Infantry Veteran|M11
+2 Holy Strength|M11
+1 Mighty Leap|M11
+23 Plains|ZEN

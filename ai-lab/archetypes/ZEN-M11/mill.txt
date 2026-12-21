@@ -1,0 +1,111 @@
+Name: Mill
+Plan: Alternate win. Hedron Crab mills three cards on every land drop and Jace's Erasure on every card drawn;
+  Tome Scour, Archive Trap and Traumatize empty the library while walls, bounce and removal stall.
+Signature: Traumatize (Beginner), Archive Trap (Amateur), Jace Beleren (Intermediate and up)
+Colors: U | UB | UB | UB | UB | UB
+Lands: 24 | 24 | 22 | 20 | 20 | 20
+
+[Beginner]
+4 Hedron Crab
+3 Kraken Hatchling
+2 Sky Ruin Drake
+3 Into the Roil
+2 Spell Pierce
+2 Paralyzing Grasp
+2 Reckless Scholar
+2 Welkin Tern
+4 Jace's Erasure
+4 Tome Scour
+3 Maritime Guard
+3 Armored Cancrix
+1 Foresee
+1 Traumatize *
+
+[Amateur]
+4 Hedron Crab
+3 Kraken Hatchling
+3 Into the Roil
+2 Spell Pierce
+2 Hideous End
+2 Disfigure
+2 Giant Scorpion
+2 Gomazoa
+1 Archive Trap *
+4 Jace's Erasure
+4 Tome Scour
+2 Doom Blade
+2 Sign in Blood
+2 Jace's Ingenuity
+1 Traumatize
+
+[Intermediate]
+4 Hedron Crab
+3 Kraken Hatchling
+3 Into the Roil
+2 Hideous End
+2 Disfigure
+2 Giant Scorpion
+2 Gomazoa
+2 Archive Trap
+1 Spell Pierce
+4 Jace's Erasure
+4 Tome Scour
+2 Doom Blade
+2 Jace's Ingenuity
+2 Traumatize
+1 Jace Beleren *
+2 Jwar Isle Refuge
+
+[Advanced]
+4 Hedron Crab
+3 Kraken Hatchling
+3 Into the Roil
+3 Hideous End
+2 Disfigure
+2 Gomazoa
+3 Archive Trap
+1 Sphinx of Jwar Isle
+4 Jace's Erasure
+4 Tome Scour
+2 Doom Blade
+2 Traumatize
+2 Jace's Ingenuity
+1 Jace Beleren *
+2 Jwar Isle Refuge
+2 Drowned Catacomb
+
+[Expert]
+4 Hedron Crab
+3 Kraken Hatchling
+3 Into the Roil
+2 Hideous End
+2 Disfigure
+2 Gomazoa
+4 Archive Trap
+1 Sphinx of Jwar Isle
+4 Jace's Erasure
+4 Tome Scour
+2 Doom Blade
+2 Traumatize
+1 Jace's Ingenuity
+2 Jace Beleren *
+2 Jwar Isle Refuge
+2 Drowned Catacomb
+
+[Champion]
+4 Hedron Crab
+2 Kraken Hatchling
+3 Into the Roil
+3 Hideous End
+2 Disfigure
+1 Gomazoa
+4 Archive Trap
+1 Sphinx of Jwar Isle
+4 Jace's Erasure
+4 Tome Scour
+2 Doom Blade
+3 Traumatize
+1 Jace's Ingenuity
+2 Jace Beleren *
+2 Jwar Isle Refuge
+2 Drowned Catacomb

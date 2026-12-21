@@ -1,0 +1,102 @@
+Name: Goblin Rush
+Plan: Fast aggro. Goblin Guide, Goblin Bushwhacker and Goblin Shortcutter swarm early, Goblin Chieftain pumps
+  the team, and burn plus Journey to Nowhere clear the last blockers.
+Signature: Goblin Guide (Beginner), Goblin Chieftain (Amateur), Warren Instigator (Intermediate and up)
+Colors: R | RW | RW | RW | RW | RW
+Lands: 22 | 22 | 22 | 20 | 20 | 20
+
+[Beginner]
+4 Goblin Shortcutter
+3 Goblin Bushwhacker
+2 Torch Slinger
+2 Burst Lightning
+3 Plated Geopede
+2 Bladetusk Boar
+2 Highland Berserker
+2 Tuktuk Grunts
+1 Goblin Guide *
+2 Goblin Ruinblaster
+2 Hellfire Mongrel
+4 Goblin Piker
+4 Goblin Balloon Brigade
+3 Bloodcrazed Goblin
+2 Goblin Tunneler
+
+[Amateur]
+4 Goblin Shortcutter
+4 Goblin Bushwhacker
+3 Plated Geopede
+3 Burst Lightning
+2 Torch Slinger
+2 Kor Skyfisher
+2 Journey to Nowhere
+1 Goblin Guide
+2 Goblin Ruinblaster
+4 Goblin Piker
+3 Goblin Balloon Brigade
+1 Goblin Chieftain *
+3 Lightning Bolt
+2 Elite Vanguard
+2 Inspired Charge
+
+[Intermediate]
+4 Goblin Shortcutter
+4 Goblin Bushwhacker
+3 Plated Geopede
+3 Burst Lightning
+2 Kor Skyfisher
+3 Journey to Nowhere
+2 Goblin Guide
+1 Warren Instigator *
+2 Goblin Ruinblaster
+4 Goblin Piker
+2 Goblin Chieftain
+4 Lightning Bolt
+2 Elite Vanguard
+2 Goblin Balloon Brigade
+
+[Advanced]
+4 Goblin Shortcutter
+4 Goblin Bushwhacker
+3 Plated Geopede
+3 Burst Lightning
+2 Kor Skyfisher
+4 Journey to Nowhere
+3 Goblin Guide
+1 Warren Instigator *
+2 Goblin Ruinblaster
+4 Goblin Piker
+3 Goblin Chieftain
+4 Lightning Bolt
+1 Elite Vanguard
+2 Arid Mesa
+
+[Expert]
+4 Goblin Shortcutter
+4 Goblin Bushwhacker
+3 Plated Geopede
+3 Burst Lightning
+2 Kor Skyfisher
+3 Journey to Nowhere
+4 Goblin Guide
+2 Warren Instigator *
+2 Goblin Ruinblaster
+3 Goblin Piker
+4 Goblin Chieftain
+4 Lightning Bolt
+2 Arid Mesa
+
+[Champion]
+4 Goblin Shortcutter
+4 Goblin Bushwhacker
+2 Plated Geopede
+3 Burst Lightning
+3 Kor Skyfisher
+4 Journey to Nowhere
+4 Goblin Guide
+2 Warren Instigator *
+2 Goblin Ruinblaster
+2 Goblin Piker
+4 Goblin Chieftain
+4 Lightning Bolt
+2 Arid Mesa

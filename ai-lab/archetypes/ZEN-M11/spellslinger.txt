@@ -1,0 +1,112 @@
+Name: Spellslinger Burn
+Plan: Burn the opponent's creatures early, then the opponent. Burst Lightning, Punishing Fire and Lightning Bolt,
+  with creatures that reward noncombat damage (Chandra's Spitfire, Fire Servant) and Hellkite finishers.
+Signature: Hellkite Charger (Beginner), Ancient Hellkite (Amateur), Chandra Ablaze (Intermediate and up)
+Colors: R | UR | UR | UR | UR | UR
+Lands: 23 | 23 | 23 | 21 | 21 | 21
+
+[Beginner]
+2 Burst Lightning
+3 Spire Barrage
+2 Magma Rift
+3 Torch Slinger
+3 Bladetusk Boar
+2 Shatterskull Giant
+2 Molten Ravager
+2 Highland Berserker
+2 Punishing Fire
+2 Hellfire Mongrel
+1 Hellkite Charger *
+3 Lava Axe
+2 Chandra's Outrage
+2 Canyon Minotaur
+2 Fiery Hellhound
+2 Thunder Strike
+2 Goblin Piker
+
+[Amateur]
+4 Burst Lightning
+3 Punishing Fire
+2 Spire Barrage
+3 Torch Slinger
+2 Into the Roil
+2 Welkin Tern
+2 Windrider Eel
+2 Bladetusk Boar
+1 Hellkite Charger
+3 Lightning Bolt
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+2 Fire Servant
+1 Ancient Hellkite *
+2 Chandra's Outrage
+2 Fiery Hellhound
+
+[Intermediate]
+4 Burst Lightning
+3 Punishing Fire
+2 Spire Barrage
+3 Torch Slinger
+2 Into the Roil
+2 Welkin Tern
+2 Windrider Eel
+2 Hellkite Charger
+1 Chandra Ablaze *
+4 Lightning Bolt
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+2 Fire Servant
+2 Chandra's Outrage
+1 Ancient Hellkite
+1 Cyclops Gladiator
+
+[Advanced]
+4 Burst Lightning
+4 Punishing Fire
+2 Spire Barrage
+3 Torch Slinger
+2 Into the Roil
+2 Welkin Tern
+3 Hellkite Charger
+1 Chandra Ablaze *
+4 Lightning Bolt
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+2 Fire Servant
+2 Chandra's Outrage
+2 Cyclops Gladiator
+2 Scalding Tarn
+
+[Expert]
+4 Burst Lightning
+4 Punishing Fire
+2 Spire Barrage
+3 Torch Slinger
+2 Into the Roil
+1 Welkin Tern
+4 Hellkite Charger
+2 Chandra Ablaze *
+3 Lightning Bolt
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+2 Fire Servant
+2 Chandra's Outrage
+2 Cyclops Gladiator
+2 Scalding Tarn
+
+[Champion]
+4 Burst Lightning
+4 Punishing Fire
+2 Spire Barrage
+2 Torch Slinger
+2 Into the Roil
+4 Hellkite Charger
+2 Chandra Ablaze *
+4 Lightning Bolt
+3 Chandra's Spitfire
+3 Prodigal Pyromancer
+2 Fire Servant
+2 Chandra's Outrage
+2 Cyclops Gladiator
+1 Inferno Titan
+2 Scalding Tarn

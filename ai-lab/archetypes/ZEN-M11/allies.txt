@@ -1,0 +1,115 @@
+Name: Allies
+Plan: Go wide. Every Ally that enters makes the others bigger or stronger (Oran-Rief Survivalist, Kazandu
+  Blademaster, Joraga Bard, Tajuru Archer), so the board snowballs; Turntimber Ranger adds Wolves.
+Signature: Turntimber Ranger (Beginner), Kabira Evangel (Amateur), Garruk Wildspeaker (Intermediate and up)
+Colors: G | GW | GW | GW | GW | GW
+Lands: 23 | 23 | 21 | 19 | 19 | 19
+
+[Beginner]
+4 Oran-Rief Survivalist
+3 Joraga Bard
+3 Stonework Puma
+2 Tajuru Archer
+1 Turntimber Ranger *
+2 Nissa's Chosen
+2 Grazing Gladehart
+2 Mold Shambler
+2 Timbermaw Larva
+2 Oran-Rief Recluse
+2 Vines of Vastwood
+2 Savage Silhouette
+2 Greenweaver Druid
+3 Llanowar Elves
+2 Runeclaw Bear
+2 Giant Growth
+1 Garruk's Companion
+
+[Amateur]
+4 Oran-Rief Survivalist
+3 Joraga Bard
+3 Stonework Puma
+3 Tajuru Archer
+4 Kazandu Blademaster
+3 Ondu Cleric
+2 Makindi Shieldmate
+1 Turntimber Ranger
+1 Kabira Evangel *
+2 Journey to Nowhere
+2 Kor Skyfisher
+3 Llanowar Elves
+2 Giant Growth
+2 Pacifism
+2 Elite Vanguard
+
+[Intermediate]
+4 Oran-Rief Survivalist
+2 Joraga Bard
+3 Stonework Puma
+3 Tajuru Archer
+4 Kazandu Blademaster
+2 Ondu Cleric
+2 Turntimber Ranger
+2 Kabira Evangel
+3 Journey to Nowhere
+2 Kor Skyfisher
+3 Llanowar Elves
+2 Giant Growth
+2 Pacifism
+2 Serra Angel
+1 Garruk Wildspeaker *
+2 Graypelt Refuge
+
+[Advanced]
+4 Oran-Rief Survivalist
+2 Joraga Bard
+2 Stonework Puma
+3 Tajuru Archer
+4 Kazandu Blademaster
+2 Ondu Cleric
+3 Turntimber Ranger
+2 Kabira Evangel
+4 Journey to Nowhere
+2 Kor Skyfisher
+3 Llanowar Elves
+2 Pacifism
+2 Serra Angel
+1 Garruk Wildspeaker *
+1 Honor of the Pure
+2 Graypelt Refuge
+2 Sunpetal Grove
+
+[Expert]
+4 Oran-Rief Survivalist
+2 Joraga Bard
+2 Stonework Puma
+3 Tajuru Archer
+4 Kazandu Blademaster
+1 Ondu Cleric
+4 Turntimber Ranger
+3 Kabira Evangel
+3 Journey to Nowhere
+2 Kor Skyfisher
+3 Llanowar Elves
+2 Pacifism
+2 Serra Angel
+2 Garruk Wildspeaker *
+2 Graypelt Refuge
+2 Sunpetal Grove
+
+[Champion]
+4 Oran-Rief Survivalist
+1 Stonework Puma
+3 Tajuru Archer
+4 Kazandu Blademaster
+1 Ondu Cleric
+4 Turntimber Ranger
+3 Kabira Evangel
+4 Journey to Nowhere
+2 Kor Skyfisher
+3 Llanowar Elves
+2 Pacifism
+2 Serra Angel
+2 Garruk Wildspeaker *
+2 Obstinate Baloth
+2 Graypelt Refuge
+2 Sunpetal Grove

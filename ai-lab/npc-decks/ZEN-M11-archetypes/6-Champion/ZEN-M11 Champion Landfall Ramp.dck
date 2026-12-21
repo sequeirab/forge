@@ -1,0 +1,21 @@
+[metadata]
+Name=ZEN-M11 Champion Landfall Ramp
+Description=Lands as a resource. Extra land drops and land search (Harrow, Khalni Heart Expedition, Oracle of Mul Daya, Cultivate) trigger Landfall creatures (Plated Geopede, Territorial Baloth, Baloth Woodcrasher) and ramp into Rampaging Baloths and Terra Stomper.
+[Main]
+2 Harrow|ZEN
+2 Khalni Heart Expedition|ZEN
+3 Plated Geopede|ZEN
+4 Baloth Woodcrasher|ZEN
+2 Turntimber Basilisk|ZEN
+4 Burst Lightning|ZEN
+3 Rampaging Baloths|ZEN
+2 Lotus Cobra|ZEN
+3 Oracle of Mul Daya|ZEN
+2 Terra Stomper|ZEN
+3 Llanowar Elves|M11
+3 Lightning Bolt|M11
+3 Obstinate Baloth|M11
+2 Kazandu Refuge|ZEN
+2 Rootbound Crag|M11
+4 Mountain|ZEN
+16 Forest|ZEN

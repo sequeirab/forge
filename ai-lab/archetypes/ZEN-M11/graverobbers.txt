@@ -1,0 +1,115 @@
+Name: Grave Robbers
+Plan: Attrition midrange. Deathtouch blockers (Giant Scorpion, Turntimber Basilisk) and removal make every trade
+  favourable; Gravedigger, Grim Discovery and the recurring Bloodghast bring the dead back.
+Signature: Royal Assassin (Beginner), Bloodghast (Amateur), Grave Titan (Intermediate and up)
+Colors: B | BG | BG | BG | BG | BG
+Lands: 24 | 24 | 24 | 22 | 22 | 22
+
+[Beginner]
+3 Giant Scorpion
+2 Hideous End
+2 Disfigure
+3 Grim Discovery
+2 Heartstabber Mosquito
+3 Bog Tatters
+2 Nimana Sell-Sword
+2 Hagra Crocodile
+2 Vampire Nighthawk
+2 Gatekeeper of Malakir
+4 Gravedigger
+3 Nether Horror
+2 Rotting Legion
+1 Royal Assassin *
+2 Liliana's Specter
+1 Assassinate
+
+[Amateur]
+3 Giant Scorpion
+3 Hideous End
+2 Disfigure
+2 Grim Discovery
+2 Turntimber Basilisk
+2 Vampire Nighthawk
+2 Oran-Rief Recluse
+2 Mold Shambler
+1 Bloodghast *
+2 Nissa's Chosen
+4 Gravedigger
+3 Doom Blade
+2 Greater Basilisk
+2 Cudgel Troll
+2 Liliana's Specter
+1 Mitotic Slime
+1 Acidic Slime
+
+[Intermediate]
+3 Giant Scorpion
+3 Hideous End
+2 Disfigure
+2 Grim Discovery
+2 Turntimber Basilisk
+3 Vampire Nighthawk
+2 Mold Shambler
+2 Bloodghast
+2 Nissa's Chosen
+4 Gravedigger
+3 Doom Blade
+2 Greater Basilisk
+2 Cudgel Troll
+1 Mitotic Slime
+1 Obstinate Baloth
+1 Grave Titan *
+1 Liliana's Specter
+
+[Advanced]
+3 Giant Scorpion
+3 Hideous End
+2 Disfigure
+2 Grim Discovery
+2 Turntimber Basilisk
+4 Vampire Nighthawk
+2 Mold Shambler
+3 Bloodghast
+2 Nissa's Chosen
+4 Gravedigger
+3 Doom Blade
+2 Greater Basilisk
+2 Mitotic Slime
+1 Obstinate Baloth
+1 Grave Titan *
+2 Verdant Catacombs
+
+[Expert]
+3 Giant Scorpion
+3 Hideous End
+2 Disfigure
+2 Grim Discovery
+2 Turntimber Basilisk
+4 Vampire Nighthawk
+1 Mold Shambler
+4 Bloodghast
+2 Nissa's Chosen
+4 Gravedigger
+2 Doom Blade
+1 Greater Basilisk
+2 Mitotic Slime
+2 Obstinate Baloth
+2 Grave Titan *
+2 Verdant Catacombs
+
+[Champion]
+3 Giant Scorpion
+3 Hideous End
+2 Disfigure
+2 Grim Discovery
+2 Turntimber Basilisk
+4 Vampire Nighthawk
+4 Bloodghast
+1 Nissa's Chosen
+4 Gravedigger
+3 Doom Blade
+1 Greater Basilisk
+2 Mitotic Slime
+3 Obstinate Baloth
+2 Grave Titan *
+2 Verdant Catacombs

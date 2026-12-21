@@ -1,0 +1,115 @@
+Name: Landfall Ramp
+Plan: Lands as a resource. Extra land drops and land search (Harrow, Khalni Heart Expedition, Oracle of Mul Daya,
+  Cultivate) trigger Landfall creatures (Plated Geopede, Territorial Baloth, Baloth Woodcrasher) and ramp
+  into Rampaging Baloths and Terra Stomper.
+Signature: Oracle of Mul Daya (Beginner), Terra Stomper (Amateur), Rampaging Baloths (Intermediate and up)
+Colors: G | RG | RG | RG | RG | RG
+Lands: 24 | 24 | 22 | 20 | 20 | 20
+
+[Beginner]
+3 Harrow
+3 Khalni Heart Expedition
+3 Grazing Gladehart
+3 Territorial Baloth
+2 Mold Shambler
+2 Oran-Rief Recluse
+2 Timbermaw Larva
+2 Vastwood Gorger
+2 Baloth Woodcrasher
+2 Turntimber Basilisk
+1 Oracle of Mul Daya *
+2 Nissa's Chosen
+3 Llanowar Elves
+2 Cultivate
+2 Giant Growth
+2 Sylvan Ranger
+
+[Amateur]
+3 Harrow
+2 Khalni Heart Expedition
+3 Grazing Gladehart
+3 Territorial Baloth
+3 Plated Geopede
+2 Baloth Woodcrasher
+2 Turntimber Basilisk
+3 Burst Lightning
+2 Geyser Glider
+1 Terra Stomper *
+1 Oracle of Mul Daya
+3 Llanowar Elves
+2 Cultivate
+3 Lightning Bolt
+2 Garruk's Companion
+1 Chandra's Outrage
+
+[Intermediate]
+3 Harrow
+2 Khalni Heart Expedition
+2 Grazing Gladehart
+3 Territorial Baloth
+3 Plated Geopede
+3 Baloth Woodcrasher
+2 Turntimber Basilisk
+4 Burst Lightning
+1 Rampaging Baloths *
+2 Oracle of Mul Daya
+1 Terra Stomper
+3 Llanowar Elves
+3 Lightning Bolt
+2 Garruk's Companion
+1 Obstinate Baloth
+1 Cultivate
+2 Kazandu Refuge
+
+[Advanced]
+3 Harrow
+2 Khalni Heart Expedition
+3 Territorial Baloth
+3 Plated Geopede
+4 Baloth Woodcrasher
+2 Turntimber Basilisk
+4 Burst Lightning
+1 Rampaging Baloths *
+3 Oracle of Mul Daya
+1 Terra Stomper
+3 Llanowar Elves
+3 Lightning Bolt
+2 Garruk's Companion
+2 Obstinate Baloth
+2 Kazandu Refuge
+2 Rootbound Crag
+
+[Expert]
+3 Harrow
+2 Khalni Heart Expedition
+2 Territorial Baloth
+3 Plated Geopede
+4 Baloth Woodcrasher
+2 Turntimber Basilisk
+4 Burst Lightning
+2 Rampaging Baloths *
+3 Oracle of Mul Daya
+2 Terra Stomper
+3 Llanowar Elves
+2 Lightning Bolt
+1 Garruk's Companion
+3 Obstinate Baloth
+2 Kazandu Refuge
+2 Rootbound Crag
+
+[Champion]
+2 Harrow
+2 Khalni Heart Expedition
+3 Plated Geopede
+4 Baloth Woodcrasher
+2 Turntimber Basilisk
+4 Burst Lightning
+3 Rampaging Baloths *
+2 Lotus Cobra
+3 Oracle of Mul Daya
+2 Terra Stomper
+3 Llanowar Elves
+3 Lightning Bolt
+3 Obstinate Baloth
+2 Kazandu Refuge
+2 Rootbound Crag

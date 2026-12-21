@@ -1,0 +1,23 @@
+[metadata]
+Name=ZEN-M11 Intermediate Control
+Description=Counter, bounce and lock down the early threats (Spell Pierce, Mana Leak, Into the Roil, Paralyzing Grasp); green ramp (Harrow, Cultivate) reaches Sphinxes and Titans, and Mind Control steals the best creature.
+[Main]
+4 Into the Roil|ZEN
+2 Spell Pierce|ZEN
+1 Cancel|ZEN
+2 Paralyzing Grasp|ZEN
+2 Merfolk Seastalkers|ZEN
+2 Gomazoa|ZEN
+3 Harrow|ZEN
+2 Greenweaver Druid|ZEN
+2 Sphinx of Jwar Isle|ZEN
+1 Sphinx of Lost Truths|ZEN
+1 Oracle of Mul Daya|ZEN
+4 Mana Leak|M11
+2 Mind Control|M11
+2 Jace's Ingenuity|M11
+2 Air Servant|M11
+1 Frost Titan|M11
+2 Cultivate|M11
+5 Forest|ZEN
+20 Island|ZEN

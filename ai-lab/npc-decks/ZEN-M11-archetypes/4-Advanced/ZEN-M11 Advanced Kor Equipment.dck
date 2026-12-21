@@ -1,0 +1,22 @@
+[metadata]
+Name=ZEN-M11 Advanced Kor Equipment
+Description=Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear, Trusty Machete); Kor Outfitter attaches it for free and Armament Master turns every Equipment into +2/+2 for the team. Black adds removal.
+[Main]
+4 Kor Outfitter|ZEN
+3 Kor Skyfisher|ZEN
+2 Kor Hookmaster|ZEN
+2 Kor Duelist|ZEN
+3 Armament Master|ZEN
+3 Vampire Nighthawk|ZEN
+4 Adventuring Gear|ZEN
+3 Trusty Machete|ZEN
+4 Journey to Nowhere|ZEN
+2 Hideous End|ZEN
+1 Sorin Markov|ZEN
+1 Grappling Hook|ZEN
+2 Doom Blade|M11
+2 Elite Vanguard|M11
+1 Honor of the Pure|M11
+2 Marsh Flats|ZEN
+14 Plains|ZEN
+7 Swamp|ZEN
