@@ -4,7 +4,7 @@ Plan: Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear);
   (single-B cards from Intermediate on) adds removal without straining the mana.
 Signature: Armament Master (Beginner, Amateur), Baneslayer Angel (Intermediate and up)
 Colors: W | WB | WB | WB | WB | WB
-Lands: 23 | 23 | 23 | 21 | 21 | 21
+Lands: 23 | 23 | 23 | 21 | 19 | 19
 
 [Beginner]
 4 Kor Outfitter
@@ -83,7 +83,9 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 4 Adventuring Gear
 4 Journey to Nowhere
 2 Disfigure
-2 Shepherd of the Lost
+1 Kor Hookmaster
+2 Emeria Angel
+1 Conqueror's Pledge
 3 Child of Night
 2 White Knight
 2 Doom Blade
@@ -92,18 +94,18 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 2 Marsh Flats
 
 [Champion]
-3 Kor Outfitter
+2 Kor Outfitter
 4 Kor Skyfisher
-2 Kor Aeronaut
+3 Kor Aeronaut
 4 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
 2 Disfigure
-1 Kor Hookmaster
-2 Shepherd of the Lost
+3 Emeria Angel
+2 Conqueror's Pledge
 3 Child of Night
-1 White Knight
 2 Doom Blade
 3 Baneslayer Angel *
 2 Honor of the Pure
+1 Sun Titan
 2 Marsh Flats
