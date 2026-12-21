@@ -14,7 +14,6 @@ Lands: 24 | 24 | 24 | 22 | 22 | 22
 3 Bog Tatters
 2 Nimana Sell-Sword
 2 Hagra Crocodile
-2 Vampire Nighthawk
 2 Gatekeeper of Malakir
 4 Gravedigger
 3 Nether Horror
@@ -22,6 +21,7 @@ Lands: 24 | 24 | 24 | 22 | 22 | 22
 1 Royal Assassin *
 2 Liliana's Specter
 1 Assassinate
+2 Mindless Null
 
 [Amateur]
 3 Giant Scorpion

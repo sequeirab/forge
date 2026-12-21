@@ -11,7 +11,6 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 3 Umara Raptor
 2 Windrider Eel
 2 Merfolk Seastalkers
-2 Aether Figment
 3 Into the Roil
 2 Spell Pierce
 2 Sky Ruin Drake
@@ -23,6 +22,7 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 2 Aether Adept
 2 Augury Owl
 1 Merfolk Sovereign *
+2 Kraken Hatchling
 
 [Amateur]
 3 Welkin Tern

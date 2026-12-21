@@ -14,18 +14,18 @@ Lands: 22 | 23 | 21 | 19 | 19 | 19
 3 Crypt Ripper
 2 Surrakar Marauder
 2 Vampire's Bite
-2 Vampire Nighthawk
 2 Gatekeeper of Malakir
 1 Malakir Bloodwitch *
 4 Child of Night
 4 Barony Vampire
 3 Bloodthrone Vampire
 2 Viscera Seer
+2 Mindless Null
 
 [Amateur]
 4 Vampire Lacerator
 2 Guul Draz Vampire
-3 Vampire Nighthawk
+2 Vampire Nighthawk
 3 Gatekeeper of Malakir
 3 Hideous End
 2 Burst Lightning
@@ -37,6 +37,7 @@ Lands: 22 | 23 | 21 | 19 | 19 | 19
 1 Captivating Vampire *
 3 Lightning Bolt
 3 Doom Blade
+1 Mindless Null
 
 [Intermediate]
 4 Vampire Lacerator

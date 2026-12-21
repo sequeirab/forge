@@ -15,12 +15,12 @@ Lands: 22 | 22 | 22 | 20 | 20 | 20
 2 Highland Berserker
 2 Tuktuk Grunts
 1 Goblin Guide *
-2 Goblin Ruinblaster
 2 Hellfire Mongrel
 4 Goblin Piker
 4 Goblin Balloon Brigade
 3 Bloodcrazed Goblin
 2 Goblin Tunneler
+2 Molten Ravager
 
 [Amateur]
 4 Goblin Shortcutter
