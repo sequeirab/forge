@@ -1,7 +1,8 @@
 Name: Kor Equipment
-Plan: Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear, Trusty Machete); Kor Outfitter
-  attaches it for free and Armament Master turns every Equipment into +2/+2 for the team. Black adds removal.
-Signature: Armament Master (Beginner, Amateur), Sorin Markov (Intermediate and up)
+Plan: Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear); Kor Outfitter attaches
+  it for free and Armament Master turns every Equipment into +2/+2 for the team. A light black splash
+  (single-B cards from Intermediate on) adds removal without straining the mana.
+Signature: Armament Master (Beginner, Amateur), Baneslayer Angel (Intermediate and up)
 Colors: W | WB | WB | WB | WB | WB
 Lands: 23 | 23 | 23 | 21 | 21 | 21
 
@@ -45,32 +46,33 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 3 Kor Outfitter
 4 Kor Skyfisher
 3 Kor Aeronaut
-2 Kor Hookmaster
 2 Armament Master
-3 Vampire Nighthawk
 4 Adventuring Gear
 4 Journey to Nowhere
-2 Hideous End
-1 Sorin Markov *
+2 Disfigure
+3 Kor Hookmaster
+2 Shepherd of the Lost
 3 Child of Night
 2 White Knight
 2 Doom Blade
 2 Elite Vanguard
+1 Baneslayer Angel *
 
 [Advanced]
 3 Kor Outfitter
 4 Kor Skyfisher
 3 Kor Aeronaut
 3 Armament Master
-4 Vampire Nighthawk
 4 Adventuring Gear
 4 Journey to Nowhere
-2 Hideous End
-1 Sorin Markov *
+2 Disfigure
+3 Kor Hookmaster
+2 Shepherd of the Lost
 3 Child of Night
 2 White Knight
 2 Doom Blade
-2 Honor of the Pure
+1 Baneslayer Angel *
+1 Honor of the Pure
 2 Marsh Flats
 
 [Expert]
@@ -78,14 +80,15 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 4 Kor Skyfisher
 3 Kor Aeronaut
 4 Armament Master
-4 Vampire Nighthawk
 4 Adventuring Gear
 3 Journey to Nowhere
-2 Hideous End
-2 Sorin Markov *
+2 Disfigure
+1 Kor Hookmaster
+2 Shepherd of the Lost
 3 Child of Night
-1 White Knight
+2 White Knight
 2 Doom Blade
+2 Baneslayer Angel *
 2 Honor of the Pure
 2 Marsh Flats
 
@@ -94,13 +97,14 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 4 Kor Skyfisher
 2 Kor Aeronaut
 4 Armament Master
-4 Vampire Nighthawk
 4 Adventuring Gear
 4 Journey to Nowhere
-2 Hideous End
-2 Sorin Markov *
-1 Malakir Bloodwitch
+2 Disfigure
+1 Kor Hookmaster
+2 Shepherd of the Lost
 3 Child of Night
+1 White Knight
 2 Doom Blade
+3 Baneslayer Angel *
 2 Honor of the Pure
 2 Marsh Flats

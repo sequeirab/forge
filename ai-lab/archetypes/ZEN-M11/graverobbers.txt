@@ -80,36 +80,35 @@ Lands: 24 | 24 | 24 | 22 | 22 | 22
 2 Verdant Catacombs
 
 [Expert]
-3 Giant Scorpion
+4 Giant Scorpion
 3 Hideous End
 2 Disfigure
 2 Grim Discovery
-2 Turntimber Basilisk
 4 Vampire Nighthawk
-1 Mold Shambler
+2 Mold Shambler
 4 Bloodghast
-2 Nissa's Chosen
 4 Gravedigger
 2 Doom Blade
-1 Greater Basilisk
 2 Mitotic Slime
 2 Obstinate Baloth
 2 Grave Titan *
 2 Verdant Catacombs
+2 Oran-Rief Recluse
+1 Liliana's Specter
 
 [Champion]
-3 Giant Scorpion
+4 Giant Scorpion
 3 Hideous End
 2 Disfigure
 2 Grim Discovery
-2 Turntimber Basilisk
 4 Vampire Nighthawk
 4 Bloodghast
-1 Nissa's Chosen
 4 Gravedigger
 3 Doom Blade
-1 Greater Basilisk
 2 Mitotic Slime
 3 Obstinate Baloth
 2 Grave Titan *
 2 Verdant Catacombs
+1 Oran-Rief Recluse
+1 Liliana's Specter
+1 Mold Shambler
