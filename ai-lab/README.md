@@ -114,54 +114,38 @@ smoothed when `EXP_CHEAT_SHUFFLE_ALWAYS` is on).
 Head-to-head files: `result_cloud_LadderBeginner_vs_Default*.csv`, `result_cloud_Ladder_*.csv`; boss screens vs
 Default: `result_cloud_BossShuffle_{life25,hand8,life30}.csv`.
 
-## M11 NPC decks (first three levels)
+## M11 card pool and the random deck generator
 
 Forge ships only five M11-only decks: the intro packs Blades of Victory, Breath of Fire, Power of Prophecy,
-Reign of Vampirism and Stampede of Beasts (`forge-gui/res/quest/precons/`). Every other Forge deck mixes in
-other sets. M11 has 40 cards per color (20 common, 9 uncommon, 11 rare/mythic), 22 colorless artifacts and 7
-lands. That is enough for 60-card decks, but mono-color commons decks can only draw on 20 cards.
+Reign of Vampirism and Stampede of Beasts (`forge-gui/res/quest/precons/`); they are the gauntlet the deck
+ratings use. Every other Forge deck mixes in other sets. M11 has 40 cards per color (20 common, 9 uncommon,
+11 rare/mythic), 22 colorless artifacts and 7 lands: enough for 60-card decks, though mono-color commons decks
+can only draw on 20 cards.
 
-`ai-lab/npc-decks/M11/` holds 30 generated 60-card decks (24 lands), all M11-only with at most 4 copies:
-
-| Level | Decks | Pool | Win % vs the 5 intro packs |
-|---|---|---|---|
-| 1-Beginner | 2 per color, mono-color (10) | commons; each color's 5 best-ranked commons left out | 40% ±5% |
-| 2-Amateur | 1 per color pair (10) | commons + uncommons | 56% ±5% |
-| 3-Intermediate | 1 per color pair (10) | all rarities | 63% ±5% |
-
-The intro packs themselves score 56% ±7% in the same test. Ratings: 40 games per deck (4 per seat against
-each intro pack), stock AI on both sides (`result_decks_M11_rating.csv`). Per-deck numbers are ±15%, so
-single decks overlap between levels: the weakest Intermediate decks (Black-Green 48%, Blue-Red 50%) sit near
-the Amateur average.
-
-How they are made (`forge.jar decklab gen`, run from `forge-gui/`): every card of the set in the allowed
-rarities, with a random 1-4 copies each (2-4 for Beginner). Forge's sealed builder then picks the best cards by
-M11's draft rankings in the forced colors (`LimitedDeckBuilder.setDeckSize(60, 24)`; its 40-card default is
-unchanged). Re-running gives new decks (random copies):
+A first batch of 30 randomly generated M11 decks (no plan, picked by draft rankings) was replaced by the
+archetype decks below and deleted; its ratings are kept in `result_decks_M11_rating.csv` for reference.
+The generator itself stays available for quick decks from other sets (`forge.jar decklab gen`, run from
+`forge-gui/`): every card of the set in the allowed rarities with a random number of copies, then Forge's
+sealed builder picks the best cards by the set's draft rankings in the forced colors
+(`LimitedDeckBuilder.setDeckSize(60, 24)`; its 40-card default is unchanged):
 
 ```bash
 cd forge-gui
-J="java -Djava.awt.headless=true -jar ../forge-gui-desktop/target/forge.jar decklab gen set=M11 size=60 lands=24"
-$J out=../ai-lab/npc-decks/M11/1-Beginner count=2 prefix="M11 Beginner" rarity=C copies=2-4 drop=5 colors=R
-$J out=../ai-lab/npc-decks/M11/2-Amateur count=10 prefix="M11 Amateur" rarity=CU copies=1-4 colors=pairs
-$J out=../ai-lab/npc-decks/M11/3-Intermediate count=10 prefix="M11 Intermediate" rarity=CUR copies=1-4 colors=pairs
-cd .. && python3 ai-lab/rate_decks.py 4 4 GAUNTLET_DIR out.csv ai-lab/npc-decks/M11/1-Beginner ...
-python3 ai-lab/deck_report.py out.csv
+java -Djava.awt.headless=true -jar ../forge-gui-desktop/target/forge.jar decklab gen set=M11 size=60 lands=24 \
+  out=OUTDIR count=10 prefix="M11 Test" rarity=CU copies=1-4 colors=pairs
 ```
 
-(GAUNTLET_DIR: a folder with copies of the five intro-pack `.dck` files.) Options: `rarity` (C, CU, CUR),
-`copies` (random copies per card), `drop` (leave out each color's N best-ranked cards), `colors` (W/U/B/R/G, a
-pair like WU, `pairs` to cycle through all ten, or `auto`), `boosters=N` (build from N opened boosters instead).
-
-These ratings use the stock AI on both sides. In the game each level also gets its own AI, so the gaps add up.
-Re-check the combined steps (deck + AI) with real head-to-heads once the line-ups are final.
+Options: `rarity` (C, CU, CUR), `copies` (random copies per card), `drop` (leave out each color's N best-ranked
+cards), `colors` (W/U/B/R/G, a pair like WU, `pairs` to cycle through all ten, or `auto`), `boosters=N` (build
+from N opened boosters instead). Rate decks against a gauntlet with
+`python3 ai-lab/rate_decks.py GAMES_PER_SEAT WORKERS GAUNTLET_DIR out.csv DECKS...` and summarize with
+`python3 ai-lab/deck_report.py out.csv`.
 
 ## M11 archetype decks
 
 `ai-lab/archetypes/M11/` holds 10 archetype templates (a plan, a signature card, and a card list for each of
 the six levels); `python3 ai-lab/build_archetype_decks.py` checks the level rules and writes the 60 decks to
-`ai-lab/npc-decks/M11-archetypes/`. See `ai-lab/archetypes/M11/README.md` for the deck anatomy, rules and ratings. These
-replace the earlier generated decks in `ai-lab/npc-decks/M11/` as the recommended NPC decks.
+`ai-lab/npc-decks/M11-archetypes/`. See `ai-lab/archetypes/M11/README.md` for the deck anatomy, rules and ratings.
 
 ## M11 levels with their own decks (AI + deck, head-to-head)
 
