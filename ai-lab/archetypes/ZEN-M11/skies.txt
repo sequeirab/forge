@@ -100,11 +100,11 @@ Lands: 24 | 23 | 21 | 19 | 19 | 19
 [Champion]
 4 Kor Skyfisher
 4 Journey to Nowhere
-2 Kor Aeronaut
+3 Kor Aeronaut
 1 Shepherd of the Lost
 1 Welkin Tern
 2 Into the Roil
-4 Emeria Angel
+3 Emeria Angel
 2 Sphinx of Jwar Isle
 4 Stormfront Pegasus
 3 Serra Angel

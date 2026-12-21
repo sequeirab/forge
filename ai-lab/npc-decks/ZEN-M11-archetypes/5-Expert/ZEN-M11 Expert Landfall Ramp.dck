@@ -3,7 +3,7 @@ Name=ZEN-M11 Expert Landfall Ramp
 Description=Lands as a resource. Extra land drops and land search (Harrow, Khalni Heart Expedition, Oracle of Mul Daya, Cultivate) trigger Landfall creatures (Plated Geopede, Territorial Baloth, Baloth Woodcrasher) and ramp into Rampaging Baloths and Terra Stomper.
 [Main]
 3 Harrow|ZEN
-2 Khalni Heart Expedition|ZEN
+2 Geyser Glider|ZEN
 2 Territorial Baloth|ZEN
 3 Plated Geopede|ZEN
 4 Baloth Woodcrasher|ZEN
@@ -18,5 +18,5 @@ Description=Lands as a resource. Extra land drops and land search (Harrow, Khaln
 3 Obstinate Baloth|M11
 2 Kazandu Refuge|ZEN
 2 Rootbound Crag|M11
-3 Mountain|ZEN
-17 Forest|ZEN
+5 Mountain|ZEN
+15 Forest|ZEN

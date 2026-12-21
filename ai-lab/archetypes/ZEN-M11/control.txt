@@ -1,118 +1,113 @@
 Name: Control
-Plan: Counter, bounce and lock down the early threats (Spell Pierce, Mana Leak, Into the Roil, Paralyzing Grasp);
-  green ramp (Harrow, Cultivate) reaches Sphinxes and Titans, and Mind Control steals the best creature.
+Plan: Counter, bounce and steal (Mana Leak, Into the Roil, Mind Control) while green ramp (Harrow, Cultivate,
+  Llanowar Elves) reaches big fliers and finishers: Sphinx of Jwar Isle, Obstinate Baloth, Frost Titan.
 Signature: Sphinx of Lost Truths (Beginner), Sphinx of Jwar Isle (Amateur), Frost Titan (Intermediate and up)
 Colors: U | GU | GU | GU | GU | GU
 Lands: 24 | 25 | 25 | 23 | 23 | 23
 
 [Beginner]
 3 Into the Roil
-2 Spell Pierce
-1 Cancel
-2 Paralyzing Grasp
 3 Sky Ruin Drake
-3 Kraken Hatchling
-2 Welkin Tern
+3 Welkin Tern
+2 Windrider Eel
 2 Umara Raptor
+2 Paralyzing Grasp
 2 Tempest Owl
-2 Reckless Scholar
-1 Sphinx of Lost Truths *
+1 Cancel
 2 Merfolk Seastalkers
-2 Gomazoa
+1 Sphinx of Lost Truths *
 2 Mana Leak
-2 Azure Drake
+2 Mind Control
+3 Azure Drake
 2 Harbor Serpent
-3 Foresee
+2 Aether Adept
+2 Foresee
+2 Cloud Elemental
 
 [Amateur]
-3 Into the Roil
-2 Spell Pierce
-2 Cancel
-2 Paralyzing Grasp
+4 Into the Roil
+3 Harrow
 2 Sky Ruin Drake
-2 Merfolk Seastalkers
-2 Gomazoa
-3 Harrow
-2 Greenweaver Druid
+2 Turntimber Basilisk
 2 Oran-Rief Recluse
+2 Greenweaver Druid
 1 Sphinx of Jwar Isle *
-1 Sphinx of Lost Truths
-3 Mana Leak
-2 Mind Control
-2 Air Servant
-2 Jace's Ingenuity
-2 Cultivate
-
-[Intermediate]
-4 Into the Roil
-2 Spell Pierce
-1 Cancel
-2 Paralyzing Grasp
-2 Merfolk Seastalkers
-2 Gomazoa
-3 Harrow
-2 Greenweaver Druid
-2 Sphinx of Jwar Isle
-1 Sphinx of Lost Truths
-1 Oracle of Mul Daya
-4 Mana Leak
-2 Mind Control
-2 Jace's Ingenuity
-2 Air Servant
-1 Frost Titan *
-2 Cultivate
-
-[Advanced]
-4 Into the Roil
-2 Spell Pierce
-2 Paralyzing Grasp
-2 Gomazoa
-3 Harrow
-2 Greenweaver Druid
-3 Sphinx of Jwar Isle
-1 Sphinx of Lost Truths
-1 Oracle of Mul Daya
 2 Merfolk Seastalkers
 4 Mana Leak
 3 Mind Control
 2 Jace's Ingenuity
+2 Air Servant
+2 Cultivate
+2 Llanowar Elves
+1 Conundrum Sphinx
+1 Aether Adept
+
+[Intermediate]
+4 Into the Roil
+3 Harrow
+2 Sky Ruin Drake
+2 Turntimber Basilisk
+2 Oran-Rief Recluse
+2 Sphinx of Jwar Isle
+1 Oracle of Mul Daya
+2 Merfolk Seastalkers
+4 Mana Leak
+4 Mind Control
+2 Jace's Ingenuity
+1 Air Servant
+2 Cultivate
+2 Llanowar Elves
 1 Frost Titan *
 1 Obstinate Baloth
-2 Air Servant
+
+[Advanced]
+4 Into the Roil
+3 Harrow
+2 Sky Ruin Drake
+2 Turntimber Basilisk
+1 Oran-Rief Recluse
+3 Sphinx of Jwar Isle
+1 Oracle of Mul Daya
+2 Merfolk Seastalkers
+4 Mana Leak
+4 Mind Control
+2 Jace's Ingenuity
+2 Cultivate
+2 Llanowar Elves
+1 Frost Titan *
+2 Obstinate Baloth
 2 Misty Rainforest
 
 [Expert]
 4 Into the Roil
-2 Spell Pierce
-2 Paralyzing Grasp
-2 Gomazoa
 3 Harrow
-2 Greenweaver Druid
+2 Sky Ruin Drake
+2 Turntimber Basilisk
 4 Sphinx of Jwar Isle
-1 Sphinx of Lost Truths
-1 Oracle of Mul Daya
+2 Oracle of Mul Daya
 1 Merfolk Seastalkers
 4 Mana Leak
-2 Mind Control
+3 Mind Control
 2 Jace's Ingenuity
+2 Cultivate
+2 Llanowar Elves
 2 Frost Titan *
 2 Obstinate Baloth
-1 Air Servant
 2 Misty Rainforest
 
 [Champion]
 4 Into the Roil
-2 Spell Pierce
-2 Paralyzing Grasp
-2 Gomazoa
 3 Harrow
-2 Greenweaver Druid
+2 Sky Ruin Drake
+2 Turntimber Basilisk
 4 Sphinx of Jwar Isle
-1 Sphinx of Lost Truths
-1 Oracle of Mul Daya
+2 Oracle of Mul Daya
+1 Merfolk Seastalkers
 4 Mana Leak
-3 Mind Control
-2 Jace's Ingenuity
+4 Mind Control
+1 Jace's Ingenuity
+1 Cultivate
+2 Llanowar Elves
 2 Frost Titan *
 3 Obstinate Baloth
 2 Misty Rainforest

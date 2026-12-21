@@ -1,23 +1,22 @@
 [metadata]
 Name=ZEN-M11 Advanced Control
-Description=Counter, bounce and lock down the early threats (Spell Pierce, Mana Leak, Into the Roil, Paralyzing Grasp); green ramp (Harrow, Cultivate) reaches Sphinxes and Titans, and Mind Control steals the best creature.
+Description=Counter, bounce and steal (Mana Leak, Into the Roil, Mind Control) while green ramp (Harrow, Cultivate, Llanowar Elves) reaches big fliers and finishers: Sphinx of Jwar Isle, Obstinate Baloth, Frost Titan.
 [Main]
 4 Into the Roil|ZEN
-2 Spell Pierce|ZEN
-2 Paralyzing Grasp|ZEN
-2 Gomazoa|ZEN
 3 Harrow|ZEN
-2 Greenweaver Druid|ZEN
+2 Sky Ruin Drake|ZEN
+2 Turntimber Basilisk|ZEN
+1 Oran-Rief Recluse|ZEN
 3 Sphinx of Jwar Isle|ZEN
-1 Sphinx of Lost Truths|ZEN
 1 Oracle of Mul Daya|ZEN
 2 Merfolk Seastalkers|ZEN
 4 Mana Leak|M11
-3 Mind Control|M11
+4 Mind Control|M11
 2 Jace's Ingenuity|M11
+2 Cultivate|M11
+2 Llanowar Elves|M11
 1 Frost Titan|M11
-1 Obstinate Baloth|M11
-2 Air Servant|M11
+2 Obstinate Baloth|M11
 2 Misty Rainforest|ZEN
-4 Forest|ZEN
-19 Island|ZEN
+8 Forest|ZEN
+15 Island|ZEN

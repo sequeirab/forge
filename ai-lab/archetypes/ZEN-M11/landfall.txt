@@ -63,7 +63,7 @@ Lands: 24 | 24 | 22 | 20 | 20 | 20
 
 [Advanced]
 3 Harrow
-2 Khalni Heart Expedition
+2 Geyser Glider
 3 Territorial Baloth
 3 Plated Geopede
 4 Baloth Woodcrasher
@@ -71,17 +71,16 @@ Lands: 24 | 24 | 22 | 20 | 20 | 20
 4 Burst Lightning
 1 Rampaging Baloths *
 3 Oracle of Mul Daya
-1 Terra Stomper
 3 Llanowar Elves
 3 Lightning Bolt
 2 Garruk's Companion
-2 Obstinate Baloth
+3 Obstinate Baloth
 2 Kazandu Refuge
 2 Rootbound Crag
 
 [Expert]
 3 Harrow
-2 Khalni Heart Expedition
+2 Geyser Glider
 2 Territorial Baloth
 3 Plated Geopede
 4 Baloth Woodcrasher
@@ -99,7 +98,7 @@ Lands: 24 | 24 | 22 | 20 | 20 | 20
 
 [Champion]
 2 Harrow
-2 Khalni Heart Expedition
+2 Geyser Glider
 3 Plated Geopede
 4 Baloth Woodcrasher
 2 Turntimber Basilisk

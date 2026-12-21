@@ -4,9 +4,9 @@ Description=Burn the opponent's creatures early, then the opponent. Burst Lightn
 [Main]
 4 Burst Lightning|ZEN
 3 Punishing Fire|ZEN
-2 Spire Barrage|ZEN
 3 Torch Slinger|ZEN
-2 Into the Roil|ZEN
+3 Plated Geopede|ZEN
+2 Bladetusk Boar|ZEN
 2 Welkin Tern|ZEN
 2 Windrider Eel|ZEN
 2 Hellkite Charger|ZEN
@@ -17,6 +17,5 @@ Description=Burn the opponent's creatures early, then the opponent. Burst Lightn
 2 Fire Servant|M11
 2 Chandra's Outrage|M11
 1 Ancient Hellkite|M11
-1 Cyclops Gladiator|M11
-3 Island|ZEN
-20 Mountain|ZEN
+2 Island|ZEN
+21 Mountain|ZEN

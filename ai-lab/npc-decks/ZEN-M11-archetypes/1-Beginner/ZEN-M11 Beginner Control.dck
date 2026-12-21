@@ -1,22 +1,22 @@
 [metadata]
 Name=ZEN-M11 Beginner Control
-Description=Counter, bounce and lock down the early threats (Spell Pierce, Mana Leak, Into the Roil, Paralyzing Grasp); green ramp (Harrow, Cultivate) reaches Sphinxes and Titans, and Mind Control steals the best creature.
+Description=Counter, bounce and steal (Mana Leak, Into the Roil, Mind Control) while green ramp (Harrow, Cultivate, Llanowar Elves) reaches big fliers and finishers: Sphinx of Jwar Isle, Obstinate Baloth, Frost Titan.
 [Main]
 3 Into the Roil|ZEN
-2 Spell Pierce|ZEN
-1 Cancel|ZEN
-2 Paralyzing Grasp|ZEN
 3 Sky Ruin Drake|ZEN
-3 Kraken Hatchling|ZEN
-2 Welkin Tern|ZEN
+3 Welkin Tern|ZEN
+2 Windrider Eel|ZEN
 2 Umara Raptor|ZEN
+2 Paralyzing Grasp|ZEN
 2 Tempest Owl|ZEN
-2 Reckless Scholar|ZEN
-1 Sphinx of Lost Truths|ZEN
+1 Cancel|ZEN
 2 Merfolk Seastalkers|ZEN
-2 Gomazoa|ZEN
+1 Sphinx of Lost Truths|ZEN
 2 Mana Leak|M11
-2 Azure Drake|M11
+2 Mind Control|M11
+3 Azure Drake|M11
 2 Harbor Serpent|M11
-3 Foresee|M11
+2 Aether Adept|M11
+2 Foresee|M11
+2 Cloud Elemental|M11
 24 Island|ZEN

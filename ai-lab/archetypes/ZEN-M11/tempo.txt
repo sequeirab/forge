@@ -1,0 +1,121 @@
+Name: Evasion Tempo
+Plan: Evasive pressure. Fliers, islandwalkers and intimidate creatures (Welkin Tern, Windrider Eel, Merfolk
+  Seastalkers, Surrakar Marauder, Vampire Nighthawk) chip away while bounce, counters and removal keep the
+  opponent off balance; Merfolk Sovereign makes the Merfolk unblockable.
+Signature: Merfolk Sovereign (Beginner, Amateur), Jace Beleren (Intermediate and up)
+Colors: U | UB | UB | UB | UB | UB
+Lands: 23 | 23 | 21 | 19 | 19 | 19
+
+[Beginner]
+3 Welkin Tern
+3 Umara Raptor
+2 Windrider Eel
+2 Merfolk Seastalkers
+2 Aether Figment
+3 Into the Roil
+2 Spell Pierce
+2 Sky Ruin Drake
+2 Tempest Owl
+2 Paralyzing Grasp
+4 Merfolk Spy
+3 Scroll Thief
+2 Maritime Guard
+2 Aether Adept
+2 Augury Owl
+1 Merfolk Sovereign *
+
+[Amateur]
+3 Welkin Tern
+2 Umara Raptor
+2 Windrider Eel
+2 Merfolk Seastalkers
+3 Surrakar Marauder
+2 Vampire Nighthawk
+3 Hideous End
+2 Into the Roil
+2 Heartstabber Mosquito
+1 Guul Draz Specter
+4 Merfolk Spy
+3 Scroll Thief
+1 Merfolk Sovereign *
+2 Liliana's Specter
+2 Doom Blade
+2 Aether Adept
+1 Mana Leak
+
+[Intermediate]
+3 Welkin Tern
+2 Windrider Eel
+2 Merfolk Seastalkers
+3 Surrakar Marauder
+3 Vampire Nighthawk
+3 Hideous End
+2 Into the Roil
+2 Guul Draz Specter
+2 Spell Pierce
+4 Merfolk Spy
+3 Scroll Thief
+2 Merfolk Sovereign
+2 Liliana's Specter
+2 Doom Blade
+1 Jace Beleren *
+1 Aether Adept
+2 Jwar Isle Refuge
+
+[Advanced]
+3 Welkin Tern
+2 Windrider Eel
+1 Merfolk Seastalkers
+3 Surrakar Marauder
+4 Vampire Nighthawk
+3 Hideous End
+2 Into the Roil
+2 Guul Draz Specter
+2 Spell Pierce
+4 Merfolk Spy
+3 Scroll Thief
+3 Merfolk Sovereign
+2 Liliana's Specter
+2 Doom Blade
+1 Jace Beleren *
+2 Jwar Isle Refuge
+2 Drowned Catacomb
+
+[Expert]
+2 Welkin Tern
+2 Windrider Eel
+1 Merfolk Seastalkers
+3 Surrakar Marauder
+4 Vampire Nighthawk
+2 Hideous End
+2 Into the Roil
+3 Guul Draz Specter
+2 Spell Pierce
+1 Sphinx of Jwar Isle
+4 Merfolk Spy
+2 Scroll Thief
+4 Merfolk Sovereign
+1 Liliana's Specter
+2 Doom Blade
+2 Jace Beleren *
+2 Jwar Isle Refuge
+2 Drowned Catacomb
+
+[Champion]
+2 Welkin Tern
+1 Windrider Eel
+3 Surrakar Marauder
+4 Vampire Nighthawk
+3 Hideous End
+2 Into the Roil
+3 Guul Draz Specter
+2 Spell Pierce
+2 Sphinx of Jwar Isle
+4 Merfolk Spy
+2 Scroll Thief
+4 Merfolk Sovereign
+1 Liliana's Specter
+2 Doom Blade
+2 Jace Beleren *
+2 Jwar Isle Refuge
+2 Drowned Catacomb

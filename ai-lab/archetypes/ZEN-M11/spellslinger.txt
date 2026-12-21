@@ -45,9 +45,9 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 [Intermediate]
 4 Burst Lightning
 3 Punishing Fire
-2 Spire Barrage
 3 Torch Slinger
-2 Into the Roil
+3 Plated Geopede
+2 Bladetusk Boar
 2 Welkin Tern
 2 Windrider Eel
 2 Hellkite Charger
@@ -58,14 +58,13 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 2 Fire Servant
 2 Chandra's Outrage
 1 Ancient Hellkite
-1 Cyclops Gladiator
 
 [Advanced]
 4 Burst Lightning
-4 Punishing Fire
-2 Spire Barrage
+3 Punishing Fire
 3 Torch Slinger
-2 Into the Roil
+3 Plated Geopede
+2 Bladetusk Boar
 2 Welkin Tern
 3 Hellkite Charger
 1 Chandra Ablaze *
@@ -79,10 +78,10 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 
 [Expert]
 4 Burst Lightning
-4 Punishing Fire
-2 Spire Barrage
+3 Punishing Fire
 3 Torch Slinger
-2 Into the Roil
+3 Plated Geopede
+2 Bladetusk Boar
 1 Welkin Tern
 4 Hellkite Charger
 2 Chandra Ablaze *
@@ -96,10 +95,10 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 
 [Champion]
 4 Burst Lightning
-4 Punishing Fire
-2 Spire Barrage
-2 Torch Slinger
-2 Into the Roil
+3 Punishing Fire
+3 Torch Slinger
+3 Plated Geopede
+1 Bladetusk Boar
 4 Hellkite Charger
 2 Chandra Ablaze *
 4 Lightning Bolt

@@ -42,69 +42,68 @@ Lands: 23 | 23 | 23 | 21 | 21 | 21
 2 Elite Vanguard
 
 [Intermediate]
-4 Kor Outfitter
-3 Kor Skyfisher
-2 Kor Hookmaster
-2 Kor Duelist
+3 Kor Outfitter
+4 Kor Skyfisher
+3 Kor Hookmaster
 2 Armament Master
-2 Vampire Nighthawk
-4 Adventuring Gear
-3 Trusty Machete
-4 Journey to Nowhere
-2 Hideous End
-2 Cliff Threader
-1 Sorin Markov *
-2 Doom Blade
-2 Elite Vanguard
-2 Child of Night
-
-[Advanced]
-4 Kor Outfitter
-3 Kor Skyfisher
-2 Kor Hookmaster
-2 Kor Duelist
-3 Armament Master
 3 Vampire Nighthawk
 4 Adventuring Gear
-3 Trusty Machete
+2 Trusty Machete
 4 Journey to Nowhere
 2 Hideous End
 1 Sorin Markov *
-1 Grappling Hook
-2 Doom Blade
+3 Child of Night
 2 Elite Vanguard
+2 Doom Blade
+2 White Knight
+
+[Advanced]
+3 Kor Outfitter
+4 Kor Skyfisher
+2 Kor Hookmaster
+3 Armament Master
+4 Vampire Nighthawk
+4 Adventuring Gear
+2 Trusty Machete
+4 Journey to Nowhere
+2 Hideous End
+1 Sorin Markov *
+3 Child of Night
+1 White Knight
+1 Knight Exemplar
+2 Doom Blade
 1 Honor of the Pure
 2 Marsh Flats
 
 [Expert]
-4 Kor Outfitter
-3 Kor Skyfisher
+3 Kor Outfitter
+4 Kor Skyfisher
 2 Kor Hookmaster
-2 Kor Duelist
 4 Armament Master
-3 Vampire Nighthawk
+4 Vampire Nighthawk
 4 Adventuring Gear
-3 Trusty Machete
+2 Trusty Machete
 3 Journey to Nowhere
 2 Hideous End
 2 Sorin Markov *
-1 Grappling Hook
+3 Child of Night
 2 Doom Blade
 2 Honor of the Pure
 2 Marsh Flats
 
 [Champion]
-4 Kor Outfitter
-3 Kor Skyfisher
-2 Kor Duelist
+3 Kor Outfitter
+4 Kor Skyfisher
+1 Kor Hookmaster
 4 Armament Master
 4 Vampire Nighthawk
 4 Adventuring Gear
-3 Trusty Machete
+1 Trusty Machete
 4 Journey to Nowhere
 2 Hideous End
 2 Sorin Markov *
-1 Grappling Hook
+1 Malakir Bloodwitch
+3 Child of Night
 2 Doom Blade
 2 Honor of the Pure
 2 Marsh Flats

@@ -6,7 +6,7 @@ deck = collections.defaultdict(lambda: [0, 0])
 for r in rows:
     deck[r["deck"]][0] += int(r["wins"]); deck[r["deck"]][1] += int(r["losses"])
 def group(name):
-    m = re.match(r"M11 (\w+)", name)
+    m = re.search(r"\b(Beginner|Amateur|Intermediate|Advanced|Expert|Champion)\b", name)
     return m.group(1) if m else "Intro packs"
 grp = collections.defaultdict(lambda: [0, 0])
 for d, (w, l) in deck.items():

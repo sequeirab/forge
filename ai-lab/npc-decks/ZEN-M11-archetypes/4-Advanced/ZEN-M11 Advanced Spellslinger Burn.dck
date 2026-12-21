@@ -3,10 +3,10 @@ Name=ZEN-M11 Advanced Spellslinger Burn
 Description=Burn the opponent's creatures early, then the opponent. Burst Lightning, Punishing Fire and Lightning Bolt, with creatures that reward noncombat damage (Chandra's Spitfire, Fire Servant) and Hellkite finishers.
 [Main]
 4 Burst Lightning|ZEN
-4 Punishing Fire|ZEN
-2 Spire Barrage|ZEN
+3 Punishing Fire|ZEN
 3 Torch Slinger|ZEN
-2 Into the Roil|ZEN
+3 Plated Geopede|ZEN
+2 Bladetusk Boar|ZEN
 2 Welkin Tern|ZEN
 3 Hellkite Charger|ZEN
 1 Chandra Ablaze|ZEN
@@ -17,5 +17,5 @@ Description=Burn the opponent's creatures early, then the opponent. Burst Lightn
 2 Chandra's Outrage|M11
 2 Cyclops Gladiator|M11
 2 Scalding Tarn|ZEN
-2 Island|ZEN
-19 Mountain|ZEN
+1 Island|ZEN
+20 Mountain|ZEN
