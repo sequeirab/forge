@@ -2,6 +2,12 @@
 
 Same process as the M11 stage (`ai-lab/archetypes/M11/README.md`), with a combined card pool.
 
+## Status (2026-12-21)
+
+Roster built and tuned (see `README.md` in this folder when finished): Mill was tested again and still lost
+(15-40% at every level), so Evasion Tempo took its place as planned. Kor Equipment became mostly white with
+a single-B splash (double-pip costs in both colors starved its mana).
+
 ## Decisions so far (2026-12-21)
 
 - **Card pool**: every card printed in Zendikar (ZEN) or Magic 2011 (M11): about 460 different cards.
