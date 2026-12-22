@@ -29,7 +29,8 @@ def run(chunk):
 
 
 chunks = [decks[i::workers] for i in range(workers)]
-with open(out, "w", newline="") as f:
+part = out + ".part"  # results go here while the run lasts; the real file is replaced only at the end
+with open(part, "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["deck", "opponent", "wins", "losses"])
     with ThreadPoolExecutor(workers) as ex:
@@ -37,4 +38,5 @@ with open(out, "w", newline="") as f:
             for r in rows:
                 w.writerow(r)
             f.flush()
+os.replace(part, out)
 print("wrote", out, len(decks), "decks")
