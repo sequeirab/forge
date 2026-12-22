@@ -1,0 +1,6 @@
+# AI lab ladder: M11 Intermediate = RolloutBoth lookahead
+EXP_ROLLOUT_ATTACKS=true
+EXP_ROLLOUT_BLOCKS=true
+EXP_ROLLOUT_ATTACK_SAMPLES=4
+# Cards marked AI:RemoveDeck:All that this AI plays anyway (stock Forge never casts them)
+EXP_PLAY_FLAGGED_CARDS=Viscera Seer;Primal Cocoon;Vengeful Archon;Diminish;Alluring Siren;Incite;Vampire Lacerator;Kor Outfitter
