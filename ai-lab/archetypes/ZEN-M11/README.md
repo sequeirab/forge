@@ -18,7 +18,7 @@ Build: `python3 ai-lab/build_archetype_decks.py ZEN-M11` (checks the level rules
 | Kor Equipment | W | W-B | Equipment aggro | Armament Master / Baneslayer Angel |
 | Landfall Ramp | G | R-G | Lands as a resource | Oracle of Mul Daya / Terra Stomper / Rampaging Baloths |
 | Skies | W | W-U | Evasive aggro | Emeria Angel / Sphinx of Jwar Isle / Baneslayer Angel |
-| Spellslinger Burn | R | U-R | Burn the opponent's creatures early, then the opponent | Hellkite Charger / Ancient Hellkite / Chandra Ablaze |
+| Spellslinger Burn | R | U-R | Burn the opponent's creatures early, then the opponent | Hellkite Charger / Ancient Hellkite / Chandra Nalaar |
 | Evasion Tempo | U | U-B | Evasive pressure | Merfolk Sovereign / Jace Beleren |
 | Vampire Horde | B | B-R | Tribal aggro | Malakir Bloodwitch / Captivating Vampire / Kalitas, Bloodchief of Ghet |
 
@@ -28,10 +28,11 @@ Mill was retried with Hedron Crab and still lost (15-40% at every level), so Eva
 
 | | Beginner | Amateur | Intermediate | Advanced | Expert | Champion |
 |---|---|---|---|---|---|---|
-| vs the M11 decks of the same level (target 55-60%) | 59% ±5% | 58% ±5% | 55% ±5% | 59% ±5% | 56% ±5% | 55% ±5% |
-| vs this stage's level below (target above 50%) | - | 60% ±5% | 59% ±5% | 53% ±5% | 52% ±5% | 53% ±5% |
+| vs the M11 decks of the same level (target 55-60%) | 61% ±5% | 65% ±5% | 59% ±5% | 56% ±5% | 60% ±5% | 62% ±5% |
+| vs this stage's level below (target above 50%) | - | 57% ±5% | 60% ±5% | 55% ±5% | 58% ±5% | 54% ±3.5% |
 
-400 games per cell (every deck against every deck, seats swapped). Files: `stage_*.csv`, `ladder_*.csv`.
+400 games per cell (every deck against every deck, seats swapped); Champion over Expert 800 games.
+Files: `stage_*.csv`, `ladder_*.csv`.
 
 ## Tuning notes
 
@@ -44,3 +45,14 @@ Mill was retried with Hedron Crab and still lost (15-40% at every level), so Eva
   Zendikar's defensive filler (Gomazoa, Kraken Hatchling, Spell Pierce) made it lose 32-42%.
 - Unlike M11, the Zendikar Expert decks keep their full removal: with the removal handicap the Expert level
   beat Advanced only 55% with its AI (`ai_5-Expert_handicap.csv`).
+- No card that Forge marks `AI:RemoveDeck:All` (Forge's own deck generators skip them because its AI misplays
+  them): Kor Outfitter, Vampire Lacerator, Viscera Seer and Chandra Ablaze left the Zendikar decks, and
+  `build_archetype_decks.py` now refuses such cards (only a warning for the M11 stage, whose decks still hold a few).
+- The first Expert and Champion lists were too close: deck-only, Expert beat Advanced 51% and Champion beat
+  Expert 49%. Rebuilt with more rares, mythics and fetch/dual lands, Expert beats Advanced 58% and Champion
+  beats Expert 54%.
+- Spellslinger Burn tops out at about 42-47% against the Expert decks with every list tried (Goblin Guide aggro,
+  Obsidian Fireheart, blue-red with Frost Titan and Mind Control, the Expert list itself; 120-200 games each):
+  burn cannot answer Titans and Baloths, and it wins only about a quarter of its games against Control. The
+  Champion list keeps the Goblin Guide version, which tested best.
+
