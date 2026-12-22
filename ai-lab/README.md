@@ -187,6 +187,27 @@ Decks alone also rise at every level: 49% / 62% / 68% against the M11 intro pack
 Amateur / Intermediate, then Advanced beats Intermediate decks 60%, Expert beats Advanced 54% and
 Champion beats Expert 54% (stock AI on both sides). See `ai-lab/archetypes/M11/README.md`.
 
+## Cards Forge's AI refuses to play
+
+Forge drops every card marked `AI:RemoveDeck:All` from its AI's options, so an NPC never casts one: it is a dead
+card in the deck (0 casts of Viscera Seer, Diminish and Alluring Siren in 20 games). The profile property
+`EXP_PLAY_FLAGGED_CARDS` (card names separated by `;`, empty by default) lists the ones a profile may play anyway.
+All ladder profiles in use list the same eight; `LadderAmateur` is `Default` plus that list, `LadderIntermediate`
+is `RolloutBoth` plus that list.
+
+| Card | How the AI plays it | In test games |
+|---|---|---|
+| Viscera Seer | sacrifices only creatures that are about to die (`AILogic$ SacDoomed`) | 31 casts in 30 games |
+| Alluring Siren | lures a creature into a losing fight (`ForceBadAttack`) | 18 of 21 lured creatures died |
+| Incite | the same | 3 casts, the target survived each time |
+| Diminish | after blocks, to win a fight or survive lethal damage (`ShrinkInCombat`) | 18 of 31 targets died |
+| Primal Cocoon | the creature stays home until it has 3 counters (`SVar:AIHoldAttacker:3`) | about 2 counters per cast |
+| Vengeful Archon | as a 7/7 flier; the prevention ability is not used | 5 casts |
+| Vampire Lacerator, Kor Outfitter | normal casting logic; in no deck | unit test only |
+
+Chandra Ablaze is not supported. Tests: `forge-gui-desktop/src/test/java/forge/ai/FlaggedCardsAiTest.java`.
+Stock AI is unchanged: seeded `Default` games give identical logs on the old and new builds.
+
 ## How the lookahead works
 
 `forge-ai/src/main/java/forge/ai/simulation/RolloutAttackPlanner.java`, switched on by profile properties

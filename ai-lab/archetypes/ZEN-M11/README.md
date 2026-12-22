@@ -45,9 +45,10 @@ Files: `stage_*.csv`, `ladder_*.csv`.
   Zendikar's defensive filler (Gomazoa, Kraken Hatchling, Spell Pierce) made it lose 32-42%.
 - Unlike M11, the Zendikar Expert decks keep their full removal: with the removal handicap the Expert level
   beat Advanced only 55% with its AI (`ai_5-Expert_handicap.csv`).
-- No card that Forge marks `AI:RemoveDeck:All` (Forge's own deck generators skip them because its AI misplays
-  them): Kor Outfitter, Vampire Lacerator, Viscera Seer and Chandra Ablaze left the Zendikar decks, and
-  `build_archetype_decks.py` now refuses such cards (only a warning for the M11 stage, whose decks still hold a few).
+- No card that Forge marks `AI:RemoveDeck:All`: its AI never casts them, so they are dead cards. Kor Outfitter,
+  Vampire Lacerator, Viscera Seer and Chandra Ablaze left the Zendikar decks for that reason. The ladder AIs have
+  since learned to play eight such cards (see `ai-lab/README.md`), but these decks were tuned without them and
+  stay as they are. `build_archetype_decks.py` refuses any flagged card the ladder AIs cannot play.
 - The first Expert and Champion lists were too close: deck-only, Expert beat Advanced 51% and Champion beat
   Expert 49%. Rebuilt with more rares, mythics and fetch/dual lands, Expert beats Advanced 58% and Champion
   beats Expert 54%.

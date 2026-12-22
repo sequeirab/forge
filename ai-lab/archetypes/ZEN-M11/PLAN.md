@@ -29,7 +29,7 @@ a single-B splash (double-pip costs in both colors starved its mana).
 - Lands for every color pair: Zendikar's uncommon refuges cover the allied pairs (like M11's rare
   checklands) and its rare fetchlands cover the enemy pairs (Arid Mesa, Marsh Flats, Verdant Catacombs,
   Scalding Tarn, Misty Rainforest), useful from Advanced on and for Landfall.
-- Forge has all card scripts (none flagged as hard for the AI), Zendikar draft rankings and the five
+- Forge has all card scripts (a few, like Kor Outfitter and Vampire Lacerator, are flagged as ones its AI won't cast), Zendikar draft rankings and the five
   Zendikar intro packs (Kor Armory, Pumped Up, Rise of the Vampires, The Adventurers, Unstable Terrain).
   The intro packs contain a few M10 cards that are outside the pool (e.g. Dragon Whelp, Overrun): fine
   for a test gauntlet, not as NPC decks.
