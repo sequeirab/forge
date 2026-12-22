@@ -82,6 +82,11 @@ public class ScryAi extends SpellAbilityAi {
             return ph.getPhase().isAfter(PhaseType.MAIN2);
         }
 
+        // Viscera Seer: the moment is right whenever a creature is about to die (see checkAiLogic)
+        if ("SacDoomed".equals(logic)) {
+            return true;
+        }
+
         // if the Scry ability requires tapping and has a mana cost, it's best done at the end of opponent's turn
         // and right before the beginning of AI's turn, if possible, to avoid mana locking the AI and also to
         // try to scry right before drawing a card. Also, avoid tapping creatures in the AI's turn, if possible,
@@ -138,6 +143,9 @@ public class ScryAi extends SpellAbilityAi {
             return SpecialCardAi.BrainInAJar.consider(ai, sa);
         } else if ("MultipleChoice".equals(aiLogic)) {
             return SpecialCardAi.MultipleChoice.consider(ai, sa);
+        } else if ("SacDoomed".equals(aiLogic)) {
+            // only sacrifice a creature that is about to die anyway
+            return ai.getCreaturesInPlay().anyMatch(c -> ComputerUtil.shouldSacrificeThreatenedCard(ai, c, sa));
         }
         return super.checkAiLogic(ai, sa, aiLogic);
     }
@@ -147,6 +155,10 @@ public class ScryAi extends SpellAbilityAi {
         // does Scry make sense with no Library cards?
         if (ai.getCardsIn(ZoneType.Library).isEmpty()) {
             return new AiAbilityDecision(0, AiPlayDecision.CantPlayAi);
+        }
+
+        if ("SacDoomed".equals(sa.getParam("AILogic"))) {
+            return new AiAbilityDecision(100, AiPlayDecision.WillPlay);
         }
 
         double chance = .4; // 40 percent chance of milling with instant speed stuff

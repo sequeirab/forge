@@ -330,3 +330,5 @@ SIDEBOARDING_PLANESWALKER_EQ_CREATURE=false
 # Rollout lookahead
 EXP_BLUNDER_PLAY_CHANCE=15
 EXP_BLUNDER_ATTACK_CHANCE=15
+# Cards marked AI:RemoveDeck:All that this AI plays anyway (stock Forge never casts them)
+EXP_PLAY_FLAGGED_CARDS=Viscera Seer;Primal Cocoon;Vengeful Archon;Diminish;Alluring Siren;Incite;Vampire Lacerator;Kor Outfitter

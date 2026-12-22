@@ -12,6 +12,7 @@ import forge.game.ability.AbilityUtils;
 import forge.game.ability.ApiType;
 import forge.game.ability.effects.AnimateEffectBase;
 import forge.game.card.*;
+import forge.game.combat.Combat;
 import forge.game.cost.Cost;
 import forge.game.cost.CostPutCounter;
 import forge.game.keyword.Keyword;
@@ -25,6 +26,7 @@ import forge.game.staticability.StaticAbilityContinuous;
 import forge.game.staticability.StaticAbilityLayer;
 import forge.game.staticability.StaticAbilityMode;
 import forge.game.zone.ZoneType;
+import forge.util.Aggregates;
 import forge.util.FileSection;
 import forge.util.collect.FCollectionView;
 
@@ -86,6 +88,11 @@ public class AnimateAi extends SpellAbilityAi {
     protected boolean checkPhaseRestrictions(final Player ai, final SpellAbility sa, final PhaseHandler ph) {
         final Card source = sa.getHostCard();
         final Game game = ai.getGame();
+        final String logic = sa.getParamOrDefault("AILogic", "");
+        // these pick their own moment
+        if ("ForceBadAttack".equals(logic) || "ShrinkInCombat".equals(logic)) {
+            return true;
+        }
         // Interrupt sacrifice effect
         if (!game.getStack().isEmpty()) {
             SpellAbility topStack = game.getStack().peekAbility();
@@ -146,6 +153,12 @@ public class AnimateAi extends SpellAbilityAi {
         final Card source = sa.getHostCard();
         final Game game = aiPlayer.getGame();
         final PhaseHandler ph = game.getPhaseHandler();
+
+        if ("ForceBadAttack".equals(sa.getParam("AILogic"))) {
+            return SpecialAiLogic.targetForcedAttacker(aiPlayer, sa);
+        } else if ("ShrinkInCombat".equals(sa.getParam("AILogic"))) {
+            return targetShrinkInCombat(aiPlayer, sa);
+        }
 
         if (!game.getStack().isEmpty() && game.getStack().peekAbility().getApi() == ApiType.Sacrifice) {
             // Should I animate a card before i have to sacrifice something better?
@@ -453,6 +466,72 @@ public class AnimateAi extends SpellAbilityAi {
         // that animate a target. Those can just use AI:RemoveDeck:All until
         // this can do a reasonably good job of picking a good target
         return new AiAbilityDecision(0, AiPlayDecision.CantPlayAi);
+    }
+
+    /**
+     * "Target creature becomes 1/1 until end of turn" (Diminish), used once blockers are declared: shrink the
+     * opposing creature whose fight changes most (it now dies, or it no longer kills ours), or an unblocked
+     * attacker when that prevents lethal damage.
+     */
+    private AiAbilityDecision targetShrinkInCombat(final Player ai, final SpellAbility sa) {
+        final Game game = ai.getGame();
+        final Combat combat = game.getCombat();
+        sa.resetTargets();
+        if (combat == null || !game.getStack().isEmpty() || !game.getPhaseHandler().is(PhaseType.COMBAT_DECLARE_BLOCKERS)) {
+            return new AiAbilityDecision(0, AiPlayDecision.AnotherTime);
+        }
+
+        final boolean facingLethal = combat.getDefendingPlayers().contains(ai) && ComputerUtilCombat.lifeThatWouldRemain(ai, combat) <= 0;
+        Card best = null;
+        int bestGain = 0;
+        for (final Card c : CardLists.getTargetableCards(ai.getOpponents().getCreaturesInPlay(), sa)) {
+            final Card shrunk = becomeAnimated(c, sa);
+            final int powerLost = c.getNetCombatDamage() - shrunk.getNetCombatDamage();
+            int gain = 0;
+            if (combat.isUnblocked(c)) {
+                if (facingLethal && ComputerUtilCombat.lifeThatWouldRemain(ai, combat) + powerLost > 0) {
+                    gain = 1000 + powerLost;
+                }
+            } else {
+                final CardCollection mine = new CardCollection(combat.isAttacking(c) ? combat.getBlockers(c)
+                        : combat.isBlocking(c) ? combat.getAttackersBlockedBy(c) : new CardCollection());
+                mine.removeIf(m -> !m.getController().equals(ai));
+                if (mine.isEmpty()) {
+                    continue;
+                }
+                final int damage = Aggregates.sum(mine, Card::getNetCombatDamage);
+                final boolean diedAnyway = damage >= c.getLethalDamage();
+                final boolean diesShrunk = damage >= shrunk.getNetToughness() - c.getDamage();
+                if (diesShrunk && !diedAnyway && !c.hasKeyword(Keyword.INDESTRUCTIBLE)) {
+                    gain += ComputerUtilCard.evaluateCreature(c);
+                }
+                gain += valueKilled(mine, c.getNetCombatDamage()) - valueKilled(mine, shrunk.getNetCombatDamage());
+            }
+            // worth a card: more than a small token's fight
+            if (gain > Math.max(bestGain, 130)) {
+                bestGain = gain;
+                best = c;
+            }
+        }
+        if (best == null) {
+            return new AiAbilityDecision(0, AiPlayDecision.AnotherTime);
+        }
+        sa.getTargets().add(best);
+        return new AiAbilityDecision(100, AiPlayDecision.WillPlay);
+    }
+
+    /** Value of the creatures that this much damage kills, when assigned to the most valuable ones first. */
+    private static int valueKilled(final CardCollection creatures, int damage) {
+        final CardCollection byValue = new CardCollection(creatures);
+        ComputerUtilCard.sortByEvaluateCreature(byValue);
+        int value = 0;
+        for (final Card c : byValue) {
+            if (!c.hasKeyword(Keyword.INDESTRUCTIBLE) && c.getLethalDamage() <= damage) {
+                damage -= c.getLethalDamage();
+                value += ComputerUtilCard.evaluateCreature(c);
+            }
+        }
+        return value;
     }
 
     public static Card becomeAnimated(final Card card, final SpellAbility sa) {

@@ -356,7 +356,7 @@ public class ComputerUtilAbility {
                 if (source.isCreature()) {
                     p += 1;
                 }
-                if (ComputerUtilCard.isCardRemAIDeck(sa.getOriginalHost() != null ? sa.getOriginalHost() : source)) {
+                if (ComputerUtilCard.isCardOffLimits(ai, sa.getOriginalHost() != null ? sa.getOriginalHost() : source)) {
                     p -= 10;
                 }
                 if (source.hasSVar("AIPriorityModifier")) {

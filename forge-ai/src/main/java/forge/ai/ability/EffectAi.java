@@ -45,7 +45,9 @@ public class EffectAi extends SpellAbilityAi {
 
         if (sa.hasParam("AILogic")) {
             logic = sa.getParam("AILogic");
-            if (logic.equals("BeginningOfOppTurn")) {
+            if (logic.equals("ForceBadAttack")) {
+                return SpecialAiLogic.targetForcedAttacker(ai, sa);
+            } else if (logic.equals("BeginningOfOppTurn")) {
                 if (!phase.getPlayerTurn().isOpponentOf(ai) || phase.getPhase().isAfter(PhaseType.DRAW)) {
                     return new AiAbilityDecision(0, AiPlayDecision.CantPlayAi);
                 }

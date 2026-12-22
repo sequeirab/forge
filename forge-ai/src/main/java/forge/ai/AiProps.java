@@ -172,6 +172,8 @@ public enum AiProps {
     EXP_CHEAT_SHUFFLE_ALWAYS("false"),
     // With EXP_CHEAT_SHUFFLE_ALWAYS: percent of shuffles that are smoothed (100 = all).
     EXP_CHEAT_SHUFFLE_CHANCE("100"),
+    // Cards marked AI:RemoveDeck:All that this AI may play anyway, separated by ';' (stock Forge never lets the AI play them).
+    EXP_PLAY_FLAGGED_CARDS(""),
     // Weakening dials for low difficulty levels: percent chance to skip a wanted non-land play / a planned attack.
     EXP_BLUNDER_PLAY_CHANCE("0"),
     EXP_BLUNDER_ATTACK_CHANCE("0");

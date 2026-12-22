@@ -9,6 +9,7 @@ import forge.game.ability.AbilityUtils;
 import forge.game.ability.ApiType;
 import forge.game.card.*;
 import forge.game.combat.Combat;
+import forge.game.combat.CombatUtil;
 import forge.game.keyword.Keyword;
 import forge.game.phase.PhaseHandler;
 import forge.game.phase.PhaseType;
@@ -421,5 +422,32 @@ public class SpecialAiLogic {
 
         // haste might not be good enough?
         return false;
+    }
+
+    /**
+     * "Target creature attacks this turn if able" (Alluring Siren, Incite): at the start of an opponent's combat,
+     * pick their best creature that would run into one of our untapped creatures and die without killing it.
+     */
+    public static AiAbilityDecision targetForcedAttacker(final Player ai, final SpellAbility sa) {
+        final PhaseHandler ph = ai.getGame().getPhaseHandler();
+        sa.resetTargets();
+        if (!ph.is(PhaseType.COMBAT_BEGIN) || !ph.getPlayerTurn().isOpponentOf(ai) || !ai.getGame().getStack().isEmpty()) {
+            return new AiAbilityDecision(0, AiPlayDecision.AnotherTime);
+        }
+
+        final CardCollection blockers = CardLists.filter(ai.getCreaturesInPlay(), CombatUtil::canBlock);
+        if (sa.getPayCosts().hasTapCost()) {
+            blockers.remove(sa.getHostCard());
+        }
+        final CardCollection victims = CardLists.filter(CardLists.getTargetableCards(ph.getPlayerTurn().getCreaturesInPlay(), sa),
+                c -> CombatUtil.canAttack(c, ai) && blockers.anyMatch(b -> CombatUtil.canBlock(c, b)
+                        && ComputerUtilCombat.canDestroyAttacker(ai, c, b, null, false)
+                        && !ComputerUtilCombat.canDestroyBlocker(ai, b, c, null, false)));
+        final Card best = ComputerUtilCard.getBestCreatureAI(victims);
+        if (best == null) {
+            return new AiAbilityDecision(0, AiPlayDecision.TargetingFailed);
+        }
+        sa.getTargets().add(best);
+        return new AiAbilityDecision(100, AiPlayDecision.WillPlay);
     }
 }

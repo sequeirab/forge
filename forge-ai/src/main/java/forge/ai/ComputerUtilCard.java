@@ -2286,6 +2286,22 @@ public class ComputerUtilCard {
         return card.getRules() != null && card.getRules().getAiHints().getRemAIDecks();
     }
 
+    /**
+     * Whether the AI must not play this card: it is marked AI:RemoveDeck:All and the AI's profile does not
+     * list it in EXP_PLAY_FLAGGED_CARDS.
+     */
+    public static boolean isCardOffLimits(final Player ai, final Card card) {
+        if (!isCardRemAIDeck(card)) {
+            return false;
+        }
+        for (final String name : AiProfileUtil.getProperty(ai, AiProps.EXP_PLAY_FLAGGED_CARDS).split(";")) {
+            if (name.trim().equals(card.getName())) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     public static boolean isCardRemRandomDeck(final Card card) {
         return card.getRules() != null && card.getRules().getAiHints().getRemRandomDecks();
     }

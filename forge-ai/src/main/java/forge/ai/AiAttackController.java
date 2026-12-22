@@ -39,6 +39,7 @@ import forge.game.spellability.SpellAbilityPredicates;
 import forge.game.staticability.StaticAbility;
 import forge.game.staticability.StaticAbilityAssignCombatDamageAsUnblocked;
 import forge.game.staticability.StaticAbilityMode;
+import forge.game.staticability.StaticAbilityMustAttack;
 import forge.game.trigger.Trigger;
 import forge.game.trigger.TriggerType;
 import forge.game.zone.ZoneType;
@@ -178,7 +179,25 @@ public class AiAttackController {
         this.blockers.remove(blocker);
     }
 
+    /**
+     * Whether an Aura of ours is still growing this creature and would be lost by attacking (Primal Cocoon:
+     * "SVar:AIHoldAttacker:N" = stay home until the creature has N +1/+1 counters or can win the game).
+     */
+    private boolean isGrowingAtHome(final Card attacker, final GameEntity defender) {
+        if (!attacker.isEnchanted() || !StaticAbilityMustAttack.entitiesMustAttack(attacker).isEmpty()) {
+            return false;
+        }
+        if (defender instanceof Player p && attacker.getNetCombatDamage() >= p.getLife()) {
+            return false;
+        }
+        return attacker.getEnchantedBy().anyMatch(aura -> aura.hasSVar("AIHoldAttacker") && aura.getController().equals(ai)
+                && attacker.getCounters(CounterEnumType.P1P1) < Integer.parseInt(aura.getSVar("AIHoldAttacker")));
+    }
+
     private boolean canAttackWrapper(final Card attacker, final GameEntity defender) {
+        if (isGrowingAtHome(attacker, defender)) {
+            return false;
+        }
         if (nextTurn) {
             return CombatUtil.canAttackNextTurn(attacker, defender);
         }
