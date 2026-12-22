@@ -4,7 +4,7 @@ Description=Lands as a resource. Extra land drops and land search (Harrow, Khaln
 [Main]
 3 Harrow|ZEN
 3 Plated Geopede|ZEN
-4 Baloth Woodcrasher|ZEN
+2 Territorial Baloth|ZEN
 4 Burst Lightning|ZEN
 3 Rampaging Baloths|ZEN
 4 Lotus Cobra|ZEN
@@ -14,8 +14,9 @@ Description=Lands as a resource. Extra land drops and land search (Harrow, Khaln
 4 Lightning Bolt|M11
 3 Obstinate Baloth|M11
 1 Llanowar Elves|M11
+2 Garruk Wildspeaker|M11
 2 Kazandu Refuge|ZEN
 4 Rootbound Crag|M11
 2 Misty Rainforest|ZEN
-3 Mountain|ZEN
-13 Forest|ZEN
+4 Mountain|ZEN
+12 Forest|ZEN

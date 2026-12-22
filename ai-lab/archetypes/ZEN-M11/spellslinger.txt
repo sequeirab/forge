@@ -93,18 +93,16 @@ Lands: 23 | 23 | 23 | 21 | 20 | 19
 3 Scalding Tarn
 
 [Champion]
+4 Goblin Guide
+4 Plated Geopede
 4 Burst Lightning
 4 Lightning Bolt
 3 Punishing Fire
-2 Torch Slinger
-3 Plated Geopede
-4 Hellkite Charger
-2 Chandra Nalaar *
 3 Chandra's Spitfire
 3 Prodigal Pyromancer
+4 Hellkite Charger
+2 Chandra Nalaar *
 2 Inferno Titan
-2 Ancient Hellkite
 2 Into the Roil
-1 Fireball
 2 Spire Barrage
 4 Scalding Tarn

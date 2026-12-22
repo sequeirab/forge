@@ -98,7 +98,7 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 [Champion]
 3 Harrow
 3 Plated Geopede
-4 Baloth Woodcrasher
+2 Territorial Baloth
 4 Burst Lightning
 3 Rampaging Baloths *
 4 Lotus Cobra
@@ -108,6 +108,7 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 4 Lightning Bolt
 3 Obstinate Baloth
 1 Llanowar Elves
+2 Garruk Wildspeaker
 2 Kazandu Refuge
 4 Rootbound Crag
 2 Misty Rainforest

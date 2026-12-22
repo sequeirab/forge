@@ -2,19 +2,17 @@
 Name=ZEN-M11 Champion Spellslinger Burn
 Description=Burn the opponent's creatures early, then the opponent. Burst Lightning, Punishing Fire and Lightning Bolt, with creatures that reward noncombat damage (Chandra's Spitfire, Fire Servant) and Hellkite finishers.
 [Main]
+4 Goblin Guide|ZEN
+4 Plated Geopede|ZEN
 4 Burst Lightning|ZEN
 4 Lightning Bolt|M11
 3 Punishing Fire|ZEN
-2 Torch Slinger|ZEN
-3 Plated Geopede|ZEN
-4 Hellkite Charger|ZEN
-2 Chandra Nalaar|M11
 3 Chandra's Spitfire|M11
 3 Prodigal Pyromancer|M11
+4 Hellkite Charger|ZEN
+2 Chandra Nalaar|M11
 2 Inferno Titan|M11
-2 Ancient Hellkite|M11
 2 Into the Roil|ZEN
-1 Fireball|M11
 2 Spire Barrage|ZEN
 4 Scalding Tarn|ZEN
 1 Island|ZEN
