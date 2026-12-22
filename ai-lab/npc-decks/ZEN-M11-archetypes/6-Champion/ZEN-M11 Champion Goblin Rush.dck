@@ -2,19 +2,17 @@
 Name=ZEN-M11 Champion Goblin Rush
 Description=Fast aggro. Goblin Guide, Goblin Bushwhacker and Goblin Shortcutter swarm early, Goblin Chieftain pumps the team, and burn plus Journey to Nowhere clear the last blockers.
 [Main]
-4 Goblin Shortcutter|ZEN
-4 Goblin Bushwhacker|ZEN
-2 Plated Geopede|ZEN
-3 Burst Lightning|ZEN
-3 Kor Skyfisher|ZEN
-4 Journey to Nowhere|ZEN
 4 Goblin Guide|ZEN
-2 Warren Instigator|ZEN
-2 Goblin Ruinblaster|ZEN
-2 Goblin Piker|M11
 4 Goblin Chieftain|M11
+4 Warren Instigator|ZEN
+4 Goblin Bushwhacker|ZEN
+4 Goblin Shortcutter|ZEN
+4 Plated Geopede|ZEN
 4 Lightning Bolt|M11
+4 Burst Lightning|ZEN
+4 Journey to Nowhere|ZEN
+2 Kor Skyfisher|ZEN
 2 Elite Vanguard|M11
-2 Arid Mesa|ZEN
-14 Mountain|ZEN
-4 Plains|ZEN
+4 Arid Mesa|ZEN
+13 Mountain|ZEN
+3 Plains|ZEN

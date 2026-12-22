@@ -3,19 +3,17 @@ Name=ZEN-M11 Champion Control
 Description=Counter, bounce and steal (Mana Leak, Into the Roil, Mind Control) while green ramp (Harrow, Cultivate, Llanowar Elves) reaches big fliers and finishers: Sphinx of Jwar Isle, Obstinate Baloth, Frost Titan.
 [Main]
 4 Into the Roil|ZEN
-3 Harrow|ZEN
-2 Sky Ruin Drake|ZEN
-2 Turntimber Basilisk|ZEN
+4 Harrow|ZEN
 4 Sphinx of Jwar Isle|ZEN
-2 Oracle of Mul Daya|ZEN
-1 Merfolk Seastalkers|ZEN
+3 Oracle of Mul Daya|ZEN
+2 Rampaging Baloths|ZEN
+2 Lotus Cobra|ZEN
 4 Mana Leak|M11
 4 Mind Control|M11
-1 Jace's Ingenuity|M11
-1 Cultivate|M11
-2 Llanowar Elves|M11
-2 Frost Titan|M11
-3 Obstinate Baloth|M11
-2 Misty Rainforest|ZEN
-8 Forest|ZEN
-15 Island|ZEN
+3 Frost Titan|M11
+2 Obstinate Baloth|M11
+2 Jace Beleren|M11
+1 Llanowar Elves|M11
+4 Misty Rainforest|ZEN
+7 Forest|ZEN
+14 Island|ZEN

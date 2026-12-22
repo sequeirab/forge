@@ -3,6 +3,7 @@
 Template: header lines (Name, Plan, Signature, Colors: Beginner | Amateur | Intermediate, Lands: ...),
 then one [Level] section per level with "N Card Name" lines; "*" marks the signature card.
 Rules checked per level: only cards of the set, at most 4 copies, the level's colors (Beginner mono),
+no card that Forge marks AI:RemoveDeck:All (its AI misplays them; only a warning for the M11 stage),
 60 cards, rarity budget for non-land cards (Beginner: <=4 uncommon copies, exactly 1 rare, no mythic;
 Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advanced: <=6 rare, <=1 mythic;
 Expert: <=9 rare, <=2 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
@@ -22,6 +23,7 @@ STAGES = {  # stage: ([(set code, edition file), ...] in printing priority, (new
 }
 STAGE = sys.argv[1] if len(sys.argv) > 1 else "M11"
 SETS, SHARE = STAGES[STAGE]
+AI_FLAG_WARN_ONLY = {"M11"}  # stages built before the AI:RemoveDeck:All check; it only warns there
 LEVELS = ["Beginner", "Amateur", "Intermediate", "Advanced", "Expert", "Champion"]
 BASIC = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
 BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
@@ -61,8 +63,10 @@ def load_set():
             types = re.search(r"^Types:(.*)$", s, re.M).group(1)
             cmc = sum(int(t) for t in cost.split() if t.isdigit()) + sum(1 for t in cost.split() if t in BASIC)
             pips = collections.Counter(t for t in cost.split() if t in BASIC)
+            # Forge's own deck generators skip cards marked AI:RemoveDeck:All: its AI misplays them
+            ai_bad = "AI:RemoveDeck:All" in s or "RemAIDeck" in s
             cards[norm(name)] = dict(name=name, rarity=m.group(1), types=types, cmc=cmc, pips=pips, set=code,
-                                     sets={code})
+                                     sets={code}, ai_bad=ai_bad)
     return cards
 
 
@@ -87,7 +91,7 @@ def parse(path):
 def main():
     db = load_set()
     out_root = os.path.join(ROOT, "ai-lab/npc-decks", STAGE + "-archetypes")
-    problems, rows = [], []
+    problems, warnings, rows = [], [], []
     for path in sorted(glob.glob(os.path.join(ROOT, "ai-lab/archetypes", STAGE, "*.txt"))):
         head, lists = parse(path)
         colors = [c.strip() for c in head["Colors"].split("|")]
@@ -106,6 +110,9 @@ def main():
                     continue
                 if n > 4:
                     problems.append(f"{tag}: {n} copies of {name}")
+                if c["ai_bad"]:
+                    msg = f"{tag}: {name} is marked AI:RemoveDeck:All (Forge's AI misplays it)"
+                    (warnings if STAGE in AI_FLAG_WARN_ONLY else problems).append(msg)
                 off = set(c["pips"]) - set(colors[li])
                 if off:
                     problems.append(f"{tag}: {name} is off-color ({''.join(off)})")
@@ -165,6 +172,10 @@ def main():
     print(f"{'level':12} {'archetype':18} col  cre spl lnd avgCMC curve(1..6+)        U  R M  signature")
     for r in sorted(rows, key=lambda r: (LEVELS.index(r[0]), r[1])):
         print(f"{r[0]:12} {r[1]:18} {r[2]:4} {r[3]:3} {r[4]:3} {r[5]:3} {r[6]:5.2f}  {str(r[7]):20} {r[8]:2} {r[9]:2} {r[10]}  {r[11]}")
+    if warnings:
+        print("\nWARNINGS:")
+        for w in warnings:
+            print("  " + w)
     print("\nPROBLEMS:" if problems else "\nAll rules OK.")
     for p in problems:
         print("  " + p)

@@ -1,21 +1,20 @@
 [metadata]
 Name=ZEN-M11 Champion Vampire Horde
-Description=Tribal aggro. Cheap Vampires (Vampire Lacerator, Child of Night, Barony Vampire) attack early; Vampire Nighthawk, Gatekeeper of Malakir and Malakir Bloodwitch take over, and red burn clears the way.
+Description=Tribal aggro. Cheap Vampires (Child of Night, Bloodthrone Vampire, Vampire Hexmage) attack early; Vampire Nighthawk, Gatekeeper of Malakir and Malakir Bloodwitch take over, and red burn clears the way.
 [Main]
-4 Vampire Lacerator|ZEN
-4 Vampire Nighthawk|ZEN
-2 Gatekeeper of Malakir|ZEN
-3 Hideous End|ZEN
-3 Burst Lightning|ZEN
-3 Malakir Bloodwitch|ZEN
-2 Bloodghast|ZEN
-2 Kalitas, Bloodchief of Ghet|ZEN
-1 Sorin Markov|ZEN
 4 Child of Night|M11
+2 Vampire Hexmage|ZEN
+4 Vampire Nighthawk|ZEN
+4 Gatekeeper of Malakir|ZEN
+4 Bloodghast|ZEN
+3 Malakir Bloodwitch|ZEN
 3 Captivating Vampire|M11
+2 Kalitas, Bloodchief of Ghet|ZEN
+2 Sorin Markov|ZEN
 4 Lightning Bolt|M11
+3 Burst Lightning|ZEN
 2 Doom Blade|M11
 2 Akoum Refuge|ZEN
-2 Dragonskull Summit|M11
-17 Swamp|ZEN
+4 Dragonskull Summit|M11
+15 Swamp|ZEN
 2 Mountain|ZEN

@@ -1,30 +1,27 @@
 Name: Vampire Horde
-Plan: Tribal aggro. Cheap Vampires (Vampire Lacerator, Child of Night, Barony Vampire) attack early; Vampire
-  Nighthawk, Gatekeeper of Malakir and Malakir Bloodwitch take over, and red burn clears the way.
+Plan: Tribal aggro. Cheap Vampires (Child of Night, Bloodthrone Vampire, Vampire Hexmage) attack early;
+  Vampire Nighthawk, Gatekeeper of Malakir and Malakir Bloodwitch take over, and red burn clears the way.
 Signature: Malakir Bloodwitch (Beginner), Captivating Vampire (Amateur), Kalitas, Bloodchief of Ghet (Intermediate and up)
 Colors: B | BR | BR | BR | BR | BR
-Lands: 22 | 23 | 21 | 19 | 19 | 19
+Lands: 22 | 23 | 21 | 19 | 17 | 17
 
 [Beginner]
-4 Vampire Lacerator
-3 Guul Draz Vampire
-2 Blood Seeker
+4 Guul Draz Vampire
+4 Blood Seeker
 2 Hideous End
 2 Disfigure
 3 Crypt Ripper
-2 Surrakar Marauder
+4 Surrakar Marauder
 2 Vampire's Bite
 2 Gatekeeper of Malakir
 1 Malakir Bloodwitch *
 4 Child of Night
 4 Barony Vampire
-3 Bloodthrone Vampire
-2 Viscera Seer
+4 Bloodthrone Vampire
 2 Mindless Null
 
 [Amateur]
-4 Vampire Lacerator
-2 Guul Draz Vampire
+4 Guul Draz Vampire
 2 Vampire Nighthawk
 3 Gatekeeper of Malakir
 3 Hideous End
@@ -33,14 +30,14 @@ Lands: 22 | 23 | 21 | 19 | 19 | 19
 1 Malakir Bloodwitch
 4 Child of Night
 4 Barony Vampire
-3 Bloodthrone Vampire
+4 Bloodthrone Vampire
 1 Captivating Vampire *
 2 Lightning Bolt
 3 Doom Blade
 1 Mindless Null
+1 Surrakar Marauder
 
 [Intermediate]
-4 Vampire Lacerator
 4 Vampire Nighthawk
 3 Gatekeeper of Malakir
 3 Hideous End
@@ -53,57 +50,56 @@ Lands: 22 | 23 | 21 | 19 | 19 | 19
 1 Captivating Vampire
 3 Lightning Bolt
 2 Doom Blade
-2 Bloodthrone Vampire
+4 Bloodthrone Vampire
 2 Akoum Refuge
+2 Vampire Hexmage
 
 [Advanced]
-4 Vampire Lacerator
 4 Vampire Nighthawk
-3 Gatekeeper of Malakir
+4 Gatekeeper of Malakir
 3 Hideous End
 3 Burst Lightning
 2 Malakir Bloodwitch
 2 Bloodghast
 1 Kalitas, Bloodchief of Ghet *
 4 Child of Night
-3 Barony Vampire
+4 Barony Vampire
 2 Captivating Vampire
 4 Lightning Bolt
 2 Doom Blade
 2 Akoum Refuge
 2 Dragonskull Summit
+2 Vampire Hexmage
 
 [Expert]
-4 Vampire Lacerator
+4 Child of Night
+3 Vampire Hexmage
 4 Vampire Nighthawk
-3 Gatekeeper of Malakir
-3 Hideous End
-3 Burst Lightning
+4 Gatekeeper of Malakir
+3 Bloodghast
 3 Malakir Bloodwitch
-2 Bloodghast
+3 Captivating Vampire
 1 Kalitas, Bloodchief of Ghet *
 1 Sorin Markov
-4 Child of Night
-1 Barony Vampire
-3 Captivating Vampire
 4 Lightning Bolt
-1 Doom Blade
+3 Burst Lightning
+2 Doom Blade
+2 Hideous End
 2 Akoum Refuge
-2 Dragonskull Summit
+4 Dragonskull Summit
 
 [Champion]
-4 Vampire Lacerator
-4 Vampire Nighthawk
-2 Gatekeeper of Malakir
-3 Hideous End
-3 Burst Lightning
-3 Malakir Bloodwitch
-2 Bloodghast
-2 Kalitas, Bloodchief of Ghet *
-1 Sorin Markov
 4 Child of Night
+2 Vampire Hexmage
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+4 Bloodghast
+3 Malakir Bloodwitch
 3 Captivating Vampire
+2 Kalitas, Bloodchief of Ghet *
+2 Sorin Markov
 4 Lightning Bolt
+3 Burst Lightning
 2 Doom Blade
 2 Akoum Refuge
-2 Dragonskull Summit
+4 Dragonskull Summit

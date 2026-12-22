@@ -1,9 +1,8 @@
 [metadata]
 Name=ZEN-M11 Amateur Vampire Horde
-Description=Tribal aggro. Cheap Vampires (Vampire Lacerator, Child of Night, Barony Vampire) attack early; Vampire Nighthawk, Gatekeeper of Malakir and Malakir Bloodwitch take over, and red burn clears the way.
+Description=Tribal aggro. Cheap Vampires (Child of Night, Bloodthrone Vampire, Vampire Hexmage) attack early; Vampire Nighthawk, Gatekeeper of Malakir and Malakir Bloodwitch take over, and red burn clears the way.
 [Main]
-4 Vampire Lacerator|ZEN
-2 Guul Draz Vampire|ZEN
+4 Guul Draz Vampire|ZEN
 2 Vampire Nighthawk|ZEN
 3 Gatekeeper of Malakir|ZEN
 3 Hideous End|ZEN
@@ -12,10 +11,11 @@ Description=Tribal aggro. Cheap Vampires (Vampire Lacerator, Child of Night, Bar
 1 Malakir Bloodwitch|ZEN
 4 Child of Night|M11
 4 Barony Vampire|M11
-3 Bloodthrone Vampire|M11
+4 Bloodthrone Vampire|M11
 1 Captivating Vampire|M11
 2 Lightning Bolt|M11
 3 Doom Blade|M11
 1 Mindless Null|ZEN
+1 Surrakar Marauder|ZEN
 20 Swamp|ZEN
 3 Mountain|ZEN

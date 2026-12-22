@@ -4,7 +4,6 @@ Description=Go wide. Every Ally that enters makes the others bigger or stronger 
 [Main]
 4 Oran-Rief Survivalist|ZEN
 2 Joraga Bard|ZEN
-2 Stonework Puma|ZEN
 3 Tajuru Archer|ZEN
 4 Kazandu Blademaster|ZEN
 4 Turntimber Ranger|ZEN
@@ -15,7 +14,8 @@ Description=Go wide. Every Ally that enters makes the others bigger or stronger 
 2 Pacifism|M11
 2 Serra Angel|M11
 2 Garruk Wildspeaker|M11
+2 Obstinate Baloth|M11
 2 Graypelt Refuge|ZEN
-2 Sunpetal Grove|M11
-10 Forest|ZEN
-9 Plains|ZEN
+4 Sunpetal Grove|M11
+9 Forest|ZEN
+8 Plains|ZEN

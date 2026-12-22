@@ -1,16 +1,15 @@
 Name: Kor Equipment
-Plan: Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear); Kor Outfitter attaches
-  it for free and Armament Master turns every Equipment into +2/+2 for the team. A light black splash
-  (single-B cards from Intermediate on) adds removal without straining the mana.
+Plan: Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear) and Armament Master
+  turns every Equipment it carries into +2/+2 for the other Kor; Conqueror's Pledge (Expert and up) fills the board
+  with Kor Soldiers for it to pump. A light black splash (single-B cards from Intermediate on) adds removal.
 Signature: Armament Master (Beginner, Amateur), Baneslayer Angel (Intermediate and up)
 Colors: W | WB | WB | WB | WB | WB
-Lands: 23 | 23 | 23 | 21 | 19 | 19
+Lands: 23 | 23 | 23 | 21 | 18 | 19
 
 [Beginner]
-4 Kor Outfitter
-3 Kor Hookmaster
-3 Cliff Threader
-2 Kor Skyfisher
+4 Kor Hookmaster
+4 Cliff Threader
+4 Kor Skyfisher
 3 Kor Cartographer
 2 Kor Sanctifiers
 2 Kor Duelist
@@ -25,10 +24,9 @@ Lands: 23 | 23 | 23 | 21 | 19 | 19
 1 Mighty Leap
 
 [Amateur]
-4 Kor Outfitter
 3 Kor Hookmaster
-2 Cliff Threader
-3 Kor Skyfisher
+3 Cliff Threader
+4 Kor Skyfisher
 2 Kor Duelist
 1 Kor Sanctifiers
 1 Vampire Nighthawk
@@ -41,16 +39,16 @@ Lands: 23 | 23 | 23 | 21 | 19 | 19
 2 Doom Blade
 2 Child of Night
 2 Elite Vanguard
+2 Kor Aeronaut
 
 [Intermediate]
-3 Kor Outfitter
 4 Kor Skyfisher
-3 Kor Aeronaut
-2 Armament Master
+4 Kor Aeronaut
+3 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
 2 Disfigure
-3 Kor Hookmaster
+4 Kor Hookmaster
 2 Shepherd of the Lost
 3 Child of Night
 2 White Knight
@@ -59,9 +57,8 @@ Lands: 23 | 23 | 23 | 21 | 19 | 19
 1 Baneslayer Angel *
 
 [Advanced]
-3 Kor Outfitter
 4 Kor Skyfisher
-3 Kor Aeronaut
+4 Kor Aeronaut
 3 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
@@ -74,38 +71,36 @@ Lands: 23 | 23 | 23 | 21 | 19 | 19
 1 Baneslayer Angel *
 1 Honor of the Pure
 2 Marsh Flats
+2 Emeria Angel
 
 [Expert]
-3 Kor Outfitter
 4 Kor Skyfisher
-3 Kor Aeronaut
+4 Kor Aeronaut
 4 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
-2 Disfigure
-1 Kor Hookmaster
-2 Emeria Angel
-1 Conqueror's Pledge
-3 Child of Night
-2 White Knight
-2 Doom Blade
-2 Baneslayer Angel *
-2 Honor of the Pure
-2 Marsh Flats
-
-[Champion]
-2 Kor Outfitter
-4 Kor Skyfisher
-3 Kor Aeronaut
-4 Armament Master
-4 Adventuring Gear
-4 Journey to Nowhere
-2 Disfigure
 3 Emeria Angel
 2 Conqueror's Pledge
+2 Baneslayer Angel *
 3 Child of Night
 2 Doom Blade
-3 Baneslayer Angel *
+2 Disfigure
+2 White Knight
+2 Elite Vanguard
+1 Kor Hookmaster
+3 Marsh Flats
+
+[Champion]
+4 Kor Skyfisher
+4 Kor Aeronaut
+4 Armament Master
+4 Adventuring Gear
+4 Journey to Nowhere
+3 Emeria Angel
+2 Conqueror's Pledge
+4 Baneslayer Angel *
+2 Ajani Goldmane
 2 Honor of the Pure
-1 Sun Titan
-2 Marsh Flats
+2 Doom Blade
+2 Child of Night
+4 Marsh Flats

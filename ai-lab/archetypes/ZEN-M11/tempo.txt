@@ -4,7 +4,7 @@ Plan: Evasive pressure. Fliers, islandwalkers and intimidate creatures (Welkin T
   opponent off balance; Merfolk Sovereign makes the Merfolk unblockable.
 Signature: Merfolk Sovereign (Beginner, Amateur), Jace Beleren (Intermediate and up)
 Colors: U | UB | UB | UB | UB | UB
-Lands: 23 | 23 | 21 | 19 | 19 | 19
+Lands: 23 | 23 | 21 | 19 | 17 | 17
 
 [Beginner]
 3 Welkin Tern
@@ -84,26 +84,6 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 [Expert]
 1 Welkin Tern
 2 Windrider Eel
-1 Merfolk Seastalkers
-3 Surrakar Marauder
-4 Vampire Nighthawk
-3 Hideous End
-2 Into the Roil
-3 Guul Draz Specter
-2 Spell Pierce
-1 Sphinx of Jwar Isle
-4 Merfolk Spy
-2 Scroll Thief
-4 Merfolk Sovereign
-1 Liliana's Specter
-2 Doom Blade
-2 Jace Beleren *
-2 Jwar Isle Refuge
-2 Drowned Catacomb
-
-[Champion]
-2 Welkin Tern
-1 Windrider Eel
 3 Surrakar Marauder
 4 Vampire Nighthawk
 3 Hideous End
@@ -118,4 +98,21 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 2 Doom Blade
 2 Jace Beleren *
 2 Jwar Isle Refuge
-2 Drowned Catacomb
+4 Drowned Catacomb
+
+[Champion]
+4 Merfolk Spy
+3 Surrakar Marauder
+4 Vampire Nighthawk
+4 Guul Draz Specter
+4 Merfolk Sovereign
+2 Into the Roil
+3 Hideous End
+3 Doom Blade
+2 Jace Beleren *
+3 Sphinx of Jwar Isle
+2 Malakir Bloodwitch
+1 Sorin Markov
+2 Spell Pierce
+2 Jwar Isle Refuge
+4 Drowned Catacomb

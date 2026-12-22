@@ -3,7 +3,7 @@ Plan: Go wide. Every Ally that enters makes the others bigger or stronger (Oran-
   Blademaster, Joraga Bard, Tajuru Archer), so the board snowballs; Turntimber Ranger adds Wolves.
 Signature: Turntimber Ranger (Beginner), Kabira Evangel (Amateur), Garruk Wildspeaker (Intermediate and up)
 Colors: G | GW | GW | GW | GW | GW
-Lands: 23 | 23 | 21 | 19 | 19 | 19
+Lands: 23 | 23 | 21 | 19 | 17 | 17
 
 [Beginner]
 4 Oran-Rief Survivalist
@@ -81,26 +81,8 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 [Expert]
 4 Oran-Rief Survivalist
 2 Joraga Bard
-2 Stonework Puma
 3 Tajuru Archer
 4 Kazandu Blademaster
-4 Turntimber Ranger
-3 Kabira Evangel
-4 Journey to Nowhere
-2 Kor Skyfisher
-3 Llanowar Elves
-2 Pacifism
-2 Serra Angel
-2 Garruk Wildspeaker *
-2 Graypelt Refuge
-2 Sunpetal Grove
-
-[Champion]
-4 Oran-Rief Survivalist
-1 Stonework Puma
-3 Tajuru Archer
-4 Kazandu Blademaster
-1 Ondu Cleric
 4 Turntimber Ranger
 3 Kabira Evangel
 4 Journey to Nowhere
@@ -111,4 +93,20 @@ Lands: 23 | 23 | 21 | 19 | 19 | 19
 2 Garruk Wildspeaker *
 2 Obstinate Baloth
 2 Graypelt Refuge
-2 Sunpetal Grove
+4 Sunpetal Grove
+
+[Champion]
+4 Oran-Rief Survivalist
+3 Tajuru Archer
+4 Kazandu Blademaster
+4 Turntimber Ranger
+4 Kabira Evangel
+4 Journey to Nowhere
+2 Kor Skyfisher
+3 Llanowar Elves
+3 Garruk Wildspeaker *
+2 Ajani Goldmane
+2 Obstinate Baloth
+2 Baneslayer Angel
+2 Graypelt Refuge
+4 Sunpetal Grove

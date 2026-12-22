@@ -4,7 +4,7 @@ Plan: Lands as a resource. Extra land drops and land search (Harrow, Khalni Hear
   into Rampaging Baloths and Terra Stomper.
 Signature: Oracle of Mul Daya (Beginner), Terra Stomper (Amateur), Rampaging Baloths (Intermediate and up)
 Colors: G | RG | RG | RG | RG | RG
-Lands: 24 | 24 | 22 | 20 | 20 | 20
+Lands: 24 | 24 | 22 | 20 | 18 | 16
 
 [Beginner]
 3 Harrow
@@ -80,7 +80,7 @@ Lands: 24 | 24 | 22 | 20 | 20 | 20
 
 [Expert]
 3 Harrow
-2 Geyser Glider
+1 Geyser Glider
 2 Territorial Baloth
 3 Plated Geopede
 4 Baloth Woodcrasher
@@ -88,26 +88,26 @@ Lands: 24 | 24 | 22 | 20 | 20 | 20
 4 Burst Lightning
 2 Rampaging Baloths *
 3 Oracle of Mul Daya
-2 Terra Stomper
+3 Terra Stomper
 3 Llanowar Elves
 3 Lightning Bolt
 3 Obstinate Baloth
 2 Kazandu Refuge
-2 Rootbound Crag
+4 Rootbound Crag
 
 [Champion]
-2 Harrow
-2 Geyser Glider
+3 Harrow
 3 Plated Geopede
 4 Baloth Woodcrasher
-2 Turntimber Basilisk
 4 Burst Lightning
 3 Rampaging Baloths *
-2 Lotus Cobra
+4 Lotus Cobra
 3 Oracle of Mul Daya
 2 Terra Stomper
-3 Llanowar Elves
-3 Lightning Bolt
+2 Primeval Titan
+4 Lightning Bolt
 3 Obstinate Baloth
+1 Llanowar Elves
 2 Kazandu Refuge
-2 Rootbound Crag
+4 Rootbound Crag
+2 Misty Rainforest

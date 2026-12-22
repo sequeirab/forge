@@ -1,11 +1,10 @@
 [metadata]
 Name=ZEN-M11 Beginner Kor Equipment
-Description=Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear); Kor Outfitter attaches it for free and Armament Master turns every Equipment into +2/+2 for the team. A light black splash (single-B cards from Intermediate on) adds removal without straining the mana.
+Description=Equipment aggro. Kor creatures pick up cheap Equipment (Adventuring Gear) and Armament Master turns every Equipment it carries into +2/+2 for the other Kor; Conqueror's Pledge (Expert and up) fills the board with Kor Soldiers for it to pump. A light black splash (single-B cards from Intermediate on) adds removal.
 [Main]
-4 Kor Outfitter|ZEN
-3 Kor Hookmaster|ZEN
-3 Cliff Threader|ZEN
-2 Kor Skyfisher|ZEN
+4 Kor Hookmaster|ZEN
+4 Cliff Threader|ZEN
+4 Kor Skyfisher|ZEN
 3 Kor Cartographer|ZEN
 2 Kor Sanctifiers|ZEN
 2 Kor Duelist|ZEN

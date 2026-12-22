@@ -3,7 +3,7 @@ Plan: Fast aggro. Goblin Guide, Goblin Bushwhacker and Goblin Shortcutter swarm 
   the team, and burn plus Journey to Nowhere clear the last blockers.
 Signature: Goblin Guide (Beginner), Goblin Chieftain (Amateur), Warren Instigator (Intermediate and up)
 Colors: R | RW | RW | RW | RW | RW
-Lands: 22 | 22 | 22 | 20 | 18 | 18
+Lands: 22 | 22 | 22 | 20 | 17 | 16
 
 [Beginner]
 4 Goblin Shortcutter
@@ -72,33 +72,30 @@ Lands: 22 | 22 | 22 | 20 | 18 | 18
 2 Arid Mesa
 
 [Expert]
-4 Goblin Shortcutter
-4 Goblin Bushwhacker
-3 Plated Geopede
-3 Burst Lightning
-2 Kor Skyfisher
-4 Journey to Nowhere
 4 Goblin Guide
-2 Warren Instigator *
-2 Goblin Ruinblaster
-3 Goblin Piker
 4 Goblin Chieftain
+2 Warren Instigator *
+4 Goblin Bushwhacker
+4 Goblin Shortcutter
+4 Plated Geopede
 4 Lightning Bolt
-1 Elite Vanguard
-2 Arid Mesa
+4 Burst Lightning
+4 Journey to Nowhere
+2 Kor Skyfisher
+2 Elite Vanguard
+2 Goblin Piker
+3 Arid Mesa
 
 [Champion]
-4 Goblin Shortcutter
-4 Goblin Bushwhacker
-2 Plated Geopede
-3 Burst Lightning
-3 Kor Skyfisher
-4 Journey to Nowhere
 4 Goblin Guide
-2 Warren Instigator *
-2 Goblin Ruinblaster
-2 Goblin Piker
 4 Goblin Chieftain
+4 Warren Instigator *
+4 Goblin Bushwhacker
+4 Goblin Shortcutter
+4 Plated Geopede
 4 Lightning Bolt
+4 Burst Lightning
+4 Journey to Nowhere
+2 Kor Skyfisher
 2 Elite Vanguard
-2 Arid Mesa
+4 Arid Mesa

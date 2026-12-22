@@ -3,7 +3,7 @@ Plan: Counter, bounce and steal (Mana Leak, Into the Roil, Mind Control) while g
   Llanowar Elves) reaches big fliers and finishers: Sphinx of Jwar Isle, Obstinate Baloth, Frost Titan.
 Signature: Sphinx of Lost Truths (Beginner), Sphinx of Jwar Isle (Amateur), Frost Titan (Intermediate and up)
 Colors: U | GU | GU | GU | GU | GU
-Lands: 24 | 25 | 25 | 23 | 23 | 23
+Lands: 24 | 25 | 25 | 23 | 22 | 21
 
 [Beginner]
 3 Into the Roil
@@ -84,8 +84,7 @@ Lands: 24 | 25 | 25 | 23 | 23 | 23
 2 Sky Ruin Drake
 2 Turntimber Basilisk
 4 Sphinx of Jwar Isle
-2 Oracle of Mul Daya
-1 Merfolk Seastalkers
+3 Oracle of Mul Daya
 4 Mana Leak
 4 Mind Control
 1 Jace's Ingenuity
@@ -93,21 +92,19 @@ Lands: 24 | 25 | 25 | 23 | 23 | 23
 2 Llanowar Elves
 2 Frost Titan *
 2 Obstinate Baloth
-2 Misty Rainforest
+3 Misty Rainforest
 
 [Champion]
 4 Into the Roil
-3 Harrow
-2 Sky Ruin Drake
-2 Turntimber Basilisk
+4 Harrow
 4 Sphinx of Jwar Isle
-2 Oracle of Mul Daya
-1 Merfolk Seastalkers
+3 Oracle of Mul Daya
+2 Rampaging Baloths
+2 Lotus Cobra
 4 Mana Leak
 4 Mind Control
-1 Jace's Ingenuity
-1 Cultivate
-2 Llanowar Elves
-2 Frost Titan *
-3 Obstinate Baloth
-2 Misty Rainforest
+3 Frost Titan *
+2 Obstinate Baloth
+2 Jace Beleren
+1 Llanowar Elves
+4 Misty Rainforest

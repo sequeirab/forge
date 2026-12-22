@@ -3,7 +3,7 @@ Plan: Attrition midrange. Deathtouch blockers (Giant Scorpion, Turntimber Basili
   favourable; Gravedigger, Grim Discovery and the recurring Bloodghast bring the dead back.
 Signature: Royal Assassin (Beginner), Bloodghast (Amateur), Grave Titan (Intermediate and up)
 Colors: B | BG | BG | BG | BG | BG
-Lands: 24 | 24 | 24 | 22 | 22 | 22
+Lands: 24 | 24 | 24 | 22 | 21 | 20
 
 [Beginner]
 3 Giant Scorpion
@@ -92,23 +92,22 @@ Lands: 24 | 24 | 24 | 22 | 22 | 22
 2 Mitotic Slime
 2 Obstinate Baloth
 2 Grave Titan *
-2 Verdant Catacombs
+3 Verdant Catacombs
 2 Oran-Rief Recluse
-1 Liliana's Specter
+1 Royal Assassin
 
 [Champion]
 4 Giant Scorpion
 3 Hideous End
 2 Disfigure
-2 Grim Discovery
 4 Vampire Nighthawk
 4 Bloodghast
-4 Gravedigger
+3 Gravedigger
 3 Doom Blade
-2 Mitotic Slime
 3 Obstinate Baloth
-2 Grave Titan *
-2 Verdant Catacombs
-1 Oran-Rief Recluse
-1 Liliana's Specter
-1 Mold Shambler
+3 Grave Titan *
+2 Liliana Vess
+2 Royal Assassin
+2 Malakir Bloodwitch
+1 Mitotic Slime
+4 Verdant Catacombs
