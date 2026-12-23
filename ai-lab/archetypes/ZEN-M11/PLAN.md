@@ -2,11 +2,12 @@
 
 Same process as the M11 stage (`ai-lab/archetypes/M11/README.md`), with a combined card pool.
 
-## Status (2026-12-21)
+## Status (2026-12-23)
 
-Roster built and tuned (see `README.md` in this folder when finished): Mill was tested again and still lost
-(15-40% at every level), so Evasion Tempo took its place as planned. Kor Equipment became mostly white with
-a single-B splash (double-pip costs in both colors starved its mana).
+Done: the roster is built and tuned, results are in `README.md` in this folder. What changed from this plan:
+- Mill was tested again and still lost (15-40% at every level), so Evasion Tempo took its place.
+- Kor Equipment became mostly white with a single-B splash (double-pip costs in both colors starved its mana).
+- The AIs are not exactly the M11 ones: Intermediate gets light mana smoothing, Expert and Champion start at 24 life.
 
 ## Decisions so far (2026-12-21)
 

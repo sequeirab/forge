@@ -1,8 +1,8 @@
 # Zendikar + M11 NPC decks
 
 The second stage: decks built from every card printed in Zendikar (ZEN) or Magic 2011 (M11), at least half of
-each deck's non-land cards from Zendikar. Same six levels, rules and AIs as the M11 stage
-(`ai-lab/archetypes/M11/README.md`); the plan and the decisions behind it are in `PLAN.md`.
+each deck's non-land cards from Zendikar. Same six levels and rules as the M11 stage
+(`ai-lab/archetypes/M11/README.md`), with two AI settings adjusted (see the ladder below); the plan and the decisions behind it are in `PLAN.md`.
 
 Build: `python3 ai-lab/build_archetype_decks.py ZEN-M11` (checks the level rules and the Zendikar share, writes
 `ai-lab/npc-decks/ZEN-M11-archetypes/`). Results: `ai-lab/results-zen/`.
@@ -23,6 +23,36 @@ Build: `python3 ai-lab/build_archetype_decks.py ZEN-M11` (checks the level rules
 | Vampire Horde | B | B-R | Tribal aggro | Malakir Bloodwitch / Captivating Vampire / Kalitas, Bloodchief of Ghet |
 
 Mill was retried with Hedron Crab and still lost (15-40% at every level), so Evasion Tempo took its place.
+
+## Ladder: each level's AI and decks against the level below
+
+Target: each step 60-75%. Every deck of a level plays every deck of the level below, seats swapped.
+
+| Level | AI profile | Extra | Decks |
+|---|---|---|---|
+| Beginner | `LadderBeginner15` | | 1-Beginner |
+| Amateur | `LadderAmateur` | | 2-Amateur |
+| Intermediate | `LadderIntermediate20`: lookahead on attacks and blocks + mana smoothing on 20% of shuffles | | 3-Intermediate |
+| Advanced | `LadderAdvanced60` | | 4-Advanced |
+| Expert | `LadderExpert100` | starts at 24 life | 5-Expert |
+| Champion | `LadderExpert100` | 24 life and an 8-card opening hand | 6-Champion |
+
+| Step | Higher level wins | Games | File |
+|---|---|---|---|
+| Amateur over Beginner | **71.5% ±4%** | 400 | `ai_2-Amateur.csv` |
+| Intermediate over Amateur | **63% ±5%** | 400 | `ai_3-Intermediate20.csv` |
+| Advanced over Intermediate | test running | 400 | `ai_4-Advanced_vs_Intermediate20.csv` |
+| Expert over Advanced | **63.5% ±5%** | 400 | `ai_5-Expert_life24.csv` |
+| Champion over Expert | **70.5% ±6%** | 200 | `ai_6-Champion.csv` |
+
+Two levels differ from M11 (`ai-lab/README.md` has the M11 table and what each profile does):
+- Intermediate gets a light version of the mana smoothing. At 25% of shuffles, Intermediate over Amateur was 65.5% and
+  Advanced over Intermediate 58%; at 15% they were 60% and 65%. 20% sits between the two.
+- Expert starts at 24 life: at 20 life it beat Advanced only 55%. The Champion keeps the same 24 life plus its
+  extra card.
+
+The runs before 2026-12-23 used `Default` for Amateur. `LadderAmateur` only adds cards that no Zendikar deck contains,
+so it plays these decks the same way.
 
 ## Ratings (stock AI on both sides)
 
