@@ -1,9 +1,9 @@
 Name: Spellslinger Burn
 Plan: Burn the opponent's creatures early, then the opponent. Lightning Bolt and Burst Lightning clear the way, Cunning
   Sparkmage and Chandra's Spitfire keep the damage coming, and Kazuul, Dragons and Comet Storm finish.
-Signature: Mordant Dragon (Beginner, Amateur), Comet Storm (Intermediate and up)
+Signature: Mordant Dragon (Beginner, Amateur), Comet Storm (Intermediate to Expert), Obsidian Fireheart (Champion)
 Colors: R | UR | UR | UR | UR | UR
-Lands: 23 | 23 | 23 | 21 | 20 | 19
+Lands: 23 | 23 | 23 | 21 | 20 | 20
 
 [Beginner]
 2 Cunning Sparkmage
@@ -90,14 +90,13 @@ Lands: 23 | 23 | 23 | 21 | 20 | 19
 [Champion]
 4 Cunning Sparkmage
 4 Kazuul, Tyrant of the Cliffs
-1 Comet Storm *
-2 Deathforge Shaman
-2 Voyager Drake
-4 Obsidian Fireheart
+4 Deathforge Shaman
+4 Obsidian Fireheart *
 4 Goblin Guide
 4 Burst Lightning
 4 Lightning Bolt
 2 Plated Geopede
-3 Hellkite Charger
+2 Hellkite Charger
 3 Chandra's Outrage
+1 Mana Leak
 4 Scalding Tarn

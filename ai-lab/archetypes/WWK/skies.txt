@@ -89,16 +89,16 @@ Lands: 24 | 23 | 21 | 19 | 17 | 15
 2 Glacial Fortress
 
 [Champion]
-3 Apex Hawks
+4 Apex Hawks
 4 Fledgling Griffin
 4 Archon of Redemption
-2 Admonition Angel *
-3 Kor Skyfisher
+1 Admonition Angel *
 4 Stormfront Pegasus
+4 Kor Aeronaut
 4 Emeria Angel
 4 Baneslayer Angel
 4 Journey to Nowhere
 2 Honor of the Pure
-3 Mind Control
+2 Mind Control
 4 Celestial Colonnade
 4 Glacial Fortress

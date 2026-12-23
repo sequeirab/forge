@@ -95,15 +95,14 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 [Champion]
 4 Leatherback Baloth
 3 Avenger of Zendikar *
-3 Wolfbriar Elemental
+4 Wolfbriar Elemental
 4 Llanowar Elves
-3 Arbor Elf
-2 Primeval Titan
+1 Arbor Elf
+3 Primeval Titan
 4 Obstinate Baloth
-1 Rampaging Baloths
+3 Gnarlid Pack
 2 Plated Geopede
 4 Lightning Bolt
 4 Burst Lightning
-2 Terra Stomper
 4 Raging Ravine
 4 Rootbound Crag

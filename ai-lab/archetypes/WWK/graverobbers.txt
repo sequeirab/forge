@@ -95,9 +95,8 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Champion]
 4 Smother
 4 Urge to Feed
-2 Butcher of Malakir *
-2 Bloodhusk Ritualist
-2 Giant Scorpion
+1 Butcher of Malakir *
+4 Bloodhusk Ritualist
 4 Vampire Nighthawk
 3 Gravedigger
 3 Doom Blade
@@ -105,5 +104,5 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Bloodghast
 4 Grave Titan
 2 Liliana Vess
-3 Malakir Bloodwitch
+4 Malakir Bloodwitch
 4 Verdant Catacombs

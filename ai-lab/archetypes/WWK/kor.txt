@@ -92,6 +92,6 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 4 Journey to Nowhere
 3 Emeria Angel
 4 Baneslayer Angel
-1 Honor of the Pure
+1 Serra Angel
 2 Doom Blade
 4 Marsh Flats

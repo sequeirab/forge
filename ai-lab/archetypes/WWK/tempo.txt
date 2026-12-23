@@ -97,6 +97,6 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 3 Doom Blade
 4 Mind Control
 3 Grave Titan
-2 Surrakar Marauder
+2 Malakir Bloodwitch
 4 Creeping Tar Pit
 4 Drowned Catacomb

@@ -92,15 +92,15 @@ Lands: 22 | 22 | 20 | 18 | 16 | 14
 [Champion]
 4 Arbor Elf
 4 Joraga Warcaller
-3 Avenger of Zendikar *
-2 Bestial Menace
+2 Avenger of Zendikar *
+3 Bestial Menace
 4 Leatherback Baloth
 4 Llanowar Elves
 4 Elvish Archdruid
-3 Nissa's Chosen
+2 Nissa's Chosen
 4 Journey to Nowhere
-2 Garruk Wildspeaker
-2 Nissa Revane
-2 Obstinate Baloth
+1 Garruk Wildspeaker
+2 Gnarlid Pack
+4 Obstinate Baloth
 4 Stirring Wildwood
 4 Sunpetal Grove
