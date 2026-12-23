@@ -156,21 +156,23 @@ swapped. Target: each step 60-75%.
 | Level | AI profile | Decks |
 |---|---|---|
 | Beginner | `LadderBeginner15`: stock AI, skips 15% of wanted plays and planned attacks | 1-Beginner |
-| Amateur | `Default`: stock AI | 2-Amateur |
-| Intermediate | `RolloutBoth`: lookahead on attacks and blocks | 3-Intermediate |
+| Amateur | `LadderAmateur`: stock AI plus the eight cards from "Cards Forge's AI refuses to play" below | 2-Amateur |
+| Intermediate | `LadderIntermediate`: `RolloutBoth` (lookahead on attacks and blocks) with the same cards | 3-Intermediate |
 | Advanced | `LadderAdvanced60`: lookahead on attacks, blocks and spells + mana smoothing on 60% of shuffles | 4-Advanced |
 | Expert | `LadderExpert100`: the same + mana smoothing on every shuffle | 5-Expert |
 | Champion | `LadderExpert100` + an 8-card opening hand (game setting) | 6-Champion |
 
-| Step | Higher level | Lower level | Higher level wins | Games |
-|---|---|---|---|---|
-| Amateur over Beginner | `Default` + Amateur decks | `LadderBeginner15` + Beginner decks | **74% ±4%** | 400 |
-| Intermediate over Amateur | `RolloutBoth` + Intermediate decks | `Default` + Amateur decks | **67% ±5%** | 400 |
-| Advanced over Intermediate | `LadderAdvanced60` + Advanced decks | `RolloutBoth` + Intermediate decks | **68% ±5%** | 400 |
-| Expert over Advanced | `LadderExpert100` + Expert decks | `LadderAdvanced60` + Advanced decks | **63% ±5%** | 400 |
-| Champion over Expert | `LadderExpert100` + 8-card hand + Champion decks | `LadderExpert100` + Expert decks | **67% ±7%** | 200 |
+| Step | Higher level | Lower level | Higher level wins | Before the card fix | Games |
+|---|---|---|---|---|---|
+| Amateur over Beginner | `LadderAmateur` + Amateur decks | `LadderBeginner15` + Beginner decks | **65% ±5%** | 74% | 400 |
+| Intermediate over Amateur | `LadderIntermediate` + Intermediate decks | `LadderAmateur` + Amateur decks | **66.5% ±5%** | 67% | 400 |
+| Advanced over Intermediate | `LadderAdvanced60` + Advanced decks | `LadderIntermediate` + Intermediate decks | **66.5% ±5%** | 68% | 400 |
+| Expert over Advanced | `LadderExpert100` + Expert decks | `LadderAdvanced60` + Advanced decks | **63.5% ±5%** | 63% | 400 |
+| Champion over Expert | `LadderExpert100` + 8-card hand + Champion decks | `LadderExpert100` + Expert decks | re-test running | 67% | 200 |
 
-All five steps are inside the band. How it got there:
+The four steps measured so far are inside the band (Champion over Expert is being re-tested). Files: `result_ladder_M11_playable_*.csv`. After the card fix, Amateur over
+Beginner was replayed in full; in the other steps only the pairings with a changed deck (Vampire Horde, Amateur
+Aura Voltron) were replayed and the rest kept. How it got there (numbers from before the card fix):
 - Beginner uses the 15% mistake rate: with decks, the 30% version (`LadderBeginner`) gave 80%.
 - Advanced with plain `RolloutAll` beat Intermediate only 58% ±5% (400 games, `result_ladder_M11_Advanced_vs_Intermediate.csv`);
   stronger Advanced decks would have made Expert's decks no better than Advanced's, so Advanced got the
