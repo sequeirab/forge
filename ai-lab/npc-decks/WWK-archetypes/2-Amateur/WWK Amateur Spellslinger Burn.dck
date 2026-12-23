@@ -1,23 +1,20 @@
 [metadata]
 Name=WWK Amateur Spellslinger Burn
-Description=Burn the opponent's creatures early, then the opponent. Searing Blaze and Lightning Bolt hit both, Cunning Sparkmage and Chandra's Spitfire keep the damage coming, and Dragons and Comet Storm finish.
+Description=Burn the opponent's creatures early, then the opponent. Lightning Bolt and Burst Lightning clear the way, Cunning Sparkmage and Chandra's Spitfire keep the damage coming, and Kazuul, Dragons and Comet Storm finish.
 [Main]
-4 Searing Blaze|WWK
-3 Cunning Sparkmage|WWK
-2 Deathforge Shaman|WWK
+4 Cunning Sparkmage|WWK
+4 Deathforge Shaman|WWK
+2 Crusher Zendikon|WWK
 1 Mordant Dragon|WWK
-2 Goblin Roughrider|WWK
-1 Voyager Drake|WWK
+2 Voyager Drake|WWK
 4 Burst Lightning|ZEN
-3 Lightning Bolt|M11
-2 Punishing Fire|ZEN
-2 Torch Slinger|ZEN
+4 Lightning Bolt|M11
+3 Torch Slinger|ZEN
 3 Chandra's Spitfire|M11
-2 Prodigal Pyromancer|M11
-2 Into the Roil|ZEN
-2 Welkin Tern|ZEN
-2 Fire Servant|M11
+3 Prodigal Pyromancer|M11
+1 Fire Servant|M11
 1 Hellkite Charger|ZEN
-1 Chandra's Outrage|M11
+3 Chandra's Outrage|M11
+2 Into the Roil|ZEN
 2 Island|ZEN
 21 Mountain|ZEN

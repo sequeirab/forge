@@ -7,21 +7,21 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 
 [Beginner]
 3 Tomb Hex
-2 Jagwasp Swarm
-2 Corrupted Zendikon
+3 Corrupted Zendikon
 1 Butcher of Malakir *
-2 Urge to Feed
-2 Caustic Crawler
+3 Urge to Feed
+1 Caustic Crawler
+2 Quag Vampires
 3 Giant Scorpion
 2 Disfigure
 2 Hideous End
-2 Grim Discovery
+1 Grim Discovery
 4 Gravedigger
-3 Nether Horror
-2 Rotting Legion
+4 Nether Horror
+2 Doom Blade
 2 Hagra Crocodile
 2 Nimana Sell-Sword
-2 Liliana's Specter
+1 Assassinate
 
 [Amateur]
 4 Smother
@@ -64,53 +64,51 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Advanced]
 4 Smother
 2 Tomb Hex
-2 Bestial Menace
+2 Urge to Feed
 2 Caustic Crawler
 2 Butcher of Malakir *
 3 Giant Scorpion
-1 Disfigure
+2 Disfigure
 2 Hideous End
 1 Grim Discovery
 4 Vampire Nighthawk
 4 Gravedigger
-2 Doom Blade
+3 Doom Blade
 2 Mitotic Slime
 1 Obstinate Baloth
 1 Bloodghast
 1 Grave Titan
-2 Greater Basilisk
 2 Verdant Catacombs
 
 [Expert]
 4 Smother
 1 Tomb Hex
-3 Bestial Menace
+3 Urge to Feed
 1 Caustic Crawler
 3 Butcher of Malakir *
 3 Giant Scorpion
 2 Hideous End
 4 Vampire Nighthawk
 4 Gravedigger
-2 Doom Blade
+3 Doom Blade
 2 Mitotic Slime
 2 Obstinate Baloth
 2 Bloodghast
 2 Grave Titan
-1 Disfigure
 3 Verdant Catacombs
 
 [Champion]
 4 Smother
-3 Bestial Menace
+3 Urge to Feed
 3 Butcher of Malakir *
 2 Caustic Crawler
 2 Giant Scorpion
 2 Hideous End
 4 Vampire Nighthawk
 3 Gravedigger
-2 Doom Blade
-3 Obstinate Baloth
+3 Doom Blade
+2 Obstinate Baloth
 3 Bloodghast
-3 Grave Titan
-2 Liliana Vess
+4 Grave Titan
+1 Liliana Vess
 4 Verdant Catacombs

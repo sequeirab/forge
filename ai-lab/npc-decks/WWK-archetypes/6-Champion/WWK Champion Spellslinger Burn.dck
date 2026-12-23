@@ -1,18 +1,17 @@
 [metadata]
 Name=WWK Champion Spellslinger Burn
-Description=Burn the opponent's creatures early, then the opponent. Searing Blaze and Lightning Bolt hit both, Cunning Sparkmage and Chandra's Spitfire keep the damage coming, and Dragons and Comet Storm finish.
+Description=Burn the opponent's creatures early, then the opponent. Lightning Bolt and Burst Lightning clear the way, Cunning Sparkmage and Chandra's Spitfire keep the damage coming, and Kazuul, Dragons and Comet Storm finish.
 [Main]
-4 Searing Blaze|WWK
 4 Cunning Sparkmage|WWK
-2 Mordant Dragon|WWK
-3 Kazuul, Tyrant of the Cliffs|WWK
-3 Comet Storm|WWK
+4 Kazuul, Tyrant of the Cliffs|WWK
+4 Comet Storm|WWK
+1 Dragonmaster Outcast|WWK
 4 Goblin Guide|ZEN
 4 Burst Lightning|ZEN
 4 Lightning Bolt|M11
 4 Plated Geopede|ZEN
-2 Hellkite Charger|ZEN
-2 Inferno Titan|M11
+4 Hellkite Charger|ZEN
+3 Chandra's Outrage|M11
 2 Into the Roil|ZEN
 4 Scalding Tarn|ZEN
 1 Island|ZEN

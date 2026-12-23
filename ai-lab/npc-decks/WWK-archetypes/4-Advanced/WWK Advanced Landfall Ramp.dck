@@ -1,24 +1,22 @@
 [metadata]
 Name=WWK Advanced Landfall Ramp
-Description=Lands as a resource. Explore, Harrow and Oracle of Mul Daya add land drops that grow Plated Geopede, Territorial Baloth and Baloth Woodcrasher and ramp into Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+Description=Lands as a resource. Walking Atlas, Cultivate and mana Elves put lands down early, growing Plated Geopede and Territorial Baloth and ramping into Leatherback Baloth, Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
 [Main]
-3 Explore|WWK
-2 Summit Apes|WWK
-3 Leatherback Baloth|WWK
-1 Searing Blaze|WWK
+4 Leatherback Baloth|WWK
 1 Avenger of Zendikar|WWK
 2 Wolfbriar Elemental|WWK
-2 Harrow|ZEN
+3 Gnarlid Pack|WWK
+2 Summit Apes|WWK
+2 Cultivate|M11
 2 Territorial Baloth|ZEN
 3 Plated Geopede|ZEN
-3 Baloth Woodcrasher|ZEN
+2 Baloth Woodcrasher|ZEN
 4 Burst Lightning|ZEN
-3 Lightning Bolt|M11
+4 Lightning Bolt|M11
 3 Llanowar Elves|M11
-2 Oracle of Mul Daya|ZEN
 1 Terra Stomper|ZEN
-1 Obstinate Baloth|M11
+3 Obstinate Baloth|M11
 2 Raging Ravine|WWK
 2 Kazandu Refuge|ZEN
-5 Mountain|ZEN
-15 Forest|ZEN
+4 Mountain|ZEN
+16 Forest|ZEN

@@ -6,41 +6,35 @@ Colors: U | UB | UB | UB | UB | UB
 Lands: 23 | 23 | 21 | 19 | 17 | 15
 
 [Beginner]
-3 Enclave Elite
+4 Enclave Elite
 2 Horizon Drake
-2 Sejiri Merfolk
 1 Thada Adel, Acquisitor *
 2 Surrakar Banisher
-2 Wind Zendikon
-1 Halimar Excavator
-3 Welkin Tern
+4 Wind Zendikon
+4 Welkin Tern
 3 Umara Raptor
-2 Windrider Eel
-3 Into the Roil
-2 Tempest Owl
-4 Merfolk Spy
+4 Into the Roil
+3 Tempest Owl
+3 Merfolk Spy
 3 Scroll Thief
 2 Aether Adept
-2 Sky Ruin Drake
+2 Azure Drake
 
 [Amateur]
 3 Enclave Elite
 3 Horizon Drake
 1 Thada Adel, Acquisitor *
-3 Smother
-1 Jagwasp Swarm
-2 Surrakar Banisher
+4 Smother
+2 Corrupted Zendikon
 3 Welkin Tern
-2 Umara Raptor
 3 Surrakar Marauder
-3 Vampire Nighthawk
-2 Hideous End
+4 Vampire Nighthawk
 2 Into the Roil
 3 Merfolk Spy
 2 Scroll Thief
 1 Merfolk Sovereign
-2 Doom Blade
-1 Mana Leak
+4 Doom Blade
+2 Mana Leak
 
 [Intermediate]
 2 Enclave Elite
@@ -48,36 +42,32 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 2 Thada Adel, Acquisitor
 4 Smother
 1 Jace, the Mind Sculptor *
-1 Surrakar Banisher
+1 Urge to Feed
 3 Welkin Tern
-3 Surrakar Marauder
+4 Surrakar Marauder
 4 Vampire Nighthawk
-2 Hideous End
-2 Into the Roil
-3 Merfolk Spy
-2 Scroll Thief
-1 Merfolk Sovereign
-1 Guul Draz Specter
-2 Doom Blade
-1 Mana Leak
-2 Creeping Tar Pit
-
-[Advanced]
-3 Enclave Elite
-3 Horizon Drake
-2 Thada Adel, Acquisitor
-4 Smother
-1 Jace, the Mind Sculptor *
-2 Welkin Tern
-3 Surrakar Marauder
-4 Vampire Nighthawk
-2 Hideous End
 2 Into the Roil
 3 Merfolk Spy
 2 Scroll Thief
 2 Merfolk Sovereign
-2 Guul Draz Specter
-2 Doom Blade
+4 Doom Blade
+2 Creeping Tar Pit
+
+[Advanced]
+2 Enclave Elite
+3 Horizon Drake
+2 Thada Adel, Acquisitor
+4 Smother
+1 Jace, the Mind Sculptor *
+1 Urge to Feed
+2 Welkin Tern
+4 Surrakar Marauder
+4 Vampire Nighthawk
+2 Into the Roil
+3 Merfolk Spy
+2 Scroll Thief
+3 Merfolk Sovereign
+4 Doom Blade
 2 Creeping Tar Pit
 2 Jwar Isle Refuge
 
@@ -86,17 +76,16 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 3 Horizon Drake
 2 Thada Adel, Acquisitor
 4 Smother
-2 Jace, the Mind Sculptor *
-3 Surrakar Marauder
+1 Jace, the Mind Sculptor *
+1 Wrexial, the Risen Deep
+4 Surrakar Marauder
 4 Vampire Nighthawk
-2 Hideous End
 2 Into the Roil
 3 Merfolk Spy
-3 Merfolk Sovereign
-3 Guul Draz Specter
-2 Doom Blade
-1 Sphinx of Jwar Isle
+4 Merfolk Sovereign
+4 Doom Blade
 1 Scroll Thief
+2 Guul Draz Specter
 4 Creeping Tar Pit
 2 Drowned Catacomb
 
@@ -104,17 +93,15 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 3 Horizon Drake
 2 Thada Adel, Acquisitor
 4 Smother
-3 Jace, the Mind Sculptor *
-1 Wrexial, the Risen Deep
-2 Surrakar Marauder
+2 Jace, the Mind Sculptor *
+2 Wrexial, the Risen Deep
+4 Surrakar Marauder
 4 Vampire Nighthawk
-2 Hideous End
 2 Into the Roil
-3 Merfolk Sovereign
-3 Guul Draz Specter
+4 Merfolk Sovereign
+4 Doom Blade
+3 Grave Titan
+1 Guul Draz Specter
 2 Merfolk Spy
-2 Doom Blade
-2 Sphinx of Jwar Isle
-2 Grave Titan
 4 Creeping Tar Pit
 4 Drowned Catacomb

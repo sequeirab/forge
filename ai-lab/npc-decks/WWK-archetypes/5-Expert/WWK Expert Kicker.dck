@@ -1,21 +1,20 @@
 [metadata]
 Name=WWK Expert Kicker
-Description=Every spare mana makes a card better: Everflowing Chalice and mana Elves pay for kicked Wolfbriar Elementals, Gnarlid Packs and Voyager Drakes, while Into the Roil, Mana Leak and Mind Control buy the time.
+Description=Every spare mana makes a card better: mana Elves, Pilgrim's Eye and Cultivate pay for kicked Wolfbriar Elementals and Gnarlid Packs, while Into the Roil, Mana Leak and Mind Control buy time for the Sphinxes.
 [Main]
-3 Everflowing Chalice|WWK
-1 Voyager Drake|WWK
-2 Gnarlid Pack|WWK
 4 Wolfbriar Elemental|WWK
-2 Arbor Elf|WWK
+2 Gnarlid Pack|WWK
+3 Pilgrim's Eye|WWK
+3 Bestial Menace|WWK
 4 Into the Roil|ZEN
-2 Harrow|ZEN
 4 Mana Leak|M11
 4 Mind Control|M11
-1 Sphinx of Lost Truths|ZEN
-3 Sphinx of Jwar Isle|ZEN
+4 Sphinx of Jwar Isle|ZEN
 2 Frost Titan|M11
-3 Llanowar Elves|M11
+2 Cultivate|M11
+2 Llanowar Elves|M11
 1 Obstinate Baloth|M11
+1 Air Servant|M11
 3 Misty Rainforest|ZEN
-8 Forest|ZEN
-13 Island|ZEN
+9 Forest|ZEN
+12 Island|ZEN

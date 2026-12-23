@@ -2,21 +2,18 @@
 Name=WWK Amateur Kor Equipment
 Description=Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kitesail Apprentice, Kor Skyfisher and Kor Aeronaut carry it over blockers, and a light black splash (Smother) removes what is left.
 [Main]
-3 Kitesail Apprentice|WWK
+4 Kitesail Apprentice|WWK
 1 Stoneforge Mystic|WWK
-3 Smother|WWK
-3 Kor Firewalker|WWK
-1 Kitesail|WWK
-2 Marsh Threader|WWK
+4 Kor Firewalker|WWK
+2 Iona's Judgment|WWK
+2 Smother|WWK
 4 Kor Skyfisher|ZEN
-3 Kor Aeronaut|ZEN
+4 Kor Aeronaut|ZEN
 1 Armament Master|ZEN
-3 Adventuring Gear|ZEN
-2 Trusty Machete|ZEN
-2 Kor Hookmaster|ZEN
-3 Journey to Nowhere|ZEN
-2 Disfigure|ZEN
+4 Adventuring Gear|ZEN
+3 Kor Hookmaster|ZEN
+4 Journey to Nowhere|ZEN
 2 Elite Vanguard|M11
 2 Doom Blade|M11
-19 Plains|ZEN
-4 Swamp|ZEN
+21 Plains|ZEN
+2 Swamp|ZEN
