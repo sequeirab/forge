@@ -1,21 +1,20 @@
 [metadata]
 Name=WWK Champion Evasion Tempo
-Description=Evasive pressure. Fliers, islandwalkers and intimidate creatures (Horizon Drake, Enclave Elite, Vampire Nighthawk) chip away while Smother, bounce and counters keep the opponent off balance; Creeping Tar Pit can't be blocked.
+Description=Evasive pressure. Fliers, islandwalkers and intimidate creatures (Horizon Drake, Enclave Elite, Vampire Nighthawk) chip away while Smother, bounce and Mind Control keep the opponent off balance; Creeping Tar Pit can't be blocked.
 [Main]
-3 Horizon Drake|WWK
-2 Thada Adel, Acquisitor|WWK
+4 Horizon Drake|WWK
 4 Smother|WWK
-2 Jace, the Mind Sculptor|WWK
+3 Jace, the Mind Sculptor|WWK
 2 Wrexial, the Risen Deep|WWK
-4 Surrakar Marauder|ZEN
+3 Welkin Tern|ZEN
 4 Vampire Nighthawk|ZEN
 2 Into the Roil|ZEN
 4 Merfolk Sovereign|M11
-4 Doom Blade|M11
+3 Doom Blade|M11
+4 Mind Control|M11
 3 Grave Titan|M11
-1 Guul Draz Specter|ZEN
-2 Merfolk Spy|M11
+1 Sphinx of Jwar Isle|ZEN
 4 Creeping Tar Pit|WWK
 4 Drowned Catacomb|M11
-7 Island|ZEN
-8 Swamp|ZEN
+10 Island|ZEN
+5 Swamp|ZEN

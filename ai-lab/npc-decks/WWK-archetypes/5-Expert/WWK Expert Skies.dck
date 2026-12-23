@@ -1,21 +1,19 @@
 [metadata]
 Name=WWK Expert Skies
-Description=Evasive aggro. Cheap fliers attack over the ground, Archon of Redemption gains life for each one, Journey to Nowhere clears the way and big Angels close the game; Celestial Colonnade joins in as a land.
+Description=Evasive aggro. Cheap fliers attack over the ground, Archon of Redemption gains life for each one, Journey to Nowhere and Mind Control clear the way and big Angels close the game; Celestial Colonnade joins in as a land.
 [Main]
 4 Apex Hawks|WWK
-1 Fledgling Griffin|WWK
+4 Fledgling Griffin|WWK
 4 Archon of Redemption|WWK
 1 Admonition Angel|WWK
-2 Iona's Judgment|WWK
-1 Voyager Drake|WWK
 1 Baneslayer Angel|M11
-4 Kor Skyfisher|ZEN
+3 Kor Skyfisher|ZEN
 3 Kor Aeronaut|ZEN
 4 Stormfront Pegasus|M11
 4 Emeria Angel|ZEN
 3 Serra Angel|M11
 4 Journey to Nowhere|ZEN
-1 Into the Roil|ZEN
+2 Mind Control|M11
 4 Celestial Colonnade|WWK
 2 Glacial Fortress|M11
 16 Plains|ZEN

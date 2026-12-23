@@ -6,22 +6,20 @@ Colors: B | BG | BG | BG | BG | BG
 Lands: 24 | 24 | 24 | 22 | 21 | 20
 
 [Beginner]
-3 Tomb Hex
+2 Tomb Hex
 3 Corrupted Zendikon
 1 Butcher of Malakir *
 3 Urge to Feed
 1 Caustic Crawler
-2 Quag Vampires
+3 Quag Vampires
 3 Giant Scorpion
 2 Disfigure
 2 Hideous End
-1 Grim Discovery
 4 Gravedigger
 4 Nether Horror
-2 Doom Blade
-2 Hagra Crocodile
+3 Doom Blade
 2 Nimana Sell-Sword
-1 Assassinate
+3 Assassinate
 
 [Amateur]
 4 Smother
@@ -75,8 +73,7 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Gravedigger
 3 Doom Blade
 2 Mitotic Slime
-1 Obstinate Baloth
-1 Bloodghast
+2 Bloodghast
 1 Grave Titan
 2 Verdant Catacombs
 
@@ -107,8 +104,8 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Vampire Nighthawk
 3 Gravedigger
 3 Doom Blade
-2 Obstinate Baloth
-3 Bloodghast
+1 Mitotic Slime
+4 Bloodghast
 4 Grave Titan
 1 Liliana Vess
 4 Verdant Catacombs

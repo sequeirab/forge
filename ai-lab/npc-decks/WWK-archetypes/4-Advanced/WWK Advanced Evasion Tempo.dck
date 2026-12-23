@@ -1,22 +1,21 @@
 [metadata]
 Name=WWK Advanced Evasion Tempo
-Description=Evasive pressure. Fliers, islandwalkers and intimidate creatures (Horizon Drake, Enclave Elite, Vampire Nighthawk) chip away while Smother, bounce and counters keep the opponent off balance; Creeping Tar Pit can't be blocked.
+Description=Evasive pressure. Fliers, islandwalkers and intimidate creatures (Horizon Drake, Enclave Elite, Vampire Nighthawk) chip away while Smother, bounce and Mind Control keep the opponent off balance; Creeping Tar Pit can't be blocked.
 [Main]
-2 Enclave Elite|WWK
-3 Horizon Drake|WWK
-2 Thada Adel, Acquisitor|WWK
+3 Enclave Elite|WWK
+4 Horizon Drake|WWK
+1 Thada Adel, Acquisitor|WWK
 4 Smother|WWK
 1 Jace, the Mind Sculptor|WWK
-1 Urge to Feed|WWK
-2 Welkin Tern|ZEN
-4 Surrakar Marauder|ZEN
+4 Welkin Tern|ZEN
+2 Surrakar Marauder|ZEN
 4 Vampire Nighthawk|ZEN
 2 Into the Roil|ZEN
 3 Merfolk Spy|M11
-2 Scroll Thief|M11
 3 Merfolk Sovereign|M11
-4 Doom Blade|M11
+3 Doom Blade|M11
+3 Mind Control|M11
 2 Creeping Tar Pit|WWK
 2 Jwar Isle Refuge|ZEN
-11 Island|ZEN
-8 Swamp|ZEN
+13 Island|ZEN
+6 Swamp|ZEN

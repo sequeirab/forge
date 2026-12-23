@@ -1,6 +1,6 @@
 Name: Skies
 Plan: Evasive aggro. Cheap fliers attack over the ground, Archon of Redemption gains life for each one, Journey to
-  Nowhere clears the way and big Angels close the game; Celestial Colonnade joins in as a land.
+  Nowhere and Mind Control clear the way and big Angels close the game; Celestial Colonnade joins in as a land.
 Signature: Archon of Redemption (Beginner, Amateur), Admonition Angel (Intermediate and up)
 Colors: W | WU | WU | WU | WU | WU
 Lands: 24 | 23 | 21 | 19 | 17 | 15
@@ -42,70 +42,63 @@ Lands: 24 | 23 | 21 | 19 | 17 | 15
 
 [Intermediate]
 4 Apex Hawks
-2 Fledgling Griffin
+4 Fledgling Griffin
 2 Archon of Redemption
 1 Admonition Angel *
-2 Iona's Judgment
-2 Voyager Drake
-4 Kor Skyfisher
-2 Kor Aeronaut
-1 Welkin Tern
+2 Horizon Drake
+3 Kor Skyfisher
+3 Kor Aeronaut
+2 Welkin Tern
 4 Stormfront Pegasus
 2 Emeria Angel
 3 Serra Angel
 4 Journey to Nowhere
-2 Into the Roil
-2 Shepherd of the Lost
+3 Mind Control
 2 Celestial Colonnade
 
 [Advanced]
-3 Apex Hawks
-2 Fledgling Griffin
+4 Apex Hawks
+4 Fledgling Griffin
 3 Archon of Redemption
 1 Admonition Angel *
-2 Iona's Judgment
-2 Voyager Drake
-4 Kor Skyfisher
-2 Kor Aeronaut
+1 Horizon Drake
+3 Kor Skyfisher
+3 Kor Aeronaut
 4 Stormfront Pegasus
 3 Emeria Angel
-3 Serra Angel
+4 Serra Angel
 4 Journey to Nowhere
-2 Into the Roil
-2 Shepherd of the Lost
+3 Mind Control
 2 Celestial Colonnade
 2 Sejiri Refuge
 
 [Expert]
 4 Apex Hawks
-1 Fledgling Griffin
+4 Fledgling Griffin
 4 Archon of Redemption
 1 Admonition Angel *
-2 Iona's Judgment
-1 Voyager Drake
 1 Baneslayer Angel
-4 Kor Skyfisher
+3 Kor Skyfisher
 3 Kor Aeronaut
 4 Stormfront Pegasus
 4 Emeria Angel
 3 Serra Angel
 4 Journey to Nowhere
-1 Into the Roil
+2 Mind Control
 4 Celestial Colonnade
 2 Glacial Fortress
 
 [Champion]
-3 Admonition Angel *
-4 Archon of Redemption
 3 Apex Hawks
-1 Voyager Drake
-2 Iona's Judgment
-4 Kor Skyfisher
+4 Fledgling Griffin
+4 Archon of Redemption
+2 Admonition Angel *
+3 Kor Skyfisher
 4 Stormfront Pegasus
 4 Emeria Angel
 4 Baneslayer Angel
 4 Journey to Nowhere
 2 Honor of the Pure
-2 Into the Roil
+3 Mind Control
 4 Celestial Colonnade
 4 Glacial Fortress

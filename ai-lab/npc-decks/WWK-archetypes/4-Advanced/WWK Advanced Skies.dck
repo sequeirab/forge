@@ -1,22 +1,20 @@
 [metadata]
 Name=WWK Advanced Skies
-Description=Evasive aggro. Cheap fliers attack over the ground, Archon of Redemption gains life for each one, Journey to Nowhere clears the way and big Angels close the game; Celestial Colonnade joins in as a land.
+Description=Evasive aggro. Cheap fliers attack over the ground, Archon of Redemption gains life for each one, Journey to Nowhere and Mind Control clear the way and big Angels close the game; Celestial Colonnade joins in as a land.
 [Main]
-3 Apex Hawks|WWK
-2 Fledgling Griffin|WWK
+4 Apex Hawks|WWK
+4 Fledgling Griffin|WWK
 3 Archon of Redemption|WWK
 1 Admonition Angel|WWK
-2 Iona's Judgment|WWK
-2 Voyager Drake|WWK
-4 Kor Skyfisher|ZEN
-2 Kor Aeronaut|ZEN
+1 Horizon Drake|WWK
+3 Kor Skyfisher|ZEN
+3 Kor Aeronaut|ZEN
 4 Stormfront Pegasus|M11
 3 Emeria Angel|ZEN
-3 Serra Angel|M11
+4 Serra Angel|M11
 4 Journey to Nowhere|ZEN
-2 Into the Roil|ZEN
-2 Shepherd of the Lost|ZEN
+3 Mind Control|M11
 2 Celestial Colonnade|WWK
 2 Sejiri Refuge|ZEN
-17 Plains|ZEN
-2 Island|ZEN
+16 Plains|ZEN
+3 Island|ZEN

@@ -1,6 +1,6 @@
 Name: Kor Equipment
 Plan: Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kitesail Apprentice, Kor Skyfisher and Kor
-  Aeronaut carry it over blockers, and a light black splash (Smother) removes what is left.
+  Aeronaut carry it over blockers, and a light black splash (Doom Blade) removes what is left.
 Signature: Stoneforge Mystic
 Colors: W | WB | WB | WB | WB | WB
 Lands: 23 | 23 | 23 | 21 | 19 | 18
@@ -26,47 +26,43 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 4 Kitesail Apprentice
 1 Stoneforge Mystic *
 4 Kor Firewalker
-2 Iona's Judgment
-2 Smother
+4 Fledgling Griffin
 4 Kor Skyfisher
-4 Kor Aeronaut
+3 Kor Aeronaut
 1 Armament Master
 4 Adventuring Gear
 3 Kor Hookmaster
 4 Journey to Nowhere
-2 Elite Vanguard
+3 Stormfront Pegasus
 2 Doom Blade
 
 [Intermediate]
 4 Kitesail Apprentice
 1 Stoneforge Mystic *
 4 Kor Firewalker
-1 Kitesail
-1 Iona's Judgment
-2 Smother
+4 Fledgling Griffin
 4 Kor Skyfisher
-4 Kor Aeronaut
+3 Kor Aeronaut
 3 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
-2 Kor Hookmaster
-2 Shepherd of the Lost
+3 Stormfront Pegasus
 1 Baneslayer Angel
+2 Doom Blade
 
 [Advanced]
 4 Kitesail Apprentice
 2 Stoneforge Mystic *
 4 Kor Firewalker
-1 Kitesail
-2 Smother
+3 Fledgling Griffin
 4 Kor Skyfisher
-4 Kor Aeronaut
+3 Kor Aeronaut
 4 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
-2 Shepherd of the Lost
 1 Baneslayer Angel
-1 Doom Blade
+2 Serra Angel
+2 Doom Blade
 2 Marsh Flats
 
 [Expert]
@@ -87,13 +83,13 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 [Champion]
 4 Kitesail Apprentice
 4 Stoneforge Mystic *
-3 Kor Firewalker
-2 Smother
+4 Kor Firewalker
+1 Fledgling Griffin
 4 Kor Skyfisher
-4 Kor Aeronaut
+3 Kor Aeronaut
 4 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
 4 Baneslayer Angel
-1 Honor of the Pure
+2 Doom Blade
 4 Marsh Flats

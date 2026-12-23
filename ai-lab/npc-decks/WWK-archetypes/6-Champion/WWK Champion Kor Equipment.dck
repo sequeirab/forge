@@ -1,18 +1,18 @@
 [metadata]
 Name=WWK Champion Kor Equipment
-Description=Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kitesail Apprentice, Kor Skyfisher and Kor Aeronaut carry it over blockers, and a light black splash (Smother) removes what is left.
+Description=Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kitesail Apprentice, Kor Skyfisher and Kor Aeronaut carry it over blockers, and a light black splash (Doom Blade) removes what is left.
 [Main]
 4 Kitesail Apprentice|WWK
 4 Stoneforge Mystic|WWK
-3 Kor Firewalker|WWK
-2 Smother|WWK
+4 Kor Firewalker|WWK
+1 Fledgling Griffin|WWK
 4 Kor Skyfisher|ZEN
-4 Kor Aeronaut|ZEN
+3 Kor Aeronaut|ZEN
 4 Armament Master|ZEN
 4 Adventuring Gear|ZEN
 4 Journey to Nowhere|ZEN
 4 Baneslayer Angel|M11
-1 Honor of the Pure|M11
+2 Doom Blade|M11
 4 Marsh Flats|ZEN
 17 Plains|ZEN
 1 Swamp|ZEN

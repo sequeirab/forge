@@ -9,7 +9,8 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 2 Explore
 2 Snapping Creeper
 4 Gnarlid Pack
-4 Walking Atlas
+2 Walking Atlas
+2 Leatherback Baloth
 2 Hedron Rover
 1 Terra Stomper *
 2 Harrow

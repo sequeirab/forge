@@ -1,6 +1,6 @@
 Name: Evasion Tempo
 Plan: Evasive pressure. Fliers, islandwalkers and intimidate creatures (Horizon Drake, Enclave Elite, Vampire Nighthawk)
-  chip away while Smother, bounce and counters keep the opponent off balance; Creeping Tar Pit can't be blocked.
+  chip away while Smother, bounce and Mind Control keep the opponent off balance; Creeping Tar Pit can't be blocked.
 Signature: Thada Adel, Acquisitor (Beginner, Amateur), Jace, the Mind Sculptor (Intermediate and up)
 Colors: U | UB | UB | UB | UB | UB
 Lands: 23 | 23 | 21 | 19 | 17 | 15
@@ -9,16 +9,16 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 4 Enclave Elite
 2 Horizon Drake
 1 Thada Adel, Acquisitor *
-2 Surrakar Banisher
+2 Pilgrim's Eye
 4 Wind Zendikon
 4 Welkin Tern
-3 Umara Raptor
+4 Umara Raptor
 4 Into the Roil
 3 Tempest Owl
 3 Merfolk Spy
 3 Scroll Thief
-2 Aether Adept
-2 Azure Drake
+2 Mind Control
+1 Mana Leak
 
 [Amateur]
 3 Enclave Elite
@@ -37,71 +37,68 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 2 Mana Leak
 
 [Intermediate]
-2 Enclave Elite
-3 Horizon Drake
-2 Thada Adel, Acquisitor
+3 Enclave Elite
+4 Horizon Drake
+1 Thada Adel, Acquisitor
 4 Smother
 1 Jace, the Mind Sculptor *
-1 Urge to Feed
-3 Welkin Tern
-4 Surrakar Marauder
+4 Welkin Tern
+3 Surrakar Marauder
 4 Vampire Nighthawk
 2 Into the Roil
 3 Merfolk Spy
-2 Scroll Thief
 2 Merfolk Sovereign
-4 Doom Blade
+3 Doom Blade
+3 Mind Control
 2 Creeping Tar Pit
 
 [Advanced]
-2 Enclave Elite
-3 Horizon Drake
-2 Thada Adel, Acquisitor
+3 Enclave Elite
+4 Horizon Drake
+1 Thada Adel, Acquisitor
 4 Smother
 1 Jace, the Mind Sculptor *
-1 Urge to Feed
-2 Welkin Tern
-4 Surrakar Marauder
+4 Welkin Tern
+2 Surrakar Marauder
 4 Vampire Nighthawk
 2 Into the Roil
 3 Merfolk Spy
-2 Scroll Thief
 3 Merfolk Sovereign
-4 Doom Blade
+3 Doom Blade
+3 Mind Control
 2 Creeping Tar Pit
 2 Jwar Isle Refuge
 
 [Expert]
 2 Enclave Elite
-3 Horizon Drake
-2 Thada Adel, Acquisitor
+4 Horizon Drake
+1 Thada Adel, Acquisitor
 4 Smother
 1 Jace, the Mind Sculptor *
 1 Wrexial, the Risen Deep
-4 Surrakar Marauder
+3 Welkin Tern
 4 Vampire Nighthawk
 2 Into the Roil
 3 Merfolk Spy
 4 Merfolk Sovereign
-4 Doom Blade
-1 Scroll Thief
-2 Guul Draz Specter
+3 Doom Blade
+4 Mind Control
+1 Sphinx of Jwar Isle
 4 Creeping Tar Pit
 2 Drowned Catacomb
 
 [Champion]
-3 Horizon Drake
-2 Thada Adel, Acquisitor
+4 Horizon Drake
 4 Smother
-2 Jace, the Mind Sculptor *
+3 Jace, the Mind Sculptor *
 2 Wrexial, the Risen Deep
-4 Surrakar Marauder
+3 Welkin Tern
 4 Vampire Nighthawk
 2 Into the Roil
 4 Merfolk Sovereign
-4 Doom Blade
+3 Doom Blade
+4 Mind Control
 3 Grave Titan
-1 Guul Draz Specter
-2 Merfolk Spy
+1 Sphinx of Jwar Isle
 4 Creeping Tar Pit
 4 Drowned Catacomb

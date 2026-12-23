@@ -13,15 +13,14 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 2 Crusher Zendikon
 1 Mordant Dragon *
 4 Burst Lightning
-3 Spire Barrage
+2 Spire Barrage
 2 Magma Rift
 3 Torch Slinger
-3 Bladetusk Boar
-3 Chandra's Outrage
+2 Bladetusk Boar
+4 Chandra's Outrage
 1 Canyon Minotaur
 2 Fiery Hellhound
-1 Lava Axe
-2 Lightning Bolt
+4 Lightning Bolt
 
 [Amateur]
 4 Cunning Sparkmage
@@ -73,19 +72,17 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 
 [Expert]
 4 Cunning Sparkmage
+2 Crusher Zendikon
 2 Deathforge Shaman
 4 Kazuul, Tyrant of the Cliffs
-2 Comet Storm *
-1 Voyager Drake
+1 Comet Storm *
 4 Burst Lightning
 4 Lightning Bolt
 4 Plated Geopede
 4 Hellkite Charger
 4 Chandra's Outrage
+3 Mind Control
 2 Chandra's Spitfire
-1 Into the Roil
-1 Torch Slinger
-1 Mordant Dragon
 3 Scalding Tarn
 
 [Champion]
@@ -99,5 +96,5 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 4 Plated Geopede
 4 Hellkite Charger
 3 Chandra's Outrage
-2 Into the Roil
+2 Mind Control
 4 Scalding Tarn

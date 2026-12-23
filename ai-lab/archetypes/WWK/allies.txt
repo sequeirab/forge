@@ -8,19 +8,19 @@ Lands: 23 | 23 | 22 | 20 | 19 | 18
 [Beginner]
 4 Akoum Battlesinger
 2 Tuktuk Scrapper
-3 Goblin Roughrider
-2 Grotag Thrasher
+2 Goblin Roughrider
+3 Crusher Zendikon
 2 Cosi's Ravager
 1 Kazuul Warlord *
 4 Highland Berserker
 4 Tuktuk Grunts
-3 Stonework Puma
+2 Stonework Puma
 1 Murasa Pyromancer
 3 Burst Lightning
 2 Torch Slinger
 2 Bladetusk Boar
 2 Fiery Hellhound
-2 Thunder Strike
+3 Lightning Bolt
 
 [Amateur]
 4 Akoum Battlesinger
