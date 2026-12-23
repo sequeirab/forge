@@ -13,10 +13,14 @@ import forge.card.ColorSet;
 import forge.deck.Deck;
 import forge.deck.io.DeckSerializer;
 import forge.game.Game;
+import forge.game.GameLogEntry;
+import forge.game.GameLogEntryType;
 import forge.game.GameRules;
 import forge.game.GameType;
 import forge.game.Match;
+import forge.game.player.Player;
 import forge.game.player.RegisteredPlayer;
+import forge.game.zone.ZoneType;
 import forge.gamemodes.limited.SealedDeckBuilder;
 import forge.item.PaperCard;
 import forge.item.generation.UnOpenedProduct;
@@ -32,7 +36,8 @@ import forge.player.GamePlayerUtil;
  * decklab rate GAMES_PER_SEAT GAUNTLET_DIR AI_PROFILE DECK.dck ...
  *     plays every deck against every gauntlet deck, GAMES_PER_SEAT games in each seat, both sides
  *     using AI_PROFILE (or CANDIDATE_AI:GAUNTLET_AI, each optionally with +hand=N / +life=N handicaps);
- *     prints one "RATE deck opponent wins losses" line per pairing.
+ *     prints one "RATE deck opponent wins losses" line per pairing, then one
+ *     "CARD deck card gamesDrawn winsDrawn gamesPlayed winsPlayed" line per card of the deck.
  * </pre>
  */
 public final class DeckLab {
@@ -208,6 +213,7 @@ public final class DeckLab {
         for (int i = 3; i < a.length; i++) {
             File cand = new File(a[i]);
             Deck d = DeckSerializer.fromFile(cand);
+            Map<String, int[]> cardStats = new java.util.TreeMap<>();
             for (File opp : gauntlet) {
                 Deck o = DeckSerializer.fromFile(opp);
                 int wins = 0, losses = 0;
@@ -235,6 +241,7 @@ public final class DeckLab {
                         Game game = mc.createGame();
                         SimulateMatch.playQuietly(mc, game);
                         if (game.getOutcome() != null && !game.getOutcome().isDraw()) {
+                            countCards(game, d, me, cardStats);
                             if (game.getOutcome().isWinner(me)) {
                                 wins++;
                             } else {
@@ -245,6 +252,46 @@ public final class DeckLab {
                 }
                 System.out.println("RATE\t" + cand.getName() + "\t" + opp.getName() + "\t" + wins + "\t" + losses);
                 System.out.flush();
+            }
+            for (Map.Entry<String, int[]> e : cardStats.entrySet()) {
+                int[] c = e.getValue();
+                System.out.println("CARD\t" + cand.getName() + "\t" + e.getKey() + "\t" + c[0] + "\t" + c[1] + "\t" + c[2] + "\t" + c[3]);
+            }
+            System.out.flush();
+        }
+    }
+
+    /** Adds this finished game to each card's {games drawn, wins drawn, games played, wins played}. */
+    private static void countCards(final Game game, final Deck deck, final LobbyPlayer me, final Map<String, int[]> stats) {
+        int won = game.getOutcome().isWinner(me) ? 1 : 0;
+        Map<String, Integer> inLibrary = new HashMap<>();
+        for (Player p : game.getRegisteredPlayers()) {
+            if (p.getLobbyPlayer() == me) {
+                p.getCardsIn(ZoneType.Library).forEach(c -> inLibrary.merge(c.getName(), 1, Integer::sum));
+            }
+        }
+        java.util.Set<String> played = new java.util.HashSet<>();
+        for (GameLogEntryType type : new GameLogEntryType[] {GameLogEntryType.STACK_ADD, GameLogEntryType.LAND}) {
+            for (GameLogEntry entry : game.getGameLog().getLogEntriesExact(type)) {
+                String msg = entry.message();
+                for (String verb : new String[] {" cast ", " played "}) {
+                    if (msg.startsWith(me.getName() + verb)) {
+                        played.add(msg.substring((me.getName() + verb).length()));
+                    }
+                }
+            }
+        }
+        for (Map.Entry<PaperCard, Integer> e : deck.getMain()) {
+            String name = e.getKey().getName();
+            int[] c = stats.computeIfAbsent(name, k -> new int[4]);
+            if (inLibrary.getOrDefault(name, 0) < e.getValue()) {
+                c[0]++;
+                c[1] += won;
+            }
+            // log text after the name: " targeting ..." or " (card id)"
+            if (played.stream().anyMatch(m -> m.equals(name) || m.startsWith(name + " "))) {
+                c[2]++;
+                c[3] += won;
             }
         }
     }
