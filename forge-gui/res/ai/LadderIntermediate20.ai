@@ -1,0 +1,8 @@
+# AI lab ladder: Intermediate = RolloutBoth lookahead + mana-smoothed shuffle on 20% of shuffles (light CHEAT)
+EXP_ROLLOUT_ATTACKS=true
+EXP_ROLLOUT_BLOCKS=true
+EXP_ROLLOUT_ATTACK_SAMPLES=4
+EXP_CHEAT_SHUFFLE_ALWAYS=true
+EXP_CHEAT_SHUFFLE_CHANCE=20
+# Cards marked AI:RemoveDeck:All that this AI plays anyway (stock Forge never casts them)
+EXP_PLAY_FLAGGED_CARDS=Viscera Seer;Primal Cocoon;Vengeful Archon;Diminish;Alluring Siren;Incite;Vampire Lacerator;Kor Outfitter
