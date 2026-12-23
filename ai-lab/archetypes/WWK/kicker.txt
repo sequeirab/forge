@@ -54,10 +54,10 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Advanced]
 3 Wolfbriar Elemental *
 3 Gnarlid Pack
-3 Pilgrim's Eye
+4 Pilgrim's Eye
 1 Surrakar Banisher
 2 Bestial Menace
-4 Into the Roil
+3 Into the Roil
 4 Mana Leak
 4 Mind Control
 3 Sphinx of Jwar Isle

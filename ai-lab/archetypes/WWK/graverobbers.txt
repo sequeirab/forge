@@ -62,11 +62,10 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Advanced]
 4 Smother
 2 Tomb Hex
-2 Urge to Feed
-2 Caustic Crawler
+4 Urge to Feed
 2 Butcher of Malakir *
-3 Giant Scorpion
-2 Disfigure
+4 Giant Scorpion
+1 Assassinate
 2 Hideous End
 1 Grim Discovery
 4 Vampire Nighthawk
@@ -80,8 +79,7 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Expert]
 4 Smother
 1 Tomb Hex
-3 Urge to Feed
-1 Caustic Crawler
+4 Urge to Feed
 3 Butcher of Malakir *
 3 Giant Scorpion
 2 Hideous End
@@ -89,16 +87,15 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Gravedigger
 3 Doom Blade
 2 Mitotic Slime
-2 Obstinate Baloth
-2 Bloodghast
+4 Bloodghast
 2 Grave Titan
 3 Verdant Catacombs
 
 [Champion]
 4 Smother
-3 Urge to Feed
+4 Urge to Feed
 3 Butcher of Malakir *
-2 Caustic Crawler
+1 Tomb Hex
 2 Giant Scorpion
 2 Hideous End
 4 Vampire Nighthawk

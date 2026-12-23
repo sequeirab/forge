@@ -52,16 +52,17 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 
 [Advanced]
 4 Kitesail Apprentice
-2 Stoneforge Mystic *
+1 Stoneforge Mystic *
 4 Kor Firewalker
-3 Fledgling Griffin
+4 Fledgling Griffin
 4 Kor Skyfisher
-3 Kor Aeronaut
+3 Stormfront Pegasus
 4 Armament Master
 4 Adventuring Gear
 4 Journey to Nowhere
 1 Baneslayer Angel
-2 Serra Angel
+1 Honor of the Pure
+1 Serra Angel
 2 Doom Blade
 2 Marsh Flats
 
@@ -69,7 +70,7 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 4 Kitesail Apprentice
 4 Stoneforge Mystic *
 3 Kor Firewalker
-2 Smother
+2 Fledgling Griffin
 4 Kor Skyfisher
 4 Kor Aeronaut
 4 Armament Master
@@ -77,7 +78,7 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 4 Journey to Nowhere
 1 Emeria Angel
 2 Baneslayer Angel
-2 White Knight
+2 Doom Blade
 3 Marsh Flats
 
 [Champion]

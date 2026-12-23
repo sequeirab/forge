@@ -53,29 +53,26 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 2 Creeping Tar Pit
 
 [Advanced]
-3 Enclave Elite
+4 Enclave Elite
 4 Horizon Drake
-1 Thada Adel, Acquisitor
 4 Smother
 1 Jace, the Mind Sculptor *
 4 Welkin Tern
 2 Surrakar Marauder
 4 Vampire Nighthawk
-2 Into the Roil
+1 Into the Roil
 3 Merfolk Spy
 3 Merfolk Sovereign
 3 Doom Blade
-3 Mind Control
+4 Mind Control
 2 Creeping Tar Pit
 2 Jwar Isle Refuge
 
 [Expert]
-2 Enclave Elite
+3 Enclave Elite
 4 Horizon Drake
-1 Thada Adel, Acquisitor
 4 Smother
-1 Jace, the Mind Sculptor *
-1 Wrexial, the Risen Deep
+2 Jace, the Mind Sculptor *
 3 Welkin Tern
 4 Vampire Nighthawk
 2 Into the Roil
@@ -83,7 +80,7 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 4 Merfolk Sovereign
 3 Doom Blade
 4 Mind Control
-1 Sphinx of Jwar Isle
+1 Surrakar Marauder
 4 Creeping Tar Pit
 2 Drowned Catacomb
 
@@ -91,14 +88,15 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 4 Horizon Drake
 4 Smother
 3 Jace, the Mind Sculptor *
-2 Wrexial, the Risen Deep
+1 Wrexial, the Risen Deep
+1 Enclave Elite
 3 Welkin Tern
 4 Vampire Nighthawk
 2 Into the Roil
-4 Merfolk Sovereign
+3 Merfolk Sovereign
 3 Doom Blade
 4 Mind Control
 3 Grave Titan
-1 Sphinx of Jwar Isle
+2 Surrakar Marauder
 4 Creeping Tar Pit
 4 Drowned Catacomb

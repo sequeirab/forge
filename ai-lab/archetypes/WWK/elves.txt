@@ -60,14 +60,14 @@ Lands: 22 | 22 | 20 | 18 | 16 | 14
 3 Joraga Warcaller
 1 Avenger of Zendikar *
 4 Leatherback Baloth
-2 Bestial Menace
+3 Bestial Menace
 4 Llanowar Elves
 4 Nissa's Chosen
 3 Tajuru Archer
 3 Elvish Archdruid
 4 Journey to Nowhere
 3 Pacifism
-2 Vines of Vastwood
+1 Gnarlid Pack
 1 Joraga Bard
 2 Stirring Wildwood
 2 Graypelt Refuge

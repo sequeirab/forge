@@ -2,12 +2,10 @@
 Name=WWK Expert Evasion Tempo
 Description=Evasive pressure. Fliers, islandwalkers and intimidate creatures (Horizon Drake, Enclave Elite, Vampire Nighthawk) chip away while Smother, bounce and Mind Control keep the opponent off balance; Creeping Tar Pit can't be blocked.
 [Main]
-2 Enclave Elite|WWK
+3 Enclave Elite|WWK
 4 Horizon Drake|WWK
-1 Thada Adel, Acquisitor|WWK
 4 Smother|WWK
-1 Jace, the Mind Sculptor|WWK
-1 Wrexial, the Risen Deep|WWK
+2 Jace, the Mind Sculptor|WWK
 3 Welkin Tern|ZEN
 4 Vampire Nighthawk|ZEN
 2 Into the Roil|ZEN
@@ -15,7 +13,7 @@ Description=Evasive pressure. Fliers, islandwalkers and intimidate creatures (Ho
 4 Merfolk Sovereign|M11
 3 Doom Blade|M11
 4 Mind Control|M11
-1 Sphinx of Jwar Isle|ZEN
+1 Surrakar Marauder|ZEN
 4 Creeping Tar Pit|WWK
 2 Drowned Catacomb|M11
 12 Island|ZEN

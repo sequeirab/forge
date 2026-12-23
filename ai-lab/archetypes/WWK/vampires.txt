@@ -81,7 +81,7 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 [Expert]
 4 Ruthless Cullblade
 4 Kalastria Highborn *
-1 Butcher of Malakir
+1 Bloodhusk Ritualist
 4 Smother
 4 Vampire Nighthawk
 4 Gatekeeper of Malakir
@@ -90,7 +90,7 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 2 Vampire Hexmage
 2 Bloodghast
 1 Kalitas, Bloodchief of Ghet
-1 Sorin Markov
+1 Urge to Feed
 4 Lightning Bolt
 1 Burst Lightning
 4 Lavaclaw Reaches
@@ -99,16 +99,15 @@ Lands: 23 | 23 | 21 | 19 | 17 | 15
 [Champion]
 3 Ruthless Cullblade
 4 Kalastria Highborn *
-2 Butcher of Malakir
+2 Bloodhusk Ritualist
 4 Smother
 4 Vampire Nighthawk
 4 Gatekeeper of Malakir
-2 Malakir Bloodwitch
+3 Malakir Bloodwitch
 2 Child of Night
 4 Bloodghast
 2 Captivating Vampire
 1 Kalitas, Bloodchief of Ghet
-1 Sorin Markov
 4 Lightning Bolt
 4 Lavaclaw Reaches
 4 Dragonskull Summit

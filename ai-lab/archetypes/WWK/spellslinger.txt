@@ -62,12 +62,12 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 2 Voyager Drake
 4 Burst Lightning
 4 Lightning Bolt
-2 Torch Slinger
+2 Prodigal Pyromancer
 3 Chandra's Spitfire
 3 Plated Geopede
 3 Hellkite Charger
 4 Chandra's Outrage
-1 Into the Roil
+1 Mana Leak
 2 Scalding Tarn
 
 [Expert]
@@ -88,7 +88,8 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 [Champion]
 4 Cunning Sparkmage
 4 Kazuul, Tyrant of the Cliffs
-4 Comet Storm *
+2 Comet Storm *
+2 Deathforge Shaman
 1 Dragonmaster Outcast
 4 Goblin Guide
 4 Burst Lightning

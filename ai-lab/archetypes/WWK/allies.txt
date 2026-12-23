@@ -1,7 +1,7 @@
 Name: Allies
 Plan: Fast Allies that pump each other as they enter: Akoum Battlesinger, Hada Freeblade and Kazandu Blademaster grow
-  every turn, Talus Paladin and Kabira Evangel make the final attacks one-sided, and burn removes blockers.
-Signature: Kazuul Warlord (Beginner), Talus Paladin (Amateur and up)
+  every turn, Join the Ranks brings two at once, Kabira Evangel makes the final attacks one-sided, and burn removes blockers.
+Signature: Kazuul Warlord (Beginner, Amateur), Kabira Evangel (Intermediate and up)
 Colors: R | RW | RW | RW | RW | RW
 Lands: 23 | 23 | 22 | 20 | 19 | 18
 
@@ -25,15 +25,14 @@ Lands: 23 | 23 | 22 | 20 | 19 | 18
 [Amateur]
 4 Akoum Battlesinger
 4 Hada Freeblade
-1 Talus Paladin *
-2 Join the Ranks
+3 Join the Ranks
 2 Tuktuk Scrapper
 4 Kazandu Blademaster
 4 Highland Berserker
 2 Ondu Cleric
 3 Stonework Puma
 2 Tuktuk Grunts
-1 Kazuul Warlord
+1 Kazuul Warlord *
 3 Burst Lightning
 3 Lightning Bolt
 2 Journey to Nowhere
@@ -41,61 +40,56 @@ Lands: 23 | 23 | 22 | 20 | 19 | 18
 [Intermediate]
 4 Akoum Battlesinger
 4 Hada Freeblade
-2 Talus Paladin *
-2 Join the Ranks
+3 Join the Ranks
 2 Tuktuk Scrapper
 4 Kazandu Blademaster
 4 Highland Berserker
 2 Ondu Cleric
 1 Stonework Puma
-1 Kabira Evangel
+2 Kabira Evangel *
 1 Kazuul Warlord
 3 Burst Lightning
 4 Lightning Bolt
 4 Journey to Nowhere
 
 [Advanced]
-3 Akoum Battlesinger
+4 Akoum Battlesinger
 4 Hada Freeblade
-3 Talus Paladin *
-2 Join the Ranks
-1 Tuktuk Scrapper
+3 Join the Ranks
+2 Tuktuk Scrapper
 4 Kazandu Blademaster
 4 Highland Berserker
-2 Ondu Cleric
-2 Kabira Evangel
-1 Kazuul Warlord
-4 Burst Lightning
+3 Ondu Cleric
+4 Kabira Evangel *
+2 Kazuul Warlord
 4 Lightning Bolt
 4 Journey to Nowhere
 2 Arid Mesa
 
 [Expert]
+4 Akoum Battlesinger
 4 Hada Freeblade
-4 Talus Paladin *
-3 Akoum Battlesinger
-2 Join the Ranks
+3 Join the Ranks
+2 Tuktuk Scrapper
 4 Kazandu Blademaster
-3 Highland Berserker
+4 Highland Berserker
+4 Kabira Evangel *
+3 Kazuul Warlord
 2 Ajani Goldmane
-3 Kabira Evangel
-2 Kazuul Warlord
 4 Lightning Bolt
-3 Burst Lightning
 4 Journey to Nowhere
 3 Arid Mesa
 
 [Champion]
+4 Akoum Battlesinger
 4 Hada Freeblade
-4 Talus Paladin *
-3 Akoum Battlesinger
-2 Comet Storm
+3 Join the Ranks
+2 Tuktuk Scrapper
 4 Kazandu Blademaster
-3 Highland Berserker
-4 Kabira Evangel
+4 Highland Berserker
+4 Kabira Evangel *
+4 Baneslayer Angel
+1 Ajani Goldmane
 4 Lightning Bolt
-2 Burst Lightning
 4 Journey to Nowhere
-2 Ajani Goldmane
-2 Baneslayer Angel
 4 Arid Mesa

@@ -62,8 +62,8 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 4 Leatherback Baloth
 1 Avenger of Zendikar *
 2 Wolfbriar Elemental
-3 Gnarlid Pack
-2 Summit Apes
+4 Gnarlid Pack
+1 Vastwood Zendikon
 2 Cultivate
 2 Territorial Baloth
 3 Plated Geopede
@@ -83,7 +83,7 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 2 Gnarlid Pack
 2 Cultivate
 3 Plated Geopede
-2 Baloth Woodcrasher
+2 Territorial Baloth
 4 Burst Lightning
 4 Lightning Bolt
 4 Llanowar Elves

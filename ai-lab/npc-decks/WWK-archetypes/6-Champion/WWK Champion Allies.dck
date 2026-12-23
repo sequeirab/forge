@@ -1,19 +1,18 @@
 [metadata]
 Name=WWK Champion Allies
-Description=Fast Allies that pump each other as they enter: Akoum Battlesinger, Hada Freeblade and Kazandu Blademaster grow every turn, Talus Paladin and Kabira Evangel make the final attacks one-sided, and burn removes blockers.
+Description=Fast Allies that pump each other as they enter: Akoum Battlesinger, Hada Freeblade and Kazandu Blademaster grow every turn, Join the Ranks brings two at once, Kabira Evangel makes the final attacks one-sided, and burn removes blockers.
 [Main]
+4 Akoum Battlesinger|WWK
 4 Hada Freeblade|WWK
-4 Talus Paladin|WWK
-3 Akoum Battlesinger|WWK
-2 Comet Storm|WWK
+3 Join the Ranks|WWK
+2 Tuktuk Scrapper|WWK
 4 Kazandu Blademaster|ZEN
-3 Highland Berserker|ZEN
+4 Highland Berserker|ZEN
 4 Kabira Evangel|ZEN
+4 Baneslayer Angel|M11
+1 Ajani Goldmane|M11
 4 Lightning Bolt|M11
-2 Burst Lightning|ZEN
 4 Journey to Nowhere|ZEN
-2 Ajani Goldmane|M11
-2 Baneslayer Angel|M11
 4 Arid Mesa|ZEN
-6 Mountain|ZEN
-12 Plains|ZEN
+5 Mountain|ZEN
+13 Plains|ZEN
