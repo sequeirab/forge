@@ -41,11 +41,11 @@ Target: each step 60-75%. Every deck of a level plays every deck of the level be
 |---|---|---|---|
 | Amateur over Beginner | **71.5% ±4%** | 400 | `ai_2-Amateur.csv` |
 | Intermediate over Amateur | **63% ±5%** | 400 | `ai_3-Intermediate20.csv` |
-| Advanced over Intermediate | test running | 400 | `ai_4-Advanced_vs_Intermediate20.csv` |
+| Advanced over Intermediate | **62.5% ±5%** | 400 | `ai_4-Advanced_vs_Intermediate20.csv` |
 | Expert over Advanced | **63.5% ±5%** | 400 | `ai_5-Expert_life24.csv` |
 | Champion over Expert | **70.5% ±6%** | 200 | `ai_6-Champion.csv` |
 
-Two levels differ from M11 (`ai-lab/README.md` has the M11 table and what each profile does):
+All five steps are inside the band. Two levels differ from M11 (`ai-lab/README.md` has the M11 table and what each profile does):
 - Intermediate gets a light version of the mana smoothing. At 25% of shuffles, Intermediate over Amateur was 65.5% and
   Advanced over Intermediate 58%; at 15% they were 60% and 65%. 20% sits between the two.
 - Expert starts at 24 life: at 20 life it beat Advanced only 55%. The Champion keeps the same 24 life plus its

@@ -189,6 +189,12 @@ Decks alone also rise at every level: 49% / 62% / 68% against the M11 intro pack
 Amateur / Intermediate, then Advanced beats Intermediate decks 60%, Expert beats Advanced 54% and
 Champion beats Expert 54% (stock AI on both sides). See `ai-lab/archetypes/M11/README.md`.
 
+## Zendikar + M11 levels
+
+The second stage, 60 more decks (`ai-lab/npc-decks/ZEN-M11-archetypes/`). Its ladder is 71.5 / 63 / 62.5 / 63.5 / 70.5%
+from Amateur over Beginner to Champion over Expert. Roster, AI per level, ratings and tuning notes:
+`ai-lab/archetypes/ZEN-M11/README.md`.
+
 ## Cards Forge's AI refuses to play
 
 Forge drops every card marked `AI:RemoveDeck:All` from its AI's options, so an NPC never casts one: it is a dead
