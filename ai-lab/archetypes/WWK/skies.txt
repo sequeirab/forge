@@ -1,0 +1,110 @@
+Name: Skies
+Plan: Evasive aggro. Cheap fliers attack over the ground, Archon of Redemption gains life for each one, Journey to
+  Nowhere clears the way and big Angels close the game; Celestial Colonnade joins in as a land.
+Signature: Archon of Redemption (Beginner, Amateur), Admonition Angel (Intermediate and up)
+Colors: W | WU | WU | WU | WU | WU
+Lands: 24 | 23 | 21 | 19 | 17 | 15
+
+[Beginner]
+4 Apex Hawks
+3 Fledgling Griffin
+2 Lightkeeper of Emeria
+1 Archon of Redemption *
+2 Battle Hurda
+3 Kor Skyfisher
+2 Journey to Nowhere
+2 Kor Aeronaut
+4 Stormfront Pegasus
+3 Wild Griffin
+2 Assault Griffin
+2 Cloud Crusader
+2 Noble Vestige
+2 Palace Guard
+2 Pillarfield Ox
+
+[Amateur]
+4 Apex Hawks
+2 Lightkeeper of Emeria
+2 Voyager Drake
+1 Archon of Redemption *
+2 Horizon Drake
+1 Iona's Judgment
+1 Fledgling Griffin
+4 Kor Skyfisher
+3 Kor Aeronaut
+3 Welkin Tern
+4 Stormfront Pegasus
+1 Emeria Angel
+2 Serra Angel
+2 Pacifism
+2 Journey to Nowhere
+2 Into the Roil
+1 Wild Griffin
+
+[Intermediate]
+3 Apex Hawks
+2 Lightkeeper of Emeria
+3 Horizon Drake
+2 Voyager Drake
+2 Archon of Redemption
+1 Admonition Angel *
+4 Kor Skyfisher
+3 Kor Aeronaut
+2 Welkin Tern
+4 Stormfront Pegasus
+1 Emeria Angel
+3 Serra Angel
+4 Journey to Nowhere
+1 Pacifism
+2 Into the Roil
+2 Celestial Colonnade
+
+[Advanced]
+3 Apex Hawks
+3 Horizon Drake
+2 Lightkeeper of Emeria
+1 Voyager Drake
+3 Archon of Redemption
+1 Admonition Angel *
+4 Kor Skyfisher
+3 Kor Aeronaut
+1 Welkin Tern
+4 Stormfront Pegasus
+3 Emeria Angel
+3 Serra Angel
+4 Journey to Nowhere
+2 Into the Roil
+2 Celestial Colonnade
+2 Sejiri Refuge
+
+[Expert]
+2 Apex Hawks
+3 Horizon Drake
+2 Lightkeeper of Emeria
+4 Archon of Redemption
+2 Admonition Angel *
+4 Kor Skyfisher
+3 Kor Aeronaut
+4 Stormfront Pegasus
+4 Emeria Angel
+3 Serra Angel
+4 Journey to Nowhere
+1 Sphinx of Jwar Isle
+1 Into the Roil
+4 Celestial Colonnade
+2 Glacial Fortress
+
+[Champion]
+3 Horizon Drake
+3 Lightkeeper of Emeria
+4 Archon of Redemption
+3 Admonition Angel *
+4 Kor Skyfisher
+4 Stormfront Pegasus
+2 Kor Aeronaut
+4 Emeria Angel
+4 Baneslayer Angel
+4 Journey to Nowhere
+2 Sphinx of Jwar Isle
+4 Celestial Colonnade
+4 Glacial Fortress

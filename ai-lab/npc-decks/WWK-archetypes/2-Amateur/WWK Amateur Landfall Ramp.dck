@@ -1,0 +1,22 @@
+[metadata]
+Name=WWK Amateur Landfall Ramp
+Description=Lands as a resource. Explore, Harrow and Oracle of Mul Daya add land drops that grow Plated Geopede, Territorial Baloth and Baloth Woodcrasher and ramp into Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+[Main]
+3 Explore|WWK
+2 Summit Apes|WWK
+2 Searing Blaze|WWK
+2 Gnarlid Pack|WWK
+1 Wolfbriar Elemental|WWK
+2 Hedron Rover|WWK
+2 Harrow|ZEN
+3 Grazing Gladehart|ZEN
+3 Territorial Baloth|ZEN
+3 Plated Geopede|ZEN
+2 Baloth Woodcrasher|ZEN
+3 Burst Lightning|ZEN
+3 Lightning Bolt|M11
+3 Llanowar Elves|M11
+1 Terra Stomper|ZEN
+1 Cultivate|M11
+8 Mountain|ZEN
+16 Forest|ZEN

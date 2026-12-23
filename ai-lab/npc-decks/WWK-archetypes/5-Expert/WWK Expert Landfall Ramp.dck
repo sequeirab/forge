@@ -1,0 +1,22 @@
+[metadata]
+Name=WWK Expert Landfall Ramp
+Description=Lands as a resource. Explore, Harrow and Oracle of Mul Daya add land drops that grow Plated Geopede, Territorial Baloth and Baloth Woodcrasher and ramp into Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+[Main]
+3 Explore|WWK
+1 Summit Apes|WWK
+3 Leatherback Baloth|WWK
+2 Avenger of Zendikar|WWK
+3 Wolfbriar Elemental|WWK
+2 Harrow|ZEN
+3 Plated Geopede|ZEN
+3 Baloth Woodcrasher|ZEN
+4 Burst Lightning|ZEN
+4 Lightning Bolt|M11
+2 Llanowar Elves|M11
+2 Oracle of Mul Daya|ZEN
+2 Terra Stomper|ZEN
+2 Obstinate Baloth|M11
+4 Raging Ravine|WWK
+2 Rootbound Crag|M11
+4 Mountain|ZEN
+14 Forest|ZEN

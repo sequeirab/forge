@@ -1,0 +1,24 @@
+[metadata]
+Name=WWK Intermediate Landfall Ramp
+Description=Lands as a resource. Explore, Harrow and Oracle of Mul Daya add land drops that grow Plated Geopede, Territorial Baloth and Baloth Woodcrasher and ramp into Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+[Main]
+3 Explore|WWK
+2 Summit Apes|WWK
+2 Searing Blaze|WWK
+2 Leatherback Baloth|WWK
+1 Avenger of Zendikar|WWK
+1 Wolfbriar Elemental|WWK
+1 Hedron Rover|WWK
+2 Harrow|ZEN
+2 Grazing Gladehart|ZEN
+3 Territorial Baloth|ZEN
+3 Plated Geopede|ZEN
+3 Baloth Woodcrasher|ZEN
+3 Burst Lightning|ZEN
+3 Lightning Bolt|M11
+3 Llanowar Elves|M11
+1 Oracle of Mul Daya|ZEN
+1 Terra Stomper|ZEN
+2 Raging Ravine|WWK
+6 Mountain|ZEN
+16 Forest|ZEN

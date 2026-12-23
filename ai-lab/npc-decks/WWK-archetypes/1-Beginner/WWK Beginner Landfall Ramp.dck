@@ -1,0 +1,21 @@
+[metadata]
+Name=WWK Beginner Landfall Ramp
+Description=Lands as a resource. Explore, Harrow and Oracle of Mul Daya add land drops that grow Plated Geopede, Territorial Baloth and Baloth Woodcrasher and ramp into Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+[Main]
+3 Explore|WWK
+2 Snapping Creeper|WWK
+3 Gnarlid Pack|WWK
+2 Walking Atlas|WWK
+2 Hedron Rover|WWK
+1 Terra Stomper|ZEN
+3 Harrow|ZEN
+3 Grazing Gladehart|ZEN
+3 Territorial Baloth|ZEN
+2 Baloth Woodcrasher|ZEN
+2 Llanowar Elves|M11
+2 Cultivate|M11
+2 Mold Shambler|ZEN
+2 Nissa's Chosen|ZEN
+2 Oran-Rief Recluse|ZEN
+2 Timbermaw Larva|ZEN
+24 Forest|ZEN

@@ -1,0 +1,21 @@
+[metadata]
+Name=WWK Champion Landfall Ramp
+Description=Lands as a resource. Explore, Harrow and Oracle of Mul Daya add land drops that grow Plated Geopede, Territorial Baloth and Baloth Woodcrasher and ramp into Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+[Main]
+2 Explore|WWK
+3 Leatherback Baloth|WWK
+3 Avenger of Zendikar|WWK
+4 Wolfbriar Elemental|WWK
+2 Harrow|ZEN
+3 Plated Geopede|ZEN
+4 Lotus Cobra|ZEN
+3 Burst Lightning|ZEN
+4 Lightning Bolt|M11
+1 Oracle of Mul Daya|ZEN
+2 Primeval Titan|M11
+3 Obstinate Baloth|M11
+2 Rampaging Baloths|ZEN
+4 Raging Ravine|WWK
+4 Rootbound Crag|M11
+3 Mountain|ZEN
+13 Forest|ZEN

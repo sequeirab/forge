@@ -10,7 +10,7 @@ Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advance
 Expert: <=9 rare, <=2 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
 "Lands:" is the number of basic lands, split by the colored mana symbols of the spells.
 
-Usage: python3 ai-lab/build_archetype_decks.py [STAGE]   (STAGE = M11 or ZEN-M11, see STAGES)
+Usage: python3 ai-lab/build_archetype_decks.py [STAGE]   (STAGE = M11, ZEN-M11 or WWK, see STAGES)
 A stage reads ai-lab/archetypes/<STAGE>/*.txt and writes ai-lab/npc-decks/<STAGE>-archetypes/.
 Multi-set stages print each card from the first set that has it and require a minimum share of
 non-land card copies from the stage's new set.
@@ -21,12 +21,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STAGES = {  # stage: ([(set code, edition file), ...] in printing priority, (new set, minimum share))
     "M11": ([("M11", "Magic 2011")], None),
     "ZEN-M11": ([("ZEN", "Zendikar"), ("M11", "Magic 2011")], ("ZEN", 0.5)),
+    "WWK": ([("WWK", "Worldwake"), ("ZEN", "Zendikar"), ("M11", "Magic 2011")], ("WWK", 1 / 3)),
 }
 STAGE = sys.argv[1] if len(sys.argv) > 1 else "M11"
 SETS, SHARE = STAGES[STAGE]
 AI_PLAYABLE = set(re.search(r"^EXP_PLAY_FLAGGED_CARDS=(.*)$", open(os.path.join(  # flagged cards the ladder AIs do play
     ROOT, "forge-gui/res/ai/LadderAmateur.ai"), encoding="utf-8").read(), re.M).group(1).strip().split(";"))
 LEVELS = ["Beginner", "Amateur", "Intermediate", "Advanced", "Expert", "Champion"]
+BASIC_SET = {"WWK": "ZEN"}  # Worldwake has no basic lands
 BASIC = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
 BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
     "Beginner": (4, (1, 1), 0),
@@ -156,7 +158,7 @@ def main():
             split[max(split, key=split.get)] += lands[li] - sum(split.values())
             for c, k in split.items():
                 if k:
-                    deck.append((k, BASIC[c], SETS[0][0]))
+                    deck.append((k, BASIC[c], BASIC_SET.get(STAGE, SETS[0][0])))
             d = os.path.join(out_root, f"{li + 1}-{level}")
             os.makedirs(d, exist_ok=True)
             title = f"{STAGE} {level} {head['Name']}"

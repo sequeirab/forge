@@ -1,0 +1,112 @@
+Name: Spellslinger Burn
+Plan: Burn the opponent's creatures early, then the opponent. Searing Blaze and Lightning Bolt hit both, Cunning
+  Sparkmage and Chandra's Spitfire keep the damage coming, and Dragons and Comet Storm finish.
+Signature: Mordant Dragon (Beginner, Amateur), Comet Storm (Intermediate and up)
+Colors: R | UR | UR | UR | UR | UR
+Lands: 23 | 23 | 23 | 21 | 19 | 18
+
+[Beginner]
+3 Searing Blaze
+2 Cunning Sparkmage
+2 Skitter of Lizards
+2 Cosi's Ravager
+2 Grotag Thrasher
+1 Mordant Dragon *
+1 Deathforge Shaman
+2 Burst Lightning
+2 Spire Barrage
+2 Magma Rift
+3 Torch Slinger
+2 Bladetusk Boar
+2 Shatterskull Giant
+2 Lava Axe
+2 Chandra's Outrage
+2 Canyon Minotaur
+2 Fiery Hellhound
+2 Highland Berserker
+1 Punishing Fire
+
+[Amateur]
+4 Searing Blaze
+3 Cunning Sparkmage
+2 Deathforge Shaman
+1 Mordant Dragon *
+2 Goblin Roughrider
+1 Voyager Drake
+4 Burst Lightning
+3 Lightning Bolt
+2 Punishing Fire
+2 Torch Slinger
+3 Chandra's Spitfire
+2 Prodigal Pyromancer
+2 Into the Roil
+2 Welkin Tern
+2 Fire Servant
+1 Hellkite Charger
+1 Chandra's Outrage
+
+[Intermediate]
+4 Searing Blaze
+4 Cunning Sparkmage
+1 Deathforge Shaman
+2 Mordant Dragon
+1 Kazuul, Tyrant of the Cliffs
+1 Comet Storm *
+4 Burst Lightning
+4 Lightning Bolt
+2 Punishing Fire
+2 Torch Slinger
+3 Chandra's Spitfire
+3 Plated Geopede
+2 Into the Roil
+1 Welkin Tern
+1 Hellkite Charger
+2 Chandra's Outrage
+
+[Advanced]
+4 Searing Blaze
+4 Cunning Sparkmage
+2 Mordant Dragon
+2 Kazuul, Tyrant of the Cliffs
+1 Comet Storm *
+4 Burst Lightning
+4 Lightning Bolt
+2 Punishing Fire
+2 Torch Slinger
+3 Chandra's Spitfire
+3 Plated Geopede
+2 Into the Roil
+2 Hellkite Charger
+2 Chandra's Outrage
+2 Scalding Tarn
+
+[Expert]
+4 Searing Blaze
+4 Cunning Sparkmage
+3 Mordant Dragon
+3 Kazuul, Tyrant of the Cliffs
+2 Comet Storm *
+4 Burst Lightning
+4 Lightning Bolt
+2 Punishing Fire
+2 Chandra's Spitfire
+3 Plated Geopede
+2 Into the Roil
+3 Hellkite Charger
+2 Torch Slinger
+3 Scalding Tarn
+
+[Champion]
+4 Searing Blaze
+4 Cunning Sparkmage
+2 Mordant Dragon
+3 Kazuul, Tyrant of the Cliffs
+3 Comet Storm *
+4 Goblin Guide
+4 Burst Lightning
+4 Lightning Bolt
+4 Plated Geopede
+2 Hellkite Charger
+2 Inferno Titan
+2 Into the Roil
+4 Scalding Tarn

@@ -1,0 +1,106 @@
+Name: Kor Equipment
+Plan: Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kitesail Apprentice, Kor Skyfisher and Kor
+  Aeronaut carry it over blockers, and a light black splash (Smother) removes what is left.
+Signature: Stoneforge Mystic
+Colors: W | WB | WB | WB | WB | WB
+Lands: 23 | 23 | 23 | 21 | 19 | 18
+
+[Beginner]
+4 Kitesail Apprentice
+3 Marsh Threader
+2 Kitesail
+2 Fledgling Griffin
+1 Stoneforge Mystic *
+2 Kor Firewalker
+4 Kor Skyfisher
+3 Kor Hookmaster
+3 Cliff Threader
+3 Adventuring Gear
+2 Trusty Machete
+2 Kor Cartographer
+2 Journey to Nowhere
+2 Pillarfield Ox
+2 Kor Sanctifiers
+
+[Amateur]
+3 Kitesail Apprentice
+1 Stoneforge Mystic *
+3 Smother
+3 Kor Firewalker
+1 Kitesail
+2 Marsh Threader
+4 Kor Skyfisher
+3 Kor Aeronaut
+1 Armament Master
+3 Adventuring Gear
+2 Trusty Machete
+2 Kor Hookmaster
+3 Journey to Nowhere
+2 Disfigure
+2 Elite Vanguard
+2 Doom Blade
+
+[Intermediate]
+3 Kitesail Apprentice
+2 Stoneforge Mystic *
+3 Smother
+3 Kor Firewalker
+1 Basilisk Collar
+1 Kitesail
+4 Kor Skyfisher
+4 Kor Aeronaut
+1 Armament Master
+4 Adventuring Gear
+4 Journey to Nowhere
+2 Disfigure
+2 Kor Hookmaster
+2 Shepherd of the Lost
+1 Baneslayer Angel
+
+[Advanced]
+3 Kitesail Apprentice
+3 Stoneforge Mystic *
+3 Smother
+3 Kor Firewalker
+1 Basilisk Collar
+4 Kor Skyfisher
+4 Kor Aeronaut
+2 Armament Master
+4 Adventuring Gear
+4 Journey to Nowhere
+2 Disfigure
+2 Shepherd of the Lost
+1 Baneslayer Angel
+1 Kor Hookmaster
+2 Marsh Flats
+
+[Expert]
+3 Kitesail Apprentice
+4 Stoneforge Mystic *
+3 Smother
+2 Kor Firewalker
+1 Basilisk Collar
+4 Kor Skyfisher
+4 Kor Aeronaut
+2 Armament Master
+4 Adventuring Gear
+4 Journey to Nowhere
+2 Emeria Angel
+2 Baneslayer Angel
+1 Disfigure
+2 White Knight
+3 Marsh Flats
+
+[Champion]
+4 Kitesail Apprentice
+4 Stoneforge Mystic *
+3 Smother
+2 Basilisk Collar
+4 Kor Skyfisher
+4 Kor Aeronaut
+3 Armament Master
+3 Adventuring Gear
+4 Journey to Nowhere
+3 Emeria Angel
+4 Baneslayer Angel
+4 Marsh Flats

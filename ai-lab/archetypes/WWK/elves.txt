@@ -1,0 +1,110 @@
+Name: Elf Swarm
+Plan: Mana Elves flood the board early, Joraga Warcaller and Elvish Archdruid make every Elf bigger, and Bestial Menace
+  and Avenger of Zendikar add bodies; white brings Journey to Nowhere to clear the way.
+Signature: Joraga Warcaller (Beginner), Elvish Archdruid (Amateur), Avenger of Zendikar (Intermediate and up)
+Colors: G | GW | GW | GW | GW | GW
+Lands: 22 | 22 | 20 | 18 | 16 | 14
+
+[Beginner]
+4 Arbor Elf
+1 Joraga Warcaller *
+3 Gnarlid Pack
+2 Vastwood Animist
+2 Grappler Spider
+2 Snapping Creeper
+3 Llanowar Elves
+3 Sylvan Ranger
+4 Nissa's Chosen
+2 Joraga Bard
+2 Greenweaver Druid
+2 Territorial Baloth
+2 Giant Growth
+2 Spined Wurm
+2 Vines of Vastwood
+2 Mold Shambler
+
+[Amateur]
+4 Arbor Elf
+3 Gnarlid Pack
+2 Vastwood Animist
+2 Bestial Menace
+1 Joraga Warcaller
+1 Iona's Judgment
+4 Llanowar Elves
+3 Sylvan Ranger
+4 Nissa's Chosen
+3 Tajuru Archer
+1 Elvish Archdruid *
+3 Journey to Nowhere
+2 Pacifism
+2 Kor Skyfisher
+2 Giant Growth
+1 Greenweaver Druid
+
+[Intermediate]
+4 Arbor Elf
+3 Gnarlid Pack
+2 Vastwood Animist
+3 Bestial Menace
+2 Joraga Warcaller
+1 Avenger of Zendikar *
+4 Llanowar Elves
+3 Sylvan Ranger
+4 Nissa's Chosen
+3 Tajuru Archer
+2 Elvish Archdruid
+4 Journey to Nowhere
+2 Pacifism
+1 Kor Skyfisher
+2 Stirring Wildwood
+
+[Advanced]
+4 Arbor Elf
+2 Gnarlid Pack
+1 Vastwood Animist
+3 Bestial Menace
+3 Joraga Warcaller
+1 Avenger of Zendikar *
+3 Leatherback Baloth
+4 Llanowar Elves
+2 Sylvan Ranger
+4 Nissa's Chosen
+2 Tajuru Archer
+3 Elvish Archdruid
+4 Journey to Nowhere
+2 Pacifism
+2 Stirring Wildwood
+2 Graypelt Refuge
+
+[Expert]
+4 Arbor Elf
+2 Gnarlid Pack
+3 Bestial Menace
+3 Joraga Warcaller
+2 Avenger of Zendikar *
+3 Leatherback Baloth
+4 Llanowar Elves
+4 Nissa's Chosen
+2 Tajuru Archer
+4 Elvish Archdruid
+4 Journey to Nowhere
+2 Obstinate Baloth
+1 Pacifism
+4 Stirring Wildwood
+2 Sunpetal Grove
+
+[Champion]
+4 Arbor Elf
+4 Joraga Warcaller
+3 Avenger of Zendikar *
+2 Bestial Menace
+4 Leatherback Baloth
+4 Llanowar Elves
+4 Elvish Archdruid
+3 Nissa's Chosen
+4 Journey to Nowhere
+2 Garruk Wildspeaker
+2 Nissa Revane
+2 Obstinate Baloth
+4 Stirring Wildwood
+4 Sunpetal Grove

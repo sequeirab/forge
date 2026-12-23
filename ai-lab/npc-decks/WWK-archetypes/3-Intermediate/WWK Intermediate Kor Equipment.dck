@@ -1,0 +1,21 @@
+[metadata]
+Name=WWK Intermediate Kor Equipment
+Description=Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kitesail Apprentice, Kor Skyfisher and Kor Aeronaut carry it over blockers, and a light black splash (Smother) removes what is left.
+[Main]
+3 Kitesail Apprentice|WWK
+2 Stoneforge Mystic|WWK
+3 Smother|WWK
+3 Kor Firewalker|WWK
+1 Basilisk Collar|WWK
+1 Kitesail|WWK
+4 Kor Skyfisher|ZEN
+4 Kor Aeronaut|ZEN
+1 Armament Master|ZEN
+4 Adventuring Gear|ZEN
+4 Journey to Nowhere|ZEN
+2 Disfigure|ZEN
+2 Kor Hookmaster|ZEN
+2 Shepherd of the Lost|ZEN
+1 Baneslayer Angel|M11
+20 Plains|ZEN
+3 Swamp|ZEN

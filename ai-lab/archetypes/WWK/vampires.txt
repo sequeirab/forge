@@ -1,0 +1,114 @@
+Name: Vampire Horde
+Plan: Tribal aggro. Pulse Tracker and Ruthless Cullblade attack early, Kalastria Highborn drains life for every Vampire
+  that dies, Vampire Nighthawk and Gatekeeper of Malakir take over, and red burn clears the way.
+Signature: Kalastria Highborn
+Colors: B | BR | BR | BR | BR | BR
+Lands: 23 | 23 | 21 | 19 | 17 | 15
+
+[Beginner]
+4 Pulse Tracker
+3 Ruthless Cullblade
+2 Quag Vampires
+2 Bloodhusk Ritualist
+1 Kalastria Highborn *
+1 Jagwasp Swarm
+4 Guul Draz Vampire
+3 Blood Seeker
+2 Disfigure
+2 Hideous End
+3 Surrakar Marauder
+3 Child of Night
+3 Barony Vampire
+2 Bloodthrone Vampire
+1 Gatekeeper of Malakir
+1 Vampire's Bite
+
+[Amateur]
+3 Pulse Tracker
+4 Ruthless Cullblade
+2 Bloodhusk Ritualist
+1 Kalastria Highborn *
+1 Urge to Feed
+2 Smother
+2 Vampire Nighthawk
+3 Gatekeeper of Malakir
+3 Guul Draz Vampire
+4 Child of Night
+3 Barony Vampire
+1 Captivating Vampire
+2 Doom Blade
+2 Hideous End
+2 Lightning Bolt
+2 Burst Lightning
+
+[Intermediate]
+4 Ruthless Cullblade
+2 Bloodhusk Ritualist
+2 Kalastria Highborn *
+1 Anowon, the Ruin Sage
+3 Smother
+1 Pulse Tracker
+4 Vampire Nighthawk
+3 Gatekeeper of Malakir
+1 Malakir Bloodwitch
+4 Child of Night
+2 Barony Vampire
+2 Vampire Hexmage
+2 Doom Blade
+3 Lightning Bolt
+2 Burst Lightning
+1 Kalitas, Bloodchief of Ghet
+2 Lavaclaw Reaches
+
+[Advanced]
+4 Ruthless Cullblade
+1 Bloodhusk Ritualist
+3 Kalastria Highborn *
+1 Anowon, the Ruin Sage
+4 Smother
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+1 Malakir Bloodwitch
+4 Child of Night
+3 Vampire Hexmage
+1 Bloodghast
+1 Kalitas, Bloodchief of Ghet
+4 Lightning Bolt
+2 Burst Lightning
+2 Lavaclaw Reaches
+2 Akoum Refuge
+
+[Expert]
+4 Ruthless Cullblade
+4 Kalastria Highborn *
+1 Butcher of Malakir
+4 Smother
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+2 Malakir Bloodwitch
+3 Child of Night
+2 Vampire Hexmage
+2 Bloodghast
+1 Kalitas, Bloodchief of Ghet
+1 Sorin Markov
+4 Lightning Bolt
+1 Burst Lightning
+4 Lavaclaw Reaches
+2 Dragonskull Summit
+
+[Champion]
+3 Ruthless Cullblade
+4 Kalastria Highborn *
+2 Butcher of Malakir
+4 Smother
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+2 Malakir Bloodwitch
+2 Child of Night
+4 Bloodghast
+2 Captivating Vampire
+1 Kalitas, Bloodchief of Ghet
+1 Sorin Markov
+4 Lightning Bolt
+4 Lavaclaw Reaches
+4 Dragonskull Summit
