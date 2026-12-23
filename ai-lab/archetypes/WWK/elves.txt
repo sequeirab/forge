@@ -77,8 +77,8 @@ Lands: 22 | 22 | 20 | 18 | 16 | 14
 2 Gnarlid Pack
 3 Bestial Menace
 3 Joraga Warcaller
-2 Avenger of Zendikar *
-3 Leatherback Baloth
+1 Avenger of Zendikar *
+4 Leatherback Baloth
 4 Llanowar Elves
 4 Nissa's Chosen
 2 Tajuru Archer

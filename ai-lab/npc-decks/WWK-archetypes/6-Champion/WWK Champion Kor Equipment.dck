@@ -4,14 +4,15 @@ Description=Equipment aggro. Stoneforge Mystic fetches the right Equipment, Kite
 [Main]
 4 Kitesail Apprentice|WWK
 4 Stoneforge Mystic|WWK
-4 Kor Firewalker|WWK
-1 Fledgling Griffin|WWK
+3 Kor Firewalker|WWK
+2 Fledgling Griffin|WWK
 4 Kor Skyfisher|ZEN
-3 Kor Aeronaut|ZEN
 4 Armament Master|ZEN
-4 Adventuring Gear|ZEN
+3 Adventuring Gear|ZEN
 4 Journey to Nowhere|ZEN
+3 Emeria Angel|ZEN
 4 Baneslayer Angel|M11
+1 Honor of the Pure|M11
 2 Doom Blade|M11
 4 Marsh Flats|ZEN
 17 Plains|ZEN

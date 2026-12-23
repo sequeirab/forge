@@ -72,13 +72,13 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Gnarlid Pack
 3 Pilgrim's Eye
 3 Bestial Menace
-4 Into the Roil
+2 Into the Roil
 4 Mana Leak
 4 Mind Control
 4 Sphinx of Jwar Isle
 2 Frost Titan
 2 Cultivate
-2 Llanowar Elves
+4 Llanowar Elves
 1 Obstinate Baloth
 1 Air Servant
 3 Misty Rainforest
@@ -88,11 +88,11 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Gnarlid Pack
 3 Pilgrim's Eye
 3 Bestial Menace
-4 Into the Roil
+2 Into the Roil
 4 Mana Leak
 4 Mind Control
 4 Sphinx of Jwar Isle
 3 Frost Titan
 3 Obstinate Baloth
-2 Llanowar Elves
+4 Llanowar Elves
 4 Misty Rainforest

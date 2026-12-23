@@ -1,19 +1,19 @@
 [metadata]
 Name=WWK Expert Landfall Ramp
-Description=Lands as a resource. Walking Atlas, Cultivate and mana Elves put lands down early, growing Plated Geopede and Territorial Baloth and ramping into Leatherback Baloth, Terra Stomper and Avenger of Zendikar; Raging Ravine attacks too.
+Description=Lands as a resource. Mana Elves, Walking Atlas and Cultivate get ahead on mana, growing Plated Geopede and ramping into Leatherback Baloth, Terra Stomper and Avenger of Zendikar; red burn clears the way and Raging Ravine attacks too.
 [Main]
 4 Leatherback Baloth|WWK
 2 Avenger of Zendikar|WWK
-4 Wolfbriar Elemental|WWK
-2 Gnarlid Pack|WWK
-2 Cultivate|M11
-3 Plated Geopede|ZEN
-2 Territorial Baloth|ZEN
-4 Burst Lightning|ZEN
-4 Lightning Bolt|M11
+3 Wolfbriar Elemental|WWK
+4 Arbor Elf|WWK
 4 Llanowar Elves|M11
-2 Terra Stomper|ZEN
+3 Gnarlid Pack|WWK
+2 Plated Geopede|ZEN
+4 Lightning Bolt|M11
+3 Burst Lightning|ZEN
 3 Obstinate Baloth|M11
+2 Cultivate|M11
+2 Terra Stomper|ZEN
 4 Raging Ravine|WWK
 2 Rootbound Crag|M11
 3 Mountain|ZEN

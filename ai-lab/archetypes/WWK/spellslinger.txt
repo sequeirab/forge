@@ -3,7 +3,7 @@ Plan: Burn the opponent's creatures early, then the opponent. Lightning Bolt and
   Sparkmage and Chandra's Spitfire keep the damage coming, and Kazuul, Dragons and Comet Storm finish.
 Signature: Mordant Dragon (Beginner, Amateur), Comet Storm (Intermediate and up)
 Colors: R | UR | UR | UR | UR | UR
-Lands: 23 | 23 | 23 | 21 | 19 | 18
+Lands: 23 | 23 | 23 | 21 | 20 | 19
 
 [Beginner]
 2 Cunning Sparkmage
@@ -72,30 +72,32 @@ Lands: 23 | 23 | 23 | 21 | 19 | 18
 
 [Expert]
 4 Cunning Sparkmage
-2 Crusher Zendikon
-2 Deathforge Shaman
 4 Kazuul, Tyrant of the Cliffs
 1 Comet Storm *
+2 Deathforge Shaman
+2 Voyager Drake
+1 Obsidian Fireheart
+2 Goblin Guide
 4 Burst Lightning
 4 Lightning Bolt
 4 Plated Geopede
-4 Hellkite Charger
+3 Hellkite Charger
 4 Chandra's Outrage
-3 Mana Leak
-2 Chandra's Spitfire
+1 Chandra's Spitfire
+1 Mana Leak
 3 Scalding Tarn
 
 [Champion]
 4 Cunning Sparkmage
 4 Kazuul, Tyrant of the Cliffs
-2 Comet Storm *
+1 Comet Storm *
 2 Deathforge Shaman
-1 Dragonmaster Outcast
+2 Voyager Drake
+4 Obsidian Fireheart
 4 Goblin Guide
 4 Burst Lightning
 4 Lightning Bolt
-4 Plated Geopede
-4 Hellkite Charger
+2 Plated Geopede
+3 Hellkite Charger
 3 Chandra's Outrage
-2 Mana Leak
 4 Scalding Tarn

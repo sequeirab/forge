@@ -3,17 +3,19 @@ Name=WWK Expert Spellslinger Burn
 Description=Burn the opponent's creatures early, then the opponent. Lightning Bolt and Burst Lightning clear the way, Cunning Sparkmage and Chandra's Spitfire keep the damage coming, and Kazuul, Dragons and Comet Storm finish.
 [Main]
 4 Cunning Sparkmage|WWK
-2 Crusher Zendikon|WWK
-2 Deathforge Shaman|WWK
 4 Kazuul, Tyrant of the Cliffs|WWK
 1 Comet Storm|WWK
+2 Deathforge Shaman|WWK
+2 Voyager Drake|WWK
+1 Obsidian Fireheart|ZEN
+2 Goblin Guide|ZEN
 4 Burst Lightning|ZEN
 4 Lightning Bolt|M11
 4 Plated Geopede|ZEN
-4 Hellkite Charger|ZEN
+3 Hellkite Charger|ZEN
 4 Chandra's Outrage|M11
-3 Mana Leak|M11
-2 Chandra's Spitfire|M11
+1 Chandra's Spitfire|M11
+1 Mana Leak|M11
 3 Scalding Tarn|ZEN
 1 Island|ZEN
-18 Mountain|ZEN
+19 Mountain|ZEN

@@ -80,29 +80,30 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Smother
 1 Tomb Hex
 4 Urge to Feed
-3 Butcher of Malakir *
+2 Butcher of Malakir *
+2 Bloodhusk Ritualist
 3 Giant Scorpion
-2 Hideous End
 4 Vampire Nighthawk
 4 Gravedigger
 3 Doom Blade
 2 Mitotic Slime
-4 Bloodghast
+3 Bloodghast
 2 Grave Titan
+2 Malakir Bloodwitch
 3 Verdant Catacombs
 
 [Champion]
 4 Smother
 4 Urge to Feed
-3 Butcher of Malakir *
-1 Tomb Hex
+2 Butcher of Malakir *
+2 Bloodhusk Ritualist
 2 Giant Scorpion
-2 Hideous End
 4 Vampire Nighthawk
 3 Gravedigger
 3 Doom Blade
 1 Mitotic Slime
-4 Bloodghast
+2 Bloodghast
 4 Grave Titan
-1 Liliana Vess
+2 Liliana Vess
+3 Malakir Bloodwitch
 4 Verdant Catacombs
