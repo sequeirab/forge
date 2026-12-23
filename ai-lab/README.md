@@ -168,9 +168,9 @@ swapped. Target: each step 60-75%.
 | Intermediate over Amateur | `LadderIntermediate` + Intermediate decks | `LadderAmateur` + Amateur decks | **66.5% ±5%** | 67% | 400 |
 | Advanced over Intermediate | `LadderAdvanced60` + Advanced decks | `LadderIntermediate` + Intermediate decks | **66.5% ±5%** | 68% | 400 |
 | Expert over Advanced | `LadderExpert100` + Expert decks | `LadderAdvanced60` + Advanced decks | **63.5% ±5%** | 63% | 400 |
-| Champion over Expert | `LadderExpert100` + 8-card hand + Champion decks | `LadderExpert100` + Expert decks | re-test running | 67% | 200 |
+| Champion over Expert | `LadderExpert100` + 8-card hand + Champion decks | `LadderExpert100` + Expert decks | **66.5% ±7%** | 67% | 200 |
 
-The four steps measured so far are inside the band (Champion over Expert is being re-tested). Files: `result_ladder_M11_playable_*.csv`. After the card fix, Amateur over
+All five steps are inside the band. Files: `result_ladder_M11_playable_*.csv`. After the card fix, Amateur over
 Beginner was replayed in full; in the other steps only the pairings with a changed deck (Vampire Horde, Amateur
 Aura Voltron) were replayed and the rest kept. How it got there (numbers from before the card fix):
 - Beginner uses the 15% mistake rate: with decks, the 30% version (`LadderBeginner`) gave 80%.
