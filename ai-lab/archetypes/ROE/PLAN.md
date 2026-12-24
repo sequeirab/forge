@@ -1,9 +1,9 @@
 # Rise of the Eldrazi stage: plan
 
-Fourth stage, after M11, Zendikar and Worldwake. Same process as `ai-lab/archetypes/WWK/`. Status: proposed 2026-12-24,
-waiting for approval of the roster. Nothing is built yet.
+Fourth stage, after M11, Zendikar and Worldwake. Same process as `ai-lab/archetypes/WWK/`. Status: roster approved
+2026-12-24; the 60 decks are built and being tuned.
 
-## Decisions (proposed)
+## Decisions (approved)
 
 - **Card pool**: Rise of the Eldrazi (ROE), Worldwake, Zendikar and Magic 2011: 825 different non-basic cards.
 - **Rise of the Eldrazi share**: at least half of each deck's non-land cards, the Zendikar rule. Worldwake's third was for a
