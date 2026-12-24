@@ -2,7 +2,7 @@
 
 The third stage: decks built from every card printed in Worldwake (WWK), Zendikar (ZEN) or Magic 2011 (M11), at least a
 third of each deck's non-land cards from Worldwake. Same six levels, rules and AI settings as the Zendikar stage
-(`ai-lab/archetypes/ZEN-M11/README.md`). The plan and the decisions behind it are in `PLAN.md`; each archetype's plan and
+(`ai-lab/archetypes/ZEN-M11/README.md`), except that Champion starts at 20 life instead of 24. The plan and the decisions behind it are in `PLAN.md`; each archetype's plan and
 signature cards are at the top of its template in this folder.
 
 Build: `python3 ai-lab/build_archetype_decks.py WWK` (checks the level rules and the Worldwake share, writes
@@ -33,9 +33,10 @@ Target: each step 60-75%. Every deck of a level plays every deck of the level be
 | Intermediate over Amateur | `LadderIntermediate20` | **61% ±5%** | 400 | `ai_3-Intermediate.csv` |
 | Advanced over Intermediate | `LadderAdvanced60` | **64% ±5%** | 400 | `ai_4-Advanced.csv` |
 | Expert over Advanced | `LadderExpert100`, 24 life | **65% ±5%** | 400 | `ai_5-Expert.csv` |
-| Champion over Expert | `LadderExpert100`, 24 life, 8-card opening hand | 76.5% ±4% (too high) | 400 | `ai_6-Champion.csv`, `ai_6-Champion_again.csv` |
+| Champion over Expert | `LadderExpert100`, 20 life, 8-card opening hand | **67% ±5%** | 400 | `ai_6-Champion_life20a.csv`, `ai_6-Champion_life20b.csv` |
 
-The first four steps are inside the band. Champion is just above it, so it is being re-tested at 20 life with the same 8-card hand.
+Every step is inside the band. With the Zendikar setting (24 life and the 8-card hand) Champion won 76.5% ±4% over 400 games
+(`ai_6-Champion.csv`, `ai_6-Champion_again.csv`), just above it, so here it starts at 20 life. Expert keeps its 24 life.
 
 ## Ratings (stock AI on both sides)
 
