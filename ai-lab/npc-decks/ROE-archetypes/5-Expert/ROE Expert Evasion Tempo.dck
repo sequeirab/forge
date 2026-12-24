@@ -2,19 +2,21 @@
 Name=ROE Expert Evasion Tempo
 Description=Attackers that are hard to block. Hada Spy Patrol levels into an unblockable attacker, fliers and Vampire Nighthawk join in, and Vendetta, Smother and Domestication keep the opponent off balance.
 [Main]
-4 Hada Spy Patrol|ROE
+3 Hada Spy Patrol|ROE
 4 Vendetta|ROE
 3 Domestication|ROE
 4 Coralhelm Commander|ROE
 3 Drana, Kalastria Bloodchief|ROE
 2 Jace, the Mind Sculptor|WWK
-2 Merfolk Sovereign|M11
 4 Vampire Nighthawk|ZEN
 2 Welkin Tern|ZEN
 3 Smother|WWK
 1 Doom Blade|M11
-4 Horizon Drake|WWK
 4 Creeping Tar Pit|WWK
 2 Drowned Catacomb|M11
-11 Island|ROE
-7 Swamp|ROE
+1 Consuming Vapors|ROE
+3 Mind Control|M11
+1 Sphinx of Jwar Isle|ZEN
+2 Gatekeeper of Malakir|ZEN
+10 Island|ROE
+8 Swamp|ROE

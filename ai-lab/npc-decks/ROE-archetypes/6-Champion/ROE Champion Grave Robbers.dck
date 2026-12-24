@@ -3,17 +3,17 @@ Name=ROE Champion Grave Robbers
 Description=Attrition midrange. Vendetta and Smother trade one for one, Gravedigger and Cadaver Imp bring the dead back, Consuming Vapors takes two creatures, and a few big threats end the game.
 [Main]
 2 Bala Ged Scorpion|ROE
-2 Nest Invader|ROE
-2 Kozilek's Predator|ROE
+3 Nest Invader|ROE
+3 Kozilek's Predator|ROE
 4 Vendetta|ROE
 4 Consuming Vapors|ROE
-2 Drana, Kalastria Bloodchief|ROE
-4 Vengevine|ROE
-3 Gravedigger|M11
+3 Drana, Kalastria Bloodchief|ROE
+2 Vengevine|ROE
+2 Gravedigger|M11
 2 Doom Blade|M11
 4 Vampire Nighthawk|ZEN
 3 Smother|WWK
 4 Grave Titan|M11
 4 Verdant Catacombs|ZEN
-15 Swamp|ROE
-5 Forest|ROE
+16 Swamp|ROE
+4 Forest|ROE

@@ -8,7 +8,6 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 [Beginner]
 4 Emrakul's Hatcher
 3 Spawning Breath
-1 Brood Birthing
 3 Rapacious One
 1 Skittering Invasion
 4 Ulamog's Crusher
@@ -17,9 +16,10 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 4 Flame Slash
 3 Staggershock
 2 Ogre Sentry
-3 Lagac Lizard
-1 Goblin Arsonist
+1 Lagac Lizard
+2 Goblin Arsonist
 4 Lightning Bolt
+2 Canyon Minotaur
 
 [Amateur]
 4 Nest Invader
@@ -27,15 +27,16 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 4 Emrakul's Hatcher
 3 Growth Spasm
 2 Broodwarden
-3 Ulamog's Crusher
-2 Artisan of Kozilek
-1 Hand of Emrakul
+2 Ulamog's Crusher
+1 Artisan of Kozilek
+2 Hand of Emrakul
 1 Spawnsire of Ulamog *
 2 Pelakka Wurm
 2 Overgrown Battlement
 1 Awakening Zone
 4 Flame Slash
 3 Staggershock
+1 Ogre Sentry
 
 [Intermediate]
 4 Nest Invader
@@ -58,14 +59,13 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 [Advanced]
 4 Nest Invader
 4 Kozilek's Predator
-3 Emrakul's Hatcher
-2 Growth Spasm
+4 Emrakul's Hatcher
+3 Growth Spasm
 4 Ulamog's Crusher
 3 Artisan of Kozilek
 1 It That Betrays *
 1 Kozilek, Butcher of Truth
 2 Overgrown Battlement
-2 Awakening Zone
 4 Flame Slash
 4 Lightning Bolt
 2 Obstinate Baloth

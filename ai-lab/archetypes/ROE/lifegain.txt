@@ -18,12 +18,12 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 1 Luminous Wake
 1 Totem-Guide Hartebeest
 2 Journey to Nowhere
-2 Pacifism
 2 Wild Griffin
 3 Glory Seeker
 2 Goldenglow Moth
 2 Ikiral Outrider
 2 Siege Mastodon
+2 Stalwart Shield-Bearers
 
 [Amateur]
 4 Soul's Attendant
@@ -84,14 +84,14 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 3 Marsh Flats
 
 [Champion]
-4 Soul's Attendant
-4 Lone Missionary
+3 Soul's Attendant
+3 Lone Missionary
 3 Ajani's Pridemate
 4 Serra Ascendant
 2 Felidar Sovereign *
-2 Drana, Kalastria Bloodchief
+3 Drana, Kalastria Bloodchief
 2 Linvala, Keeper of Silence
-2 Consuming Vapors
+3 Consuming Vapors
 4 Vendetta
 4 Vampire Nighthawk
 3 Baneslayer Angel

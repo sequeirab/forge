@@ -3,14 +3,16 @@ Name=ROE Expert Level Up
 Description=Cheap creatures that turn every spare mana into size: Knight of Cliffhaven and Caravan Escort start on turn one or two and grow all game, Kabira Vindicator pumps the team, and removal keeps the way clear.
 [Main]
 4 Knight of Cliffhaven|ROE
-2 Caravan Escort|ROE
-4 Kabira Vindicator|ROE
+1 Caravan Escort|ROE
+2 Kabira Vindicator|ROE
 4 Student of Warfare|ROE
-4 Lord of Shatterskull Pass|ROE
-2 Transcendent Master|ROE
-1 Emeria Angel|ZEN
+2 Lord of Shatterskull Pass|ROE
+1 Transcendent Master|ROE
+3 Emeria Angel|ZEN
+1 Baneslayer Angel|M11
+3 Serra Angel|M11
 4 Flame Slash|ROE
-3 Kor Skyfisher|ZEN
+3 Forked Bolt|ROE
 4 Lightning Bolt|M11
 4 Journey to Nowhere|ZEN
 3 Arid Mesa|ZEN

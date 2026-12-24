@@ -91,16 +91,16 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 3 Misty Rainforest
 
 [Champion]
-3 Wolfbriar Elemental
+2 Wolfbriar Elemental
 2 Sphinx of Jwar Isle
-4 Sphinx of Magosi *
+2 Sphinx of Magosi *
 3 Frost Titan
 4 Domestication
 3 Mind Control
-3 Mana Leak
 4 Llanowar Elves
 3 Growth Spasm
-3 Kozilek's Predator
-1 Nest Invader
-3 Vengevine
+4 Kozilek's Predator
+2 Nest Invader
+4 Vengevine
 4 Misty Rainforest
+3 Obstinate Baloth

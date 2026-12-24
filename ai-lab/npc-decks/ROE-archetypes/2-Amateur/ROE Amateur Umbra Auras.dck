@@ -4,15 +4,17 @@ Description=One creature grows huge and its Umbras save it from removal. Aura Gn
 [Main]
 4 Aura Gnarlid|ROE
 2 Kor Spiritdancer|ROE
-3 Totem-Guide Hartebeest|ROE
-4 Hyena Umbra|ROE
-2 Snake Umbra|ROE
+2 Totem-Guide Hartebeest|ROE
+3 Hyena Umbra|ROE
 2 Boar Umbra|ROE
+1 Snake Umbra|ROE
 3 Spider Umbra|ROE
-2 Mammoth Umbra|ROE
-4 Knight of Cliffhaven|ROE
+1 Mammoth Umbra|ROE
+2 Knight of Cliffhaven|ROE
 3 Nest Invader|ROE
-3 Beastbreaker of Bala Ged|ROE
+4 Beastbreaker of Bala Ged|ROE
+3 Llanowar Elves|M11
+2 Leatherback Baloth|WWK
 4 Journey to Nowhere|ZEN
-11 Forest|ROE
-13 Plains|ROE
+16 Forest|ROE
+8 Plains|ROE

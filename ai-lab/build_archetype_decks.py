@@ -8,7 +8,8 @@ EXP_PLAY_FLAGGED_CARDS,
 60 cards, rarity budget for non-land cards (Beginner: <=4 uncommon copies, exactly 1 rare, no mythic;
 Amateur: <=2 rare copies, no mythic; Intermediate: <=4 rare, <=1 mythic; Advanced: <=6 rare, <=1 mythic;
 Expert: <=9 rare, <=2 mythic; Champion: no limit). Non-basic lands may be listed with the spells;
-"Lands:" is the number of basic lands, split by the colored mana symbols of the spells.
+"Lands:" is the number of basic lands, split by the colored mana symbols of the spells (MIN_SOURCES can
+guarantee the second color a minimum number of lands).
 
 Usage: python3 ai-lab/build_archetype_decks.py [STAGE]   (STAGE = M11, ZEN-M11, WWK or ROE, see STAGES)
 A stage reads ai-lab/archetypes/<STAGE>/*.txt and writes ai-lab/npc-decks/<STAGE>-archetypes/.
@@ -31,6 +32,7 @@ AI_PLAYABLE = set(re.search(r"^EXP_PLAY_FLAGGED_CARDS=(.*)$", open(os.path.join(
 LEVELS = ["Beginner", "Amateur", "Intermediate", "Advanced", "Expert", "Champion"]
 BASIC_SET = {"WWK": "ZEN"}  # Worldwake has no basic lands
 BASIC = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
+MIN_SOURCES = {"ROE": 7}  # stage: lands (basic or not) that must make each color of a two-color deck
 BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
     "Beginner": (4, (1, 1), 0),
     "Amateur": (None, (0, 2), 0),
@@ -68,10 +70,16 @@ def load_set():
             types = re.search(r"^Types:(.*)$", s, re.M).group(1)
             cmc = sum(int(t) for t in cost.split() if t.isdigit()) + sum(1 for t in cost.split() if t in BASIC)
             pips = collections.Counter(t for t in cost.split() if t in BASIC)
+            makes = set()  # colors a land makes or fetches
+            if "Land" in types:
+                for p in re.findall(r"Produced\$ (?:Combo )?([WUBRG ]+)", s):
+                    makes |= set(p) & set(BASIC)
+                for t in re.findall(r"ChangeType\$ ([A-Za-z,]+)", s):
+                    makes |= {k for k, v in BASIC.items() if v in t.split(",")}
             # Forge's AI never casts cards marked AI:RemoveDeck:All, except those a profile lists
             ai_bad = ("AI:RemoveDeck:All" in s or "RemAIDeck" in s) and name not in AI_PLAYABLE
             cards[norm(name)] = dict(name=name, rarity=m.group(1), types=types, cmc=cmc, pips=pips, set=code,
-                                     sets={code}, ai_bad=ai_bad)
+                                     sets={code}, ai_bad=ai_bad, makes=makes)
     return cards
 
 
@@ -107,7 +115,7 @@ def main():
             tag = f"{head['Name']} / {level}"
             deck, pips, rar = [], collections.Counter(), collections.Counter()
             creatures = spells = cmc_sum = sig = nonbasic = newset = 0
-            curve = collections.Counter()
+            curve, sources = collections.Counter(), collections.Counter()
             for n, name, star in lists[level]:
                 c = db.get(norm(name))
                 if not c:
@@ -124,6 +132,8 @@ def main():
                     rar[c["rarity"]] += n
                 else:
                     nonbasic += n
+                    for col in c["makes"]:
+                        sources[col] += n
                 sig += star
                 for col, k in c["pips"].items():
                     pips[col] += k * n
@@ -157,6 +167,11 @@ def main():
             total = sum(pips[c] for c in colors[li]) or 1
             split = {c: round(lands[li] * pips[c] / total) for c in colors[li]}
             split[max(split, key=split.get)] += lands[li] - sum(split.values())
+            if len(split) == 2:
+                low = min(split, key=lambda c: split[c] + sources[c])
+                move = max(0, MIN_SOURCES.get(STAGE, 0) - split[low] - sources[low])
+                split[low] += move
+                split[max(split, key=split.get)] -= move
             for c, k in split.items():
                 if k:
                     deck.append((k, BASIC[c], BASIC_SET.get(STAGE, SETS[0][0])))

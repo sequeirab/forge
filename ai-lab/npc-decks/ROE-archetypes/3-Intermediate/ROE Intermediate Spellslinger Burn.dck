@@ -2,19 +2,20 @@
 Name=ROE Intermediate Spellslinger Burn
 Description=Burn the opponent's creatures early, then the opponent. Staggershock casts itself twice, every spell makes Kiln Fiend and Chandra's Spitfire hit harder, and Conquering Manticore steals the last blocker for the final attack.
 [Main]
-4 Kiln Fiend|ROE
+2 Kiln Fiend|ROE
 4 Flame Slash|ROE
-3 Staggershock|ROE
-3 Forked Bolt|ROE
+4 Staggershock|ROE
+4 Forked Bolt|ROE
 2 Sea Gate Oracle|ROE
-3 Conquering Manticore|ROE
-1 Akoum Boulderfoot|ROE
+1 Domestication|ROE
+2 Conquering Manticore|ROE
 4 Lightning Bolt|M11
 4 Burst Lightning|ZEN
-3 Chandra's Spitfire|M11
-2 Cunning Sparkmage|WWK
-1 Plated Geopede|ZEN
+3 Cunning Sparkmage|WWK
+2 Plated Geopede|ZEN
 1 Kazuul, Tyrant of the Cliffs|WWK
 1 Inferno Titan|M11
-1 Island|ROE
-23 Mountain|ROE
+1 Chandra's Spitfire|M11
+1 Goblin Guide|ZEN
+7 Island|ROE
+17 Mountain|ROE

@@ -3,16 +3,16 @@ Name=ROE Intermediate Level Up
 Description=Cheap creatures that turn every spare mana into size: Knight of Cliffhaven and Caravan Escort start on turn one or two and grow all game, Kabira Vindicator pumps the team, and removal keeps the way clear.
 [Main]
 4 Knight of Cliffhaven|ROE
-3 Caravan Escort|ROE
-4 Kabira Vindicator|ROE
+2 Caravan Escort|ROE
+3 Kabira Vindicator|ROE
 2 Student of Warfare|ROE
-2 Lord of Shatterskull Pass|ROE
+1 Lord of Shatterskull Pass|ROE
 1 Transcendent Master|ROE
-2 Ikiral Outrider|ROE
-1 Makindi Griffin|ROE
+1 Emeria Angel|ZEN
+3 Makindi Griffin|ROE
+3 Serra Angel|M11
 4 Flame Slash|ROE
-2 Forked Bolt|ROE
-3 Kor Skyfisher|ZEN
+4 Forked Bolt|ROE
 4 Lightning Bolt|M11
 4 Journey to Nowhere|ZEN
 8 Mountain|ROE

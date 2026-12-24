@@ -2,18 +2,18 @@
 Name=ROE Champion Big Mana
 Description=Spare mana makes every card better: mana Elves, Growth Spasm and Ondu Giant pay for kicked Wolfbriar Elementals and the Invokers' 8-mana abilities, while Mana Leak, Domestication and Mind Control buy time for the Sphinxes.
 [Main]
-3 Wolfbriar Elemental|WWK
+2 Wolfbriar Elemental|WWK
 2 Sphinx of Jwar Isle|ZEN
-4 Sphinx of Magosi|ROE
+2 Sphinx of Magosi|ROE
 3 Frost Titan|M11
 4 Domestication|ROE
 3 Mind Control|M11
-3 Mana Leak|M11
 4 Llanowar Elves|M11
 3 Growth Spasm|ROE
-3 Kozilek's Predator|ROE
-1 Nest Invader|ROE
-3 Vengevine|ROE
+4 Kozilek's Predator|ROE
+2 Nest Invader|ROE
+4 Vengevine|ROE
 4 Misty Rainforest|ZEN
-7 Forest|ROE
-13 Island|ROE
+3 Obstinate Baloth|M11
+10 Forest|ROE
+10 Island|ROE

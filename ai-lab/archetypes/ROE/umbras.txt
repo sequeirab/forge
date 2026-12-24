@@ -22,84 +22,81 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 [Amateur]
 4 Aura Gnarlid
 2 Kor Spiritdancer *
-3 Totem-Guide Hartebeest
-4 Hyena Umbra
-2 Snake Umbra
+2 Totem-Guide Hartebeest
+3 Hyena Umbra
 2 Boar Umbra
+1 Snake Umbra
 3 Spider Umbra
-2 Mammoth Umbra
-4 Knight of Cliffhaven
+1 Mammoth Umbra
+2 Knight of Cliffhaven
 3 Nest Invader
-3 Beastbreaker of Bala Ged
+4 Beastbreaker of Bala Ged
+3 Llanowar Elves
+2 Leatherback Baloth
 4 Journey to Nowhere
 
 [Intermediate]
 4 Aura Gnarlid
-3 Kor Spiritdancer *
-3 Totem-Guide Hartebeest
-4 Hyena Umbra
-2 Snake Umbra
+2 Kor Spiritdancer *
+2 Totem-Guide Hartebeest
+3 Hyena Umbra
 2 Boar Umbra
 3 Spider Umbra
-1 Mammoth Umbra
 1 Bear Umbra
-3 Knight of Cliffhaven
 3 Nest Invader
-2 Beastbreaker of Bala Ged
+4 Beastbreaker of Bala Ged
 1 Vengevine
+3 Llanowar Elves
+4 Leatherback Baloth
 4 Journey to Nowhere
 
 [Advanced]
 4 Aura Gnarlid
 3 Kor Spiritdancer *
-3 Totem-Guide Hartebeest
-4 Hyena Umbra
-2 Boar Umbra
+2 Totem-Guide Hartebeest
+3 Hyena Umbra
+1 Boar Umbra
 3 Spider Umbra
-1 Mammoth Umbra
-2 Bear Umbra
-1 Eldrazi Conscription
-3 Knight of Cliffhaven
+1 Bear Umbra
 2 Nest Invader
-2 Beastbreaker of Bala Ged
+4 Beastbreaker of Bala Ged
 1 Vengevine
-1 Llanowar Elves
+4 Llanowar Elves
+4 Leatherback Baloth
 4 Journey to Nowhere
 2 Stirring Wildwood
 2 Graypelt Refuge
 
 [Expert]
 4 Aura Gnarlid
-4 Kor Spiritdancer
-3 Totem-Guide Hartebeest
-4 Hyena Umbra
-1 Boar Umbra
+3 Kor Spiritdancer
+1 Totem-Guide Hartebeest
+3 Hyena Umbra
 3 Spider Umbra
-1 Mammoth Umbra
-2 Bear Umbra
+1 Bear Umbra
 1 Eldrazi Conscription *
-3 Knight of Cliffhaven
-2 Beastbreaker of Bala Ged
+4 Beastbreaker of Bala Ged
 2 Vengevine
-2 Obstinate Baloth
-4 Journey to Nowhere
+3 Obstinate Baloth
+4 Llanowar Elves
+4 Leatherback Baloth
+3 Journey to Nowhere
 4 Stirring Wildwood
 2 Sunpetal Grove
 
 [Champion]
 3 Aura Gnarlid
-4 Kor Spiritdancer
-2 Totem-Guide Hartebeest
-3 Hyena Umbra
+3 Kor Spiritdancer
+2 Hyena Umbra
 3 Spider Umbra
-2 Bear Umbra
+1 Bear Umbra
 1 Eldrazi Conscription *
-2 Knight of Cliffhaven
-2 Student of Warfare
+2 Beastbreaker of Bala Ged
 4 Vengevine
-1 Linvala, Keeper of Silence
-2 Obstinate Baloth
+4 Obstinate Baloth
 3 Baneslayer Angel
-4 Journey to Nowhere
+4 Llanowar Elves
+3 Leatherback Baloth
+3 Journey to Nowhere
 4 Stirring Wildwood
 4 Sunpetal Grove

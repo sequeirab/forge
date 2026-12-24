@@ -32,8 +32,8 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 3 Flame Slash
 1 Corpsehatch
 4 Vampire Nighthawk
-2 Gatekeeper of Malakir
-3 Child of Night
+1 Gatekeeper of Malakir
+4 Child of Night
 2 Lightning Bolt
 
 [Intermediate]

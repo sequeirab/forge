@@ -3,18 +3,17 @@ Name=ROE Amateur Skies
 Description=Evasive aggro. Fliers that level up (Knight of Cliffhaven, Skywatcher Adept, Coralhelm Commander) attack over the ground, Oust and Journey to Nowhere clear the way and Angels close the game.
 [Main]
 4 Knight of Cliffhaven|ROE
-3 Makindi Griffin|ROE
-2 Frostwind Invoker|ROE
-2 Skywatcher Adept|ROE
+4 Makindi Griffin|ROE
+3 Frostwind Invoker|ROE
+3 Skywatcher Adept|ROE
 3 Oust|ROE
-2 Narcolepsy|ROE
 1 Deathless Angel|ROE
-1 Coralhelm Commander|ROE
+1 Emeria Angel|ZEN
 4 Apex Hawks|WWK
 4 Stormfront Pegasus|M11
-3 Kor Skyfisher|ZEN
-3 Kor Aeronaut|ZEN
-3 Journey to Nowhere|ZEN
-1 Serra Angel|M11
-19 Plains|ROE
-5 Island|ROE
+1 Kor Skyfisher|ZEN
+1 Kor Aeronaut|ZEN
+4 Journey to Nowhere|ZEN
+3 Serra Angel|M11
+17 Plains|ROE
+7 Island|ROE

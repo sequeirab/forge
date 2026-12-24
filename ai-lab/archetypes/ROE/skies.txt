@@ -23,54 +23,49 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 
 [Amateur]
 4 Knight of Cliffhaven
-3 Makindi Griffin
-2 Frostwind Invoker
-2 Skywatcher Adept
+4 Makindi Griffin
+3 Frostwind Invoker
+3 Skywatcher Adept
 3 Oust
-2 Narcolepsy
 1 Deathless Angel *
-1 Coralhelm Commander
+1 Emeria Angel
 4 Apex Hawks
 4 Stormfront Pegasus
-3 Kor Skyfisher
-3 Kor Aeronaut
-3 Journey to Nowhere
-1 Serra Angel
+1 Kor Skyfisher
+1 Kor Aeronaut
+4 Journey to Nowhere
+3 Serra Angel
 
 [Intermediate]
 4 Knight of Cliffhaven
-3 Makindi Griffin
+4 Makindi Griffin
 1 Frostwind Invoker
-1 Skywatcher Adept
+3 Skywatcher Adept
 3 Oust
-2 Domestication
+1 Domestication
 2 Deathless Angel
-1 Coralhelm Commander
 1 Linvala, Keeper of Silence *
 4 Apex Hawks
 4 Stormfront Pegasus
-3 Kor Skyfisher
-2 Kor Aeronaut
-3 Journey to Nowhere
-1 Emeria Angel
-1 Serra Angel
+4 Journey to Nowhere
+2 Emeria Angel
+3 Serra Angel
 2 Celestial Colonnade
 
 [Advanced]
 4 Knight of Cliffhaven
-2 Makindi Griffin
-3 Oust
-2 Domestication
-2 Kabira Vindicator
+4 Makindi Griffin
+3 Skywatcher Adept
+2 Oust
+1 Domestication
+1 Kabira Vindicator
 2 Deathless Angel
-2 Coralhelm Commander
 1 Linvala, Keeper of Silence *
-4 Apex Hawks
+3 Apex Hawks
 4 Stormfront Pegasus
-3 Kor Skyfisher
 4 Journey to Nowhere
-2 Emeria Angel
-1 Serra Angel
+4 Emeria Angel
+3 Serra Angel
 2 Celestial Colonnade
 2 Sejiri Refuge
 

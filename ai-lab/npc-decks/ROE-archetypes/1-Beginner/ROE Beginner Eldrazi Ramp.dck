@@ -4,7 +4,6 @@ Description=Eldrazi Spawn tokens (Nest Invader, Kozilek's Predator, Emrakul's Ha
 [Main]
 4 Emrakul's Hatcher|ROE
 3 Spawning Breath|ROE
-1 Brood Birthing|ROE
 3 Rapacious One|ROE
 1 Skittering Invasion|ROE
 4 Ulamog's Crusher|ROE
@@ -13,7 +12,8 @@ Description=Eldrazi Spawn tokens (Nest Invader, Kozilek's Predator, Emrakul's Ha
 4 Flame Slash|ROE
 3 Staggershock|ROE
 2 Ogre Sentry|ROE
-3 Lagac Lizard|ROE
-1 Goblin Arsonist|ROE
+1 Lagac Lizard|ROE
+2 Goblin Arsonist|ROE
 4 Lightning Bolt|M11
+2 Canyon Minotaur|M11
 24 Mountain|ROE
