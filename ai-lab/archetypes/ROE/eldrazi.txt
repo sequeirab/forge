@@ -1,0 +1,110 @@
+Name: Eldrazi Ramp
+Plan: Eldrazi Spawn tokens (Nest Invader, Kozilek's Predator, Emrakul's Hatcher) pay for giant Eldrazi turns early; one
+  attack by Ulamog's Crusher or Artisan of Kozilek costs the opponent two permanents, and burn buys the time.
+Signature: Spawnsire of Ulamog (Beginner, Amateur), It That Betrays (Intermediate, Advanced), Ulamog, the Infinite Gyre (Expert, Champion)
+Colors: R | RG | RG | RG | RG | RG
+Lands: 24 | 24 | 22 | 20 | 18 | 14
+
+[Beginner]
+4 Emrakul's Hatcher
+3 Spawning Breath
+1 Brood Birthing
+3 Rapacious One
+1 Skittering Invasion
+4 Ulamog's Crusher
+2 Hand of Emrakul
+1 Spawnsire of Ulamog *
+4 Flame Slash
+3 Staggershock
+2 Ogre Sentry
+3 Lagac Lizard
+1 Goblin Arsonist
+4 Lightning Bolt
+
+[Amateur]
+4 Nest Invader
+4 Kozilek's Predator
+4 Emrakul's Hatcher
+3 Growth Spasm
+2 Broodwarden
+3 Ulamog's Crusher
+2 Artisan of Kozilek
+1 Hand of Emrakul
+1 Spawnsire of Ulamog *
+2 Pelakka Wurm
+2 Overgrown Battlement
+1 Awakening Zone
+4 Flame Slash
+3 Staggershock
+
+[Intermediate]
+4 Nest Invader
+4 Kozilek's Predator
+4 Emrakul's Hatcher
+3 Growth Spasm
+1 Broodwarden
+4 Ulamog's Crusher
+2 Artisan of Kozilek
+1 It That Betrays *
+1 Ulamog, the Infinite Gyre
+1 Pelakka Wurm
+2 Overgrown Battlement
+1 Awakening Zone
+4 Flame Slash
+1 Staggershock
+3 Lightning Bolt
+2 Eldrazi Temple
+
+[Advanced]
+4 Nest Invader
+4 Kozilek's Predator
+3 Emrakul's Hatcher
+2 Growth Spasm
+4 Ulamog's Crusher
+3 Artisan of Kozilek
+1 It That Betrays *
+1 Kozilek, Butcher of Truth
+2 Overgrown Battlement
+2 Awakening Zone
+4 Flame Slash
+4 Lightning Bolt
+2 Obstinate Baloth
+2 Eldrazi Temple
+2 Kazandu Refuge
+
+[Expert]
+3 Nest Invader
+4 Kozilek's Predator
+2 Emrakul's Hatcher
+3 Growth Spasm
+4 Ulamog's Crusher
+3 Artisan of Kozilek
+1 Ulamog, the Infinite Gyre *
+1 Kozilek, Butcher of Truth
+1 It That Betrays
+2 Overgrown Battlement
+2 Awakening Zone
+4 Flame Slash
+4 Lightning Bolt
+2 Obstinate Baloth
+2 Eldrazi Temple
+2 Raging Ravine
+2 Rootbound Crag
+
+[Champion]
+4 Nest Invader
+4 Kozilek's Predator
+3 Growth Spasm
+3 Ulamog's Crusher
+2 Artisan of Kozilek
+2 Ulamog, the Infinite Gyre *
+1 Kozilek, Butcher of Truth
+1 Awakening Zone
+4 Flame Slash
+4 Lightning Bolt
+3 Obstinate Baloth
+2 Primeval Titan
+3 Inferno Titan
+2 Eldrazi Temple
+4 Raging Ravine
+4 Rootbound Crag

@@ -1,0 +1,105 @@
+Name: Umbra Auras
+Plan: One creature grows huge and its Umbras save it from removal. Aura Gnarlid and Kor Spiritdancer grow with every Aura,
+  Totem-Guide Hartebeest finds the next one, and Journey to Nowhere removes blockers.
+Signature: Kazandu Tuskcaller (Beginner), Kor Spiritdancer (Amateur to Advanced), Eldrazi Conscription (Expert, Champion)
+Colors: G | GW | GW | GW | GW | GW
+Lands: 24 | 24 | 24 | 20 | 18 | 16
+
+[Beginner]
+4 Aura Gnarlid
+4 Boar Umbra
+4 Snake Umbra
+3 Spider Umbra
+4 Nest Invader
+1 Kazandu Tuskcaller *
+3 Wildheart Invoker
+3 Kozilek's Predator
+3 Daggerback Basilisk
+3 Stomper Cub
+2 Llanowar Elves
+2 Garruk's Companion
+
+[Amateur]
+4 Aura Gnarlid
+2 Kor Spiritdancer *
+3 Totem-Guide Hartebeest
+4 Hyena Umbra
+2 Snake Umbra
+2 Boar Umbra
+3 Spider Umbra
+2 Mammoth Umbra
+4 Knight of Cliffhaven
+3 Nest Invader
+3 Beastbreaker of Bala Ged
+4 Journey to Nowhere
+
+[Intermediate]
+4 Aura Gnarlid
+3 Kor Spiritdancer *
+3 Totem-Guide Hartebeest
+4 Hyena Umbra
+2 Snake Umbra
+2 Boar Umbra
+3 Spider Umbra
+1 Mammoth Umbra
+1 Bear Umbra
+3 Knight of Cliffhaven
+3 Nest Invader
+2 Beastbreaker of Bala Ged
+1 Vengevine
+4 Journey to Nowhere
+
+[Advanced]
+4 Aura Gnarlid
+3 Kor Spiritdancer *
+3 Totem-Guide Hartebeest
+4 Hyena Umbra
+2 Boar Umbra
+3 Spider Umbra
+1 Mammoth Umbra
+2 Bear Umbra
+1 Eldrazi Conscription
+3 Knight of Cliffhaven
+2 Nest Invader
+2 Beastbreaker of Bala Ged
+1 Vengevine
+1 Llanowar Elves
+4 Journey to Nowhere
+2 Stirring Wildwood
+2 Graypelt Refuge
+
+[Expert]
+4 Aura Gnarlid
+4 Kor Spiritdancer
+3 Totem-Guide Hartebeest
+4 Hyena Umbra
+1 Boar Umbra
+3 Spider Umbra
+1 Mammoth Umbra
+2 Bear Umbra
+1 Eldrazi Conscription *
+3 Knight of Cliffhaven
+2 Beastbreaker of Bala Ged
+2 Vengevine
+2 Obstinate Baloth
+4 Journey to Nowhere
+4 Stirring Wildwood
+2 Sunpetal Grove
+
+[Champion]
+3 Aura Gnarlid
+4 Kor Spiritdancer
+2 Totem-Guide Hartebeest
+3 Hyena Umbra
+3 Spider Umbra
+2 Bear Umbra
+1 Eldrazi Conscription *
+2 Knight of Cliffhaven
+2 Student of Warfare
+4 Vengevine
+1 Linvala, Keeper of Silence
+2 Obstinate Baloth
+3 Baneslayer Angel
+4 Journey to Nowhere
+4 Stirring Wildwood
+4 Sunpetal Grove

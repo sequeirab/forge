@@ -1,0 +1,107 @@
+Name: Evasion Tempo
+Plan: Attackers that are hard to block. Hada Spy Patrol levels into an unblockable attacker, fliers and Vampire Nighthawk
+  join in, and Vendetta, Smother and Domestication keep the opponent off balance.
+Signature: Sphinx of Magosi (Beginner), Thada Adel, Acquisitor (Amateur), Jace, the Mind Sculptor (Intermediate and up)
+Colors: U | UB | UB | UB | UB | UB
+Lands: 24 | 24 | 22 | 20 | 18 | 16
+
+[Beginner]
+3 Hada Spy Patrol
+4 Skywatcher Adept
+2 Merfolk Observer
+3 Narcolepsy
+1 Sphinx of Magosi *
+1 Merfolk Skyscout
+3 Frostwind Invoker
+2 Sea Gate Oracle
+2 Regress
+4 Welkin Tern
+3 Enclave Elite
+3 Into the Roil
+3 Wind Zendikon
+2 Merfolk Spy
+
+[Amateur]
+3 Hada Spy Patrol
+2 Skywatcher Adept
+3 Gloomhunter
+4 Vendetta
+2 Domestication
+2 Nirkana Cutthroat
+1 Coralhelm Commander
+1 Frostwind Invoker
+1 Thada Adel, Acquisitor *
+4 Vampire Nighthawk
+3 Welkin Tern
+2 Enclave Elite
+3 Smother
+3 Doom Blade
+2 Horizon Drake
+
+[Intermediate]
+3 Hada Spy Patrol
+2 Skywatcher Adept
+2 Gloomhunter
+4 Vendetta
+3 Domestication
+2 Coralhelm Commander
+1 Drana, Kalastria Bloodchief
+1 Inquisition of Kozilek
+1 Jace, the Mind Sculptor *
+1 Thada Adel, Acquisitor
+4 Vampire Nighthawk
+3 Welkin Tern
+3 Smother
+2 Doom Blade
+3 Horizon Drake
+1 Into the Roil
+2 Creeping Tar Pit
+
+[Advanced]
+4 Hada Spy Patrol
+1 Skywatcher Adept
+4 Vendetta
+3 Domestication
+3 Coralhelm Commander
+2 Drana, Kalastria Bloodchief
+1 Inquisition of Kozilek
+1 Jace, the Mind Sculptor *
+1 Merfolk Sovereign
+4 Vampire Nighthawk
+3 Welkin Tern
+3 Smother
+2 Doom Blade
+4 Horizon Drake
+2 Creeping Tar Pit
+2 Jwar Isle Refuge
+
+[Expert]
+4 Hada Spy Patrol
+4 Vendetta
+3 Domestication
+4 Coralhelm Commander
+3 Drana, Kalastria Bloodchief
+2 Jace, the Mind Sculptor *
+2 Merfolk Sovereign
+4 Vampire Nighthawk
+2 Welkin Tern
+3 Smother
+1 Doom Blade
+4 Horizon Drake
+4 Creeping Tar Pit
+2 Drowned Catacomb
+
+[Champion]
+3 Hada Spy Patrol
+4 Vendetta
+4 Domestication
+4 Coralhelm Commander
+3 Drana, Kalastria Bloodchief
+3 Jace, the Mind Sculptor *
+2 Merfolk Sovereign
+4 Vampire Nighthawk
+3 Grave Titan
+3 Smother
+3 Horizon Drake
+4 Creeping Tar Pit
+4 Drowned Catacomb

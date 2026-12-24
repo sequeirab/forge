@@ -1,0 +1,104 @@
+Name: Vampire Horde
+Plan: Tribal aggro. Arrogant Bloodlord and the leveling Nirkana Cutthroat attack early, Vampire Nighthawk and Gatekeeper of
+  Malakir take over, burn and Vendetta clear the way and Drana kills a creature every turn.
+Signature: Drana, Kalastria Bloodchief (Beginner to Intermediate), Nirkana Revenant (Advanced and up)
+Colors: B | BR | BR | BR | BR | BR
+Lands: 24 | 24 | 22 | 20 | 18 | 16
+
+[Beginner]
+4 Bloodthrone Vampire
+4 Bloodrite Invoker
+3 Last Kiss
+2 Arrogant Bloodlord
+1 Drana, Kalastria Bloodchief *
+1 Nirkana Cutthroat
+3 Vendetta
+2 Guul Draz Vampire
+3 Ruthless Cullblade
+3 Pulse Tracker
+4 Child of Night
+1 Vampire Nighthawk
+3 Barony Vampire
+2 Blood Seeker
+
+[Amateur]
+4 Arrogant Bloodlord
+3 Bloodthrone Vampire
+3 Nirkana Cutthroat
+2 Drana, Kalastria Bloodchief *
+2 Pawn of Ulamog
+3 Bloodrite Invoker
+4 Vendetta
+3 Flame Slash
+1 Corpsehatch
+4 Vampire Nighthawk
+2 Gatekeeper of Malakir
+3 Child of Night
+2 Lightning Bolt
+
+[Intermediate]
+4 Arrogant Bloodlord
+2 Bloodthrone Vampire
+3 Nirkana Cutthroat
+2 Drana, Kalastria Bloodchief *
+1 Kalastria Highborn
+1 Guul Draz Assassin
+1 Nirkana Revenant
+2 Bloodrite Invoker
+4 Vendetta
+3 Flame Slash
+4 Vampire Nighthawk
+3 Gatekeeper of Malakir
+3 Ruthless Cullblade
+1 Child of Night
+2 Lightning Bolt
+2 Lavaclaw Reaches
+
+[Advanced]
+4 Arrogant Bloodlord
+1 Bloodthrone Vampire
+3 Nirkana Cutthroat
+3 Drana, Kalastria Bloodchief
+3 Kalastria Highborn
+1 Nirkana Revenant *
+2 Bloodrite Invoker
+4 Vendetta
+3 Flame Slash
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+3 Ruthless Cullblade
+1 Lightning Bolt
+2 Lavaclaw Reaches
+2 Akoum Refuge
+
+[Expert]
+4 Arrogant Bloodlord
+2 Nirkana Cutthroat
+4 Drana, Kalastria Bloodchief
+4 Kalastria Highborn
+1 Guul Draz Assassin
+2 Nirkana Revenant *
+1 Bloodrite Invoker
+4 Vendetta
+3 Flame Slash
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+2 Ruthless Cullblade
+1 Lightning Bolt
+4 Lavaclaw Reaches
+2 Dragonskull Summit
+
+[Champion]
+3 Arrogant Bloodlord
+3 Drana, Kalastria Bloodchief
+4 Kalastria Highborn
+3 Nirkana Revenant *
+2 Guul Draz Assassin
+4 Vendetta
+3 Flame Slash
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+3 Bloodghast
+3 Malakir Bloodwitch
+4 Lavaclaw Reaches
+4 Dragonskull Summit

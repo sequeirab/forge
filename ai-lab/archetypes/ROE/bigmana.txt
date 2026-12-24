@@ -1,0 +1,106 @@
+Name: Big Mana
+Plan: Spare mana makes every card better: mana Elves, Growth Spasm and Ondu Giant pay for kicked Wolfbriar Elementals and
+  the Invokers' 8-mana abilities, while Mana Leak, Domestication and Mind Control buy time for the Sphinxes.
+Signature: Wolfbriar Elemental (Beginner), Sphinx of Jwar Isle (Amateur, Intermediate), Sphinx of Magosi (Advanced and up)
+Colors: G | GU | GU | GU | GU | GU
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+1 Wolfbriar Elemental *
+3 Gnarlid Pack
+3 Ondu Giant
+3 Growth Spasm
+4 Wildheart Invoker
+3 Kozilek's Predator
+2 Nest Invader
+2 Llanowar Elves
+2 Oran-Rief Recluse
+2 Pelakka Wurm
+2 Stomper Cub
+3 Territorial Baloth
+3 Nema Siltlurker
+1 Mold Shambler
+2 Daggerback Basilisk
+
+[Amateur]
+1 Wolfbriar Elemental
+3 Gnarlid Pack
+3 Ondu Giant
+2 Sea Gate Oracle
+3 Growth Spasm
+3 Frostwind Invoker
+3 Wildheart Invoker
+2 Into the Roil
+3 Mana Leak
+3 Domestication
+3 Mind Control
+1 Sphinx of Jwar Isle *
+4 Llanowar Elves
+2 Pelakka Wurm
+
+[Intermediate]
+2 Wolfbriar Elemental
+3 Gnarlid Pack
+3 Ondu Giant
+2 Sea Gate Oracle
+3 Growth Spasm
+3 Frostwind Invoker
+2 Wildheart Invoker
+3 Mana Leak
+3 Domestication
+3 Mind Control
+2 Sphinx of Jwar Isle *
+1 Frost Titan
+4 Llanowar Elves
+2 Pelakka Wurm
+
+[Advanced]
+2 Wolfbriar Elemental
+2 Gnarlid Pack
+3 Ondu Giant
+2 Sea Gate Oracle
+3 Growth Spasm
+2 Frostwind Invoker
+3 Kozilek's Predator
+3 Mana Leak
+3 Domestication
+3 Mind Control
+1 Sphinx of Jwar Isle
+3 Sphinx of Magosi *
+1 Frost Titan
+4 Llanowar Elves
+1 Pelakka Wurm
+2 Misty Rainforest
+
+[Expert]
+3 Wolfbriar Elemental
+1 Gnarlid Pack
+2 Ondu Giant
+2 Sea Gate Oracle
+3 Growth Spasm
+1 Frostwind Invoker
+4 Kozilek's Predator
+3 Mana Leak
+4 Domestication
+3 Mind Control
+2 Sphinx of Jwar Isle
+3 Sphinx of Magosi *
+1 Obstinate Baloth
+2 Frost Titan
+2 Llanowar Elves
+3 Misty Rainforest
+
+[Champion]
+3 Wolfbriar Elemental
+2 Sphinx of Jwar Isle
+4 Sphinx of Magosi *
+3 Frost Titan
+4 Domestication
+3 Mind Control
+3 Mana Leak
+4 Llanowar Elves
+3 Growth Spasm
+3 Kozilek's Predator
+1 Nest Invader
+3 Vengevine
+4 Misty Rainforest

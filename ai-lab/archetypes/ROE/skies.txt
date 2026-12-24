@@ -1,0 +1,108 @@
+Name: Skies
+Plan: Evasive aggro. Fliers that level up (Knight of Cliffhaven, Skywatcher Adept, Coralhelm Commander) attack over the
+  ground, Oust and Journey to Nowhere clear the way and Angels close the game.
+Signature: Coralhelm Commander (Beginner), Deathless Angel (Amateur), Linvala, Keeper of Silence (Intermediate and up)
+Colors: U | WU | WU | WU | WU | WU
+Lands: 24 | 24 | 22 | 20 | 18 | 16
+
+[Beginner]
+4 Skywatcher Adept
+3 Frostwind Invoker
+4 Welkin Tern
+3 Champion's Drake
+3 Azure Drake
+1 Coralhelm Commander *
+2 Merfolk Skyscout
+3 Narcolepsy
+2 Sea Gate Oracle
+3 Into the Roil
+2 Mana Leak
+2 Cloud Elemental
+2 Sky Ruin Drake
+2 Jwari Scuttler
+
+[Amateur]
+4 Knight of Cliffhaven
+3 Makindi Griffin
+2 Frostwind Invoker
+2 Skywatcher Adept
+3 Oust
+2 Narcolepsy
+1 Deathless Angel *
+1 Coralhelm Commander
+4 Apex Hawks
+4 Stormfront Pegasus
+3 Kor Skyfisher
+3 Kor Aeronaut
+3 Journey to Nowhere
+1 Serra Angel
+
+[Intermediate]
+4 Knight of Cliffhaven
+3 Makindi Griffin
+1 Frostwind Invoker
+1 Skywatcher Adept
+3 Oust
+2 Domestication
+2 Deathless Angel
+1 Coralhelm Commander
+1 Linvala, Keeper of Silence *
+4 Apex Hawks
+4 Stormfront Pegasus
+3 Kor Skyfisher
+2 Kor Aeronaut
+3 Journey to Nowhere
+1 Emeria Angel
+1 Serra Angel
+2 Celestial Colonnade
+
+[Advanced]
+4 Knight of Cliffhaven
+2 Makindi Griffin
+3 Oust
+2 Domestication
+2 Kabira Vindicator
+2 Deathless Angel
+2 Coralhelm Commander
+1 Linvala, Keeper of Silence *
+4 Apex Hawks
+4 Stormfront Pegasus
+3 Kor Skyfisher
+4 Journey to Nowhere
+2 Emeria Angel
+1 Serra Angel
+2 Celestial Colonnade
+2 Sejiri Refuge
+
+[Expert]
+4 Knight of Cliffhaven
+3 Oust
+2 Domestication
+2 Kabira Vindicator
+3 Deathless Angel
+3 Coralhelm Commander
+1 Linvala, Keeper of Silence *
+4 Apex Hawks
+3 Stormfront Pegasus
+3 Kor Skyfisher
+4 Journey to Nowhere
+3 Emeria Angel
+1 Baneslayer Angel
+4 Celestial Colonnade
+2 Glacial Fortress
+
+[Champion]
+4 Knight of Cliffhaven
+3 Oust
+2 Kabira Vindicator
+2 Deathless Angel
+4 Coralhelm Commander
+3 Linvala, Keeper of Silence *
+3 Apex Hawks
+3 Stormfront Pegasus
+2 Kor Skyfisher
+4 Journey to Nowhere
+2 Emeria Angel
+4 Baneslayer Angel
+4 Celestial Colonnade
+4 Glacial Fortress

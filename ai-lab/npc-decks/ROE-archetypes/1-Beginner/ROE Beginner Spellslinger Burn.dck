@@ -1,0 +1,19 @@
+[metadata]
+Name=ROE Beginner Spellslinger Burn
+Description=Burn the opponent's creatures early, then the opponent. Staggershock casts itself twice, every spell makes Kiln Fiend and Chandra's Spitfire hit harder, and Conquering Manticore steals the last blocker for the final attack.
+[Main]
+4 Kiln Fiend|ROE
+3 Flame Slash|ROE
+4 Staggershock|ROE
+1 Conquering Manticore|ROE
+2 Forked Bolt|ROE
+2 Akoum Boulderfoot|ROE
+2 Heat Ray|ROE
+2 Goblin Arsonist|ROE
+3 Lightning Bolt|M11
+3 Burst Lightning|ZEN
+2 Torch Slinger|ZEN
+3 Chandra's Outrage|M11
+3 Canyon Minotaur|M11
+2 Fiery Hellhound|M11
+24 Mountain|ROE

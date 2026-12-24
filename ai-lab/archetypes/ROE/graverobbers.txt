@@ -1,0 +1,108 @@
+Name: Grave Robbers
+Plan: Attrition midrange. Vendetta and Smother trade one for one, Gravedigger and Cadaver Imp bring the dead back,
+  Consuming Vapors takes two creatures, and a few big threats end the game.
+Signature: Consuming Vapors (Beginner), Pestilence Demon (Amateur to Advanced), Vengevine (Expert, Champion)
+Colors: B | BG | BG | BG | BG | BG
+Lands: 24 | 24 | 24 | 24 | 21 | 20
+
+[Beginner]
+4 Cadaver Imp
+3 Bala Ged Scorpion
+3 Vendetta
+1 Consuming Vapors *
+3 Last Kiss
+2 Dread Drone
+2 Zof Shade
+2 Gloomhunter
+2 Corpsehatch
+4 Gravedigger
+2 Doom Blade
+2 Giant Scorpion
+2 Quag Vampires
+2 Disfigure
+2 Hideous End
+
+[Amateur]
+3 Cadaver Imp
+3 Bala Ged Scorpion
+3 Nest Invader
+3 Kozilek's Predator
+2 Daggerback Basilisk
+4 Vendetta
+2 Corpsehatch
+1 Pelakka Wurm
+1 Consuming Vapors
+1 Pestilence Demon *
+4 Gravedigger
+3 Doom Blade
+4 Vampire Nighthawk
+2 Smother
+
+[Intermediate]
+3 Cadaver Imp
+3 Bala Ged Scorpion
+2 Nest Invader
+3 Kozilek's Predator
+1 Daggerback Basilisk
+4 Vendetta
+2 Corpsehatch
+1 Pelakka Wurm
+2 Consuming Vapors
+1 Pestilence Demon *
+3 Gravedigger
+2 Doom Blade
+4 Vampire Nighthawk
+3 Smother
+1 Mitotic Slime
+1 Grave Titan
+
+[Advanced]
+2 Cadaver Imp
+3 Bala Ged Scorpion
+2 Nest Invader
+3 Kozilek's Predator
+4 Vendetta
+2 Corpsehatch
+3 Consuming Vapors
+1 Pestilence Demon *
+4 Gravedigger
+2 Doom Blade
+4 Vampire Nighthawk
+3 Smother
+2 Mitotic Slime
+1 Grave Titan
+
+[Expert]
+1 Cadaver Imp
+2 Bala Ged Scorpion
+2 Nest Invader
+3 Kozilek's Predator
+4 Vendetta
+1 Corpsehatch
+4 Consuming Vapors
+1 Drana, Kalastria Bloodchief
+1 Vengevine *
+4 Gravedigger
+2 Doom Blade
+4 Vampire Nighthawk
+3 Smother
+1 Mitotic Slime
+1 Bloodghast
+1 Obstinate Baloth
+1 Grave Titan
+3 Verdant Catacombs
+
+[Champion]
+2 Bala Ged Scorpion
+2 Nest Invader
+2 Kozilek's Predator
+4 Vendetta
+4 Consuming Vapors
+2 Drana, Kalastria Bloodchief
+4 Vengevine *
+3 Gravedigger
+2 Doom Blade
+4 Vampire Nighthawk
+3 Smother
+4 Grave Titan
+4 Verdant Catacombs

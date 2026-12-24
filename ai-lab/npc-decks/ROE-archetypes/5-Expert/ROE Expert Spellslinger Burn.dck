@@ -1,0 +1,19 @@
+[metadata]
+Name=ROE Expert Spellslinger Burn
+Description=Burn the opponent's creatures early, then the opponent. Staggershock casts itself twice, every spell makes Kiln Fiend and Chandra's Spitfire hit harder, and Conquering Manticore steals the last blocker for the final attack.
+[Main]
+4 Kiln Fiend|ROE
+4 Flame Slash|ROE
+1 Staggershock|ROE
+4 Forked Bolt|ROE
+1 Sea Gate Oracle|ROE
+4 Conquering Manticore|ROE
+4 Lightning Bolt|M11
+4 Burst Lightning|ZEN
+2 Chandra's Spitfire|M11
+1 Cunning Sparkmage|WWK
+2 Goblin Guide|ZEN
+3 Kazuul, Tyrant of the Cliffs|WWK
+2 Inferno Titan|M11
+3 Scalding Tarn|ZEN
+21 Mountain|ROE

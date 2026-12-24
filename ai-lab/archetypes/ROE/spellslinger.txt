@@ -1,0 +1,98 @@
+Name: Spellslinger Burn
+Plan: Burn the opponent's creatures early, then the opponent. Staggershock casts itself twice, every spell makes Kiln Fiend
+  and Chandra's Spitfire hit harder, and Conquering Manticore steals the last blocker for the final attack.
+Signature: Conquering Manticore (Beginner to Intermediate), Inferno Titan (Advanced and up)
+Colors: R | UR | UR | UR | UR | UR
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+4 Kiln Fiend
+3 Flame Slash
+4 Staggershock
+1 Conquering Manticore *
+2 Forked Bolt
+2 Akoum Boulderfoot
+2 Heat Ray
+2 Goblin Arsonist
+3 Lightning Bolt
+3 Burst Lightning
+2 Torch Slinger
+3 Chandra's Outrage
+3 Canyon Minotaur
+2 Fiery Hellhound
+
+[Amateur]
+4 Kiln Fiend
+4 Flame Slash
+4 Staggershock
+3 Forked Bolt
+3 Sea Gate Oracle
+2 Conquering Manticore *
+2 Akoum Boulderfoot
+2 Brimstone Mage
+4 Lightning Bolt
+3 Burst Lightning
+3 Chandra's Spitfire
+2 Cunning Sparkmage
+
+[Intermediate]
+4 Kiln Fiend
+4 Flame Slash
+3 Staggershock
+3 Forked Bolt
+2 Sea Gate Oracle
+3 Conquering Manticore *
+1 Akoum Boulderfoot
+4 Lightning Bolt
+4 Burst Lightning
+3 Chandra's Spitfire
+2 Cunning Sparkmage
+1 Plated Geopede
+1 Kazuul, Tyrant of the Cliffs
+1 Inferno Titan
+
+[Advanced]
+4 Kiln Fiend
+4 Flame Slash
+2 Staggershock
+4 Forked Bolt
+1 Sea Gate Oracle
+4 Conquering Manticore
+4 Lightning Bolt
+4 Burst Lightning
+3 Chandra's Spitfire
+2 Cunning Sparkmage
+1 Plated Geopede
+2 Kazuul, Tyrant of the Cliffs
+1 Inferno Titan *
+2 Scalding Tarn
+
+[Expert]
+4 Kiln Fiend
+4 Flame Slash
+1 Staggershock
+4 Forked Bolt
+1 Sea Gate Oracle
+4 Conquering Manticore
+4 Lightning Bolt
+4 Burst Lightning
+2 Chandra's Spitfire
+1 Cunning Sparkmage
+2 Goblin Guide
+3 Kazuul, Tyrant of the Cliffs
+2 Inferno Titan *
+3 Scalding Tarn
+
+[Champion]
+3 Kiln Fiend
+4 Flame Slash
+2 Staggershock
+4 Forked Bolt
+1 Sea Gate Oracle
+4 Conquering Manticore
+4 Lightning Bolt
+4 Burst Lightning
+3 Goblin Guide
+3 Kazuul, Tyrant of the Cliffs
+4 Inferno Titan *
+4 Scalding Tarn

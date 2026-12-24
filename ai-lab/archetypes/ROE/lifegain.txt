@@ -1,0 +1,99 @@
+Name: Lifegain
+Plan: Every creature gains life: Soul's Attendant and Lone Missionary grow Ajani's Pridemate and switch on Serra Ascendant,
+  Vampire Nighthawk races, black removal clears the way and Felidar Sovereign can simply win at 40 life.
+Signature: Serra Ascendant (Beginner to Advanced), Felidar Sovereign (Expert, Champion)
+Colors: W | WB | WB | WB | WB | WB
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+3 Soul's Attendant
+3 Lone Missionary
+2 Ajani's Pridemate
+1 Serra Ascendant *
+2 Knight of Cliffhaven
+3 Makindi Griffin
+2 Kor Skyfisher
+2 Caravan Escort
+1 Survival Cache
+1 Luminous Wake
+1 Totem-Guide Hartebeest
+2 Journey to Nowhere
+2 Pacifism
+2 Wild Griffin
+3 Glory Seeker
+2 Goldenglow Moth
+2 Ikiral Outrider
+2 Siege Mastodon
+
+[Amateur]
+4 Soul's Attendant
+4 Lone Missionary
+4 Ajani's Pridemate
+1 Serra Ascendant *
+4 Bloodrite Invoker
+2 Escaped Null
+2 Survival Cache
+3 Makindi Griffin
+4 Vendetta
+3 Child of Night
+2 Vampire Nighthawk
+3 Journey to Nowhere
+
+[Intermediate]
+4 Soul's Attendant
+4 Lone Missionary
+4 Ajani's Pridemate
+3 Serra Ascendant *
+1 Felidar Sovereign
+3 Bloodrite Invoker
+1 Survival Cache
+2 Makindi Griffin
+1 Consuming Vapors
+4 Vendetta
+2 Child of Night
+3 Vampire Nighthawk
+4 Journey to Nowhere
+
+[Advanced]
+4 Soul's Attendant
+4 Lone Missionary
+4 Ajani's Pridemate
+4 Serra Ascendant *
+1 Felidar Sovereign
+3 Bloodrite Invoker
+1 Drana, Kalastria Bloodchief
+2 Makindi Griffin
+1 Consuming Vapors
+4 Vendetta
+4 Vampire Nighthawk
+4 Journey to Nowhere
+2 Marsh Flats
+
+[Expert]
+4 Soul's Attendant
+4 Lone Missionary
+4 Ajani's Pridemate
+4 Serra Ascendant
+2 Felidar Sovereign *
+2 Bloodrite Invoker
+2 Drana, Kalastria Bloodchief
+2 Consuming Vapors
+4 Vendetta
+4 Vampire Nighthawk
+4 Journey to Nowhere
+3 Marsh Flats
+
+[Champion]
+4 Soul's Attendant
+4 Lone Missionary
+3 Ajani's Pridemate
+4 Serra Ascendant
+2 Felidar Sovereign *
+2 Drana, Kalastria Bloodchief
+2 Linvala, Keeper of Silence
+2 Consuming Vapors
+4 Vendetta
+4 Vampire Nighthawk
+3 Baneslayer Angel
+2 Journey to Nowhere
+4 Marsh Flats

@@ -1,0 +1,22 @@
+[metadata]
+Name=ROE Expert Umbra Auras
+Description=One creature grows huge and its Umbras save it from removal. Aura Gnarlid and Kor Spiritdancer grow with every Aura, Totem-Guide Hartebeest finds the next one, and Journey to Nowhere removes blockers.
+[Main]
+4 Aura Gnarlid|ROE
+4 Kor Spiritdancer|ROE
+3 Totem-Guide Hartebeest|ROE
+4 Hyena Umbra|ROE
+1 Boar Umbra|ROE
+3 Spider Umbra|ROE
+1 Mammoth Umbra|ROE
+2 Bear Umbra|ROE
+1 Eldrazi Conscription|ROE
+3 Knight of Cliffhaven|ROE
+2 Beastbreaker of Bala Ged|ROE
+2 Vengevine|ROE
+2 Obstinate Baloth|M11
+4 Journey to Nowhere|ZEN
+4 Stirring Wildwood|WWK
+2 Sunpetal Grove|M11
+10 Forest|ROE
+8 Plains|ROE
