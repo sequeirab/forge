@@ -36,45 +36,45 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 4 Journey to Nowhere
 
 [Intermediate]
-4 Aura Gnarlid
+3 Aura Gnarlid
 2 Kor Spiritdancer *
 2 Totem-Guide Hartebeest
 1 Hyena Umbra
-2 Boar Umbra
+1 Boar Umbra
 3 Spider Umbra
-1 Bear Umbra
+2 Bear Umbra
 3 Nest Invader
 4 Beastbreaker of Bala Ged
 1 Vengevine
 3 Llanowar Elves
 4 Leatherback Baloth
 4 Journey to Nowhere
-2 Garruk's Companion
+3 Serra Angel
 
 [Advanced]
-4 Aura Gnarlid
+3 Aura Gnarlid
 3 Kor Spiritdancer *
 2 Totem-Guide Hartebeest
 3 Hyena Umbra
-1 Boar Umbra
 3 Spider Umbra
-1 Bear Umbra
+2 Bear Umbra
 2 Nest Invader
 4 Beastbreaker of Bala Ged
 1 Vengevine
 4 Llanowar Elves
-4 Leatherback Baloth
+3 Leatherback Baloth
 4 Journey to Nowhere
 2 Stirring Wildwood
 2 Graypelt Refuge
+1 Serra Angel
+1 Emeria Angel
 
 [Expert]
-4 Aura Gnarlid
+3 Aura Gnarlid
 3 Kor Spiritdancer
-1 Totem-Guide Hartebeest
 1 Hyena Umbra
 3 Spider Umbra
-1 Bear Umbra
+2 Bear Umbra
 1 Eldrazi Conscription *
 4 Beastbreaker of Bala Ged
 2 Vengevine
@@ -84,7 +84,8 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 3 Journey to Nowhere
 4 Stirring Wildwood
 2 Sunpetal Grove
-2 Garruk's Companion
+1 Garruk's Companion
+2 Serra Angel
 
 [Champion]
 3 Aura Gnarlid
@@ -98,7 +99,8 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 4 Obstinate Baloth
 3 Baneslayer Angel
 4 Llanowar Elves
-3 Leatherback Baloth
+1 Leatherback Baloth
 3 Journey to Nowhere
 4 Stirring Wildwood
 4 Sunpetal Grove
+2 Emeria Angel

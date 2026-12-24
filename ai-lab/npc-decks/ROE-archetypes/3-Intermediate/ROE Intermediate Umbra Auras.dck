@@ -2,19 +2,19 @@
 Name=ROE Intermediate Umbra Auras
 Description=One creature grows huge and its Umbras save it from removal. Aura Gnarlid and Kor Spiritdancer grow with every Aura, Totem-Guide Hartebeest finds the next one, and Journey to Nowhere removes blockers.
 [Main]
-4 Aura Gnarlid|ROE
+3 Aura Gnarlid|ROE
 2 Kor Spiritdancer|ROE
 2 Totem-Guide Hartebeest|ROE
 1 Hyena Umbra|ROE
-2 Boar Umbra|ROE
+1 Boar Umbra|ROE
 3 Spider Umbra|ROE
-1 Bear Umbra|ROE
+2 Bear Umbra|ROE
 3 Nest Invader|ROE
 4 Beastbreaker of Bala Ged|ROE
 1 Vengevine|ROE
 3 Llanowar Elves|M11
 4 Leatherback Baloth|WWK
 4 Journey to Nowhere|ZEN
-2 Garruk's Companion|M11
+3 Serra Angel|M11
 17 Forest|ROE
 7 Plains|ROE
