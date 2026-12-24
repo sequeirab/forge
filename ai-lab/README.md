@@ -198,7 +198,7 @@ from Amateur over Beginner to Champion over Expert. Roster, AI per level, rating
 ## Worldwake + Zendikar + M11 levels
 
 The third stage, 60 more decks (`ai-lab/npc-decks/WWK-archetypes/`), with the Zendikar AI settings unchanged. Its ladder is
-69.5 / 61 / 64 / 65 / 75% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
+69.5 / 61 / 64 / 65 / 76.5% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
 `ai-lab/archetypes/WWK/README.md`.
 
 ## Cards Forge's AI refuses to play

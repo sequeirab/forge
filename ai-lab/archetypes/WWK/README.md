@@ -33,9 +33,9 @@ Target: each step 60-75%. Every deck of a level plays every deck of the level be
 | Intermediate over Amateur | `LadderIntermediate20` | **61% ±5%** | 400 | `ai_3-Intermediate.csv` |
 | Advanced over Intermediate | `LadderAdvanced60` | **64% ±5%** | 400 | `ai_4-Advanced.csv` |
 | Expert over Advanced | `LadderExpert100`, 24 life | **65% ±5%** | 400 | `ai_5-Expert.csv` |
-| Champion over Expert | `LadderExpert100`, 24 life, 8-card opening hand | **75% ±6%** | 200 | `ai_6-Champion.csv` |
+| Champion over Expert | `LadderExpert100`, 24 life, 8-card opening hand | 76.5% ±4% (too high) | 400 | `ai_6-Champion.csv`, `ai_6-Champion_again.csv` |
 
-All five steps are inside the band, Champion right at its top edge; 200 more Champion games are being played to pin it down.
+The first four steps are inside the band. Champion is just above it, so it is being re-tested at 20 life with the same 8-card hand.
 
 ## Ratings (stock AI on both sides)
 
