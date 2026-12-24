@@ -39,7 +39,7 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 4 Aura Gnarlid
 2 Kor Spiritdancer *
 2 Totem-Guide Hartebeest
-3 Hyena Umbra
+1 Hyena Umbra
 2 Boar Umbra
 3 Spider Umbra
 1 Bear Umbra
@@ -49,6 +49,7 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 3 Llanowar Elves
 4 Leatherback Baloth
 4 Journey to Nowhere
+2 Garruk's Companion
 
 [Advanced]
 4 Aura Gnarlid
@@ -71,7 +72,7 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 4 Aura Gnarlid
 3 Kor Spiritdancer
 1 Totem-Guide Hartebeest
-3 Hyena Umbra
+1 Hyena Umbra
 3 Spider Umbra
 1 Bear Umbra
 1 Eldrazi Conscription *
@@ -83,6 +84,7 @@ Lands: 24 | 24 | 24 | 20 | 18 | 16
 3 Journey to Nowhere
 4 Stirring Wildwood
 2 Sunpetal Grove
+2 Garruk's Companion
 
 [Champion]
 3 Aura Gnarlid

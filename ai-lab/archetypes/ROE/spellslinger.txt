@@ -15,12 +15,12 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Heat Ray
 2 Goblin Arsonist
 3 Lightning Bolt
-1 Burst Lightning
+2 Burst Lightning
 2 Torch Slinger
 3 Chandra's Outrage
 3 Canyon Minotaur
 2 Fiery Hellhound
-2 Lagac Lizard
+1 Lagac Lizard
 
 [Amateur]
 4 Kiln Fiend
@@ -57,43 +57,43 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Flame Slash
 4 Staggershock
 4 Forked Bolt
-1 Sea Gate Oracle
-2 Domestication
+3 Sea Gate Oracle
 1 Conquering Manticore
 1 Inferno Titan *
 4 Lightning Bolt
-4 Burst Lightning
+2 Burst Lightning
 4 Cunning Sparkmage
 2 Kazuul, Tyrant of the Cliffs
 3 Goblin Guide
 2 Scalding Tarn
+2 Plated Geopede
 
 [Expert]
 1 Kiln Fiend
 4 Flame Slash
 4 Staggershock
 4 Forked Bolt
-1 Sea Gate Oracle
-3 Domestication
-1 Conquering Manticore
+3 Sea Gate Oracle
+2 Conquering Manticore
 2 Inferno Titan *
 4 Lightning Bolt
-4 Burst Lightning
+2 Burst Lightning
 4 Goblin Guide
 3 Kazuul, Tyrant of the Cliffs
 1 Cunning Sparkmage
 3 Scalding Tarn
+2 Plated Geopede
 
 [Champion]
 4 Flame Slash
 4 Staggershock
 4 Forked Bolt
-3 Kargan Dragonlord
-2 Domestication
-1 Conquering Manticore
+4 Kargan Dragonlord
 4 Inferno Titan *
 4 Lightning Bolt
-3 Burst Lightning
+1 Burst Lightning
 4 Goblin Guide
-3 Obsidian Fireheart
+2 Obsidian Fireheart
 4 Scalding Tarn
+2 Sea Gate Oracle
+3 Plated Geopede

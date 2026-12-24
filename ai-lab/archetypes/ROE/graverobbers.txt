@@ -94,12 +94,13 @@ Lands: 24 | 24 | 24 | 24 | 21 | 20
 3 Nest Invader
 3 Kozilek's Predator
 4 Vendetta
-4 Consuming Vapors
+3 Consuming Vapors
 3 Drana, Kalastria Bloodchief
 2 Vengevine *
-2 Gravedigger
+3 Gravedigger
 2 Doom Blade
 4 Vampire Nighthawk
 3 Smother
-4 Grave Titan
+3 Grave Titan
 4 Verdant Catacombs
+1 Corpsehatch

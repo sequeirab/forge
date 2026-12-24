@@ -16,10 +16,9 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 4 Flame Slash
 3 Staggershock
 2 Ogre Sentry
-1 Lagac Lizard
-2 Goblin Arsonist
 4 Lightning Bolt
 2 Canyon Minotaur
+3 Torch Slinger
 
 [Amateur]
 4 Nest Invader
@@ -96,10 +95,9 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 4 Kozilek's Predator
 3 Growth Spasm
 3 Ulamog's Crusher
-2 Artisan of Kozilek
-2 Ulamog, the Infinite Gyre *
+1 Artisan of Kozilek
+1 Ulamog, the Infinite Gyre *
 1 Kozilek, Butcher of Truth
-1 Awakening Zone
 4 Flame Slash
 4 Lightning Bolt
 3 Obstinate Baloth
@@ -108,3 +106,5 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 2 Eldrazi Temple
 4 Raging Ravine
 4 Rootbound Crag
+1 Overgrown Battlement
+2 Avenger of Zendikar

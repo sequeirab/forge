@@ -21,7 +21,8 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Pacifism
 2 Assault Griffin
 2 Silvercoat Lion
-2 Stalwart Shield-Bearers
+1 Stalwart Shield-Bearers
+1 Siege Mastodon
 
 [Amateur]
 4 Knight of Cliffhaven
@@ -29,49 +30,50 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Kabira Vindicator
 1 Student of Warfare
 1 Lord of Shatterskull Pass *
-3 Ikiral Outrider
+1 Ikiral Outrider
 2 Makindi Griffin
 4 Flame Slash
 2 Forked Bolt
 3 Kor Skyfisher
 4 Lightning Bolt
 4 Journey to Nowhere
+2 Burst Lightning
 
 [Intermediate]
 4 Knight of Cliffhaven
-2 Caravan Escort
+1 Caravan Escort
 3 Kabira Vindicator
 2 Student of Warfare
 1 Lord of Shatterskull Pass *
 1 Transcendent Master
 1 Emeria Angel
-3 Makindi Griffin
+2 Makindi Griffin
 3 Serra Angel
 4 Flame Slash
 4 Forked Bolt
 4 Lightning Bolt
 4 Journey to Nowhere
+2 Kazandu Blademaster
 
 [Advanced]
 4 Knight of Cliffhaven
-2 Caravan Escort
-3 Kabira Vindicator
+1 Caravan Escort
+2 Kabira Vindicator
 4 Student of Warfare
 1 Lord of Shatterskull Pass
 1 Transcendent Master *
 1 Emeria Angel
-2 Makindi Griffin
-3 Serra Angel
+4 Serra Angel
 4 Flame Slash
 3 Forked Bolt
 4 Lightning Bolt
 4 Journey to Nowhere
 2 Arid Mesa
+3 Kazandu Blademaster
 
 [Expert]
 4 Knight of Cliffhaven
-1 Caravan Escort
-2 Kabira Vindicator
+1 Kabira Vindicator
 4 Student of Warfare
 2 Lord of Shatterskull Pass
 1 Transcendent Master *
@@ -79,10 +81,11 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 1 Baneslayer Angel
 3 Serra Angel
 4 Flame Slash
-3 Forked Bolt
+2 Forked Bolt
 4 Lightning Bolt
 4 Journey to Nowhere
 3 Arid Mesa
+3 Kazandu Blademaster
 
 [Champion]
 4 Student of Warfare

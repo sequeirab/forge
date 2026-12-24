@@ -47,10 +47,10 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 1 Felidar Sovereign
 3 Bloodrite Invoker
 1 Survival Cache
-2 Makindi Griffin
+1 Makindi Griffin
 1 Consuming Vapors
 4 Vendetta
-2 Child of Night
+3 Child of Night
 3 Vampire Nighthawk
 4 Journey to Nowhere
 
