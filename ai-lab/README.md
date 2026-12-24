@@ -195,6 +195,12 @@ The second stage, 60 more decks (`ai-lab/npc-decks/ZEN-M11-archetypes/`). Its la
 from Amateur over Beginner to Champion over Expert. Roster, AI per level, ratings and tuning notes:
 `ai-lab/archetypes/ZEN-M11/README.md`.
 
+## Worldwake + Zendikar + M11 levels
+
+The third stage, 60 more decks (`ai-lab/npc-decks/WWK-archetypes/`), with the Zendikar AI settings unchanged. Its ladder is
+69.5 / 61 / 64 / 65 / 75% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
+`ai-lab/archetypes/WWK/README.md`.
+
 ## Cards Forge's AI refuses to play
 
 Forge drops every card marked `AI:RemoveDeck:All` from its AI's options, so an NPC never casts one: it is a dead

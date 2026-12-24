@@ -1,6 +1,7 @@
 # Worldwake stage: plan
 
-Third stage, after M11 and Zendikar + M11. Same process as `ai-lab/archetypes/ZEN-M11/`. Approved 2026-12-23.
+Third stage, after M11 and Zendikar + M11. Same process as `ai-lab/archetypes/ZEN-M11/`. Approved 2026-12-23, built and
+tested 2026-12-24: results in `README.md`.
 
 ## Decisions
 
