@@ -201,6 +201,12 @@ The third stage, 60 more decks (`ai-lab/npc-decks/WWK-archetypes/`), with the Ze
 starts at 20 life instead of 24. Its ladder is 69.5 / 61 / 64 / 65 / 67% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
 `ai-lab/archetypes/WWK/README.md`.
 
+## Rise of the Eldrazi + Worldwake + Zendikar + M11 levels
+
+The fourth stage, 60 more decks (`ai-lab/npc-decks/ROE-archetypes/`), with the Worldwake AI settings. Its ladder is
+69.5 / 67 / 62.8 / 61.8 / 68.3% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
+`ai-lab/archetypes/ROE/README.md`.
+
 ## Cards Forge's AI refuses to play
 
 Forge drops every card marked `AI:RemoveDeck:All` from its AI's options, so an NPC never casts one: it is a dead

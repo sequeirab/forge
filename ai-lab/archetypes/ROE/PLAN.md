@@ -1,7 +1,7 @@
 # Rise of the Eldrazi stage: plan
 
-Fourth stage, after M11, Zendikar and Worldwake. Same process as `ai-lab/archetypes/WWK/`. Status: roster approved
-2026-12-24; the 60 decks are built and being tuned.
+Fourth stage, after M11, Zendikar and Worldwake. Same process as `ai-lab/archetypes/WWK/`. Status: finished
+2026-12-25; results in `README.md`.
 
 ## Decisions (approved)
 
