@@ -18,7 +18,7 @@ Each color has two Beginner archetypes; each of the ten color pairs is used once
 
 | Archetype | Beginner | Amateur and up | Plan | Signature ideas (Beginner / middle levels / top) | Status |
 |---|---|---|---|---|---|
-| Eldrazi Ramp | R | R-G | Eldrazi Spawn tokens pay for giant Eldrazi early | Spawnsire of Ulamog / It That Betrays / Ulamog and Kozilek | new, replaces Landfall Ramp |
+| Eldrazi Ramp | R | R-G | Eldrazi Spawn tokens pay for giant Eldrazi early | Spawnsire of Ulamog / It That Betrays / Kozilek, Butcher of Truth | new, replaces Landfall Ramp |
 | Level Up | W | R-W | Cheap creatures that turn spare mana into size; burn clears the way | Student of Warfare / Lord of Shatterskull Pass / Transcendent Master | new, replaces Allies |
 | Umbra Auras | G | G-W | One creature grows huge, and its Umbras save it from removal | Kazandu Tuskcaller / Kor Spiritdancer / Eldrazi Conscription | new, replaces Elf Swarm |
 | Lifegain | W | W-B | Every creature gains life, Ajani's Pridemate grows, drains finish | Serra Ascendant / Serra Ascendant / Felidar Sovereign | back from M11, replaces Kor Equipment |

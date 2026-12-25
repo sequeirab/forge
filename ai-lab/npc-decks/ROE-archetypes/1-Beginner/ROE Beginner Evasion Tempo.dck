@@ -2,17 +2,17 @@
 Name=ROE Beginner Evasion Tempo
 Description=Attackers that are hard to block. Hada Spy Patrol levels into an unblockable attacker, fliers and Vampire Nighthawk join in, and Vendetta, Smother and Domestication keep the opponent off balance.
 [Main]
-3 Hada Spy Patrol|ROE
+2 Hada Spy Patrol|ROE
 4 Skywatcher Adept|ROE
 4 Narcolepsy|ROE
 1 Sphinx of Magosi|ROE
-1 Merfolk Skyscout|ROE
 4 Frostwind Invoker|ROE
-2 Sea Gate Oracle|ROE
-2 Regress|ROE
+3 Sea Gate Oracle|ROE
 4 Welkin Tern|ZEN
-2 Enclave Elite|WWK
-3 Into the Roil|ZEN
+3 Azure Drake|M11
+2 Sky Ruin Drake|ZEN
+2 Into the Roil|ZEN
 3 Wind Zendikon|WWK
-3 Merfolk Spy|M11
+2 Merfolk Spy|M11
+2 Mind Control|M11
 24 Island|ROE

@@ -10,20 +10,16 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 3 Lone Missionary
 2 Ajani's Pridemate
 1 Serra Ascendant *
-2 Knight of Cliffhaven
-3 Makindi Griffin
-2 Kor Skyfisher
+3 Knight of Cliffhaven
+4 Makindi Griffin
+3 Kor Skyfisher
 2 Caravan Escort
-1 Survival Cache
-1 Luminous Wake
-1 Totem-Guide Hartebeest
-2 Journey to Nowhere
-2 Wild Griffin
-3 Glory Seeker
-2 Goldenglow Moth
 2 Ikiral Outrider
+2 Totem-Guide Hartebeest
+2 Serra Angel
+4 Journey to Nowhere
+3 Pacifism
 2 Siege Mastodon
-2 Stalwart Shield-Bearers
 
 [Amateur]
 4 Soul's Attendant

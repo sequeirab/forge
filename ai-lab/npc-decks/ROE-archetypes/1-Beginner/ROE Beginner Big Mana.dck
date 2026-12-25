@@ -3,18 +3,15 @@ Name=ROE Beginner Big Mana
 Description=Spare mana makes every card better: mana Elves, Growth Spasm and Ondu Giant pay for kicked Wolfbriar Elementals and the Invokers' 8-mana abilities, while Mana Leak, Domestication and Mind Control buy time for the Sphinxes.
 [Main]
 1 Wolfbriar Elemental|WWK
-3 Gnarlid Pack|WWK
-3 Ondu Giant|ROE
-2 Growth Spasm|ROE
+4 Llanowar Elves|M11
+4 Nest Invader|ROE
 4 Wildheart Invoker|ROE
-3 Kozilek's Predator|ROE
-3 Nest Invader|ROE
-2 Llanowar Elves|M11
-2 Oran-Rief Recluse|ZEN
+4 Kozilek's Predator|ROE
+4 Stomper Cub|ROE
 2 Pelakka Wurm|ROE
-3 Stomper Cub|ROE
+2 Leatherback Baloth|WWK
+2 Ondu Giant|ROE
+3 Gnarlid Pack|WWK
+3 Mold Shambler|ZEN
 3 Territorial Baloth|ZEN
-2 Nema Siltlurker|ROE
-1 Mold Shambler|ZEN
-2 Daggerback Basilisk|ROE
 24 Forest|ROE

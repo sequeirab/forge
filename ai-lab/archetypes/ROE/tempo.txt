@@ -6,19 +6,19 @@ Colors: U | UB | UB | UB | UB | UB
 Lands: 24 | 24 | 22 | 20 | 18 | 16
 
 [Beginner]
-3 Hada Spy Patrol
+2 Hada Spy Patrol
 4 Skywatcher Adept
 4 Narcolepsy
 1 Sphinx of Magosi *
-1 Merfolk Skyscout
 4 Frostwind Invoker
-2 Sea Gate Oracle
-2 Regress
+3 Sea Gate Oracle
 4 Welkin Tern
-2 Enclave Elite
-3 Into the Roil
+3 Azure Drake
+2 Sky Ruin Drake
+2 Into the Roil
 3 Wind Zendikon
-3 Merfolk Spy
+2 Merfolk Spy
+2 Mind Control
 
 [Amateur]
 3 Hada Spy Patrol

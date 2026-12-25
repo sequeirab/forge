@@ -7,20 +7,17 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 
 [Beginner]
 1 Wolfbriar Elemental *
-3 Gnarlid Pack
-3 Ondu Giant
-2 Growth Spasm
+4 Llanowar Elves
+4 Nest Invader
 4 Wildheart Invoker
-3 Kozilek's Predator
-3 Nest Invader
-2 Llanowar Elves
-2 Oran-Rief Recluse
+4 Kozilek's Predator
+4 Stomper Cub
 2 Pelakka Wurm
-3 Stomper Cub
+2 Leatherback Baloth
+2 Ondu Giant
+3 Gnarlid Pack
+3 Mold Shambler
 3 Territorial Baloth
-2 Nema Siltlurker
-1 Mold Shambler
-2 Daggerback Basilisk
 
 [Amateur]
 1 Wolfbriar Elemental

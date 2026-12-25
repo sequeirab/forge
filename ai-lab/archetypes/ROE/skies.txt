@@ -7,19 +7,18 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 
 [Beginner]
 4 Skywatcher Adept
-3 Frostwind Invoker
+4 Frostwind Invoker
 4 Welkin Tern
 3 Champion's Drake
 3 Azure Drake
 1 Coralhelm Commander *
-2 Merfolk Skyscout
-3 Narcolepsy
+4 Narcolepsy
 2 Sea Gate Oracle
+1 Jwari Scuttler
 3 Into the Roil
-2 Mana Leak
-2 Cloud Elemental
-2 Sky Ruin Drake
-2 Jwari Scuttler
+3 Sky Ruin Drake
+2 Mind Control
+2 Air Servant
 
 [Amateur]
 4 Knight of Cliffhaven

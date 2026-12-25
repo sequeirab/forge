@@ -11,17 +11,14 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Kabira Vindicator
 1 Student of Warfare *
 3 Ikiral Outrider
-2 Makindi Griffin
-1 Time of Heroes
-3 Lone Missionary
-3 Glory Seeker
-2 Kor Skyfisher
-3 Journey to Nowhere
-3 Pacifism
+4 Makindi Griffin
+2 Totem-Guide Hartebeest
+3 Kor Skyfisher
+4 Journey to Nowhere
+4 Pacifism
+2 Serra Angel
 2 Assault Griffin
-2 Silvercoat Lion
-1 Stalwart Shield-Bearers
-1 Siege Mastodon
+2 Siege Mastodon
 
 [Amateur]
 4 Knight of Cliffhaven
