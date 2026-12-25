@@ -12,14 +12,13 @@ Lands: 24 | 24 | 24 | 24 | 21 | 20
 1 Consuming Vapors *
 3 Last Kiss
 2 Dread Drone
-2 Gloomhunter
 2 Corpsehatch
 4 Gravedigger
 2 Doom Blade
-2 Giant Scorpion
+3 Giant Scorpion
 2 Quag Vampires
 2 Disfigure
-2 Hideous End
+3 Hideous End
 2 Arrogant Bloodlord
 
 [Amateur]

@@ -9,15 +9,13 @@ Lands: 24 | 24 | 22 | 20 | 18 | 14
 4 Emrakul's Hatcher
 3 Spawning Breath
 3 Rapacious One
-1 Skittering Invasion
 4 Ulamog's Crusher
-2 Hand of Emrakul
 1 Spawnsire of Ulamog *
 4 Flame Slash
-3 Staggershock
+4 Staggershock
 2 Ogre Sentry
 4 Lightning Bolt
-2 Canyon Minotaur
+4 Canyon Minotaur
 3 Torch Slinger
 
 [Amateur]

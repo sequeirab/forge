@@ -8,18 +8,17 @@ Lands: 24 | 24 | 22 | 20 | 18 | 16
 [Beginner]
 3 Hada Spy Patrol
 4 Skywatcher Adept
-2 Merfolk Observer
-3 Narcolepsy
+4 Narcolepsy
 1 Sphinx of Magosi *
 1 Merfolk Skyscout
-3 Frostwind Invoker
+4 Frostwind Invoker
 2 Sea Gate Oracle
 2 Regress
 4 Welkin Tern
-3 Enclave Elite
+2 Enclave Elite
 3 Into the Roil
 3 Wind Zendikon
-2 Merfolk Spy
+3 Merfolk Spy
 
 [Amateur]
 3 Hada Spy Patrol
