@@ -1,6 +1,6 @@
 Name: Spellslinger Burn
-Plan: Burn the opponent's creatures early, then the opponent. Staggershock casts itself twice, every spell makes Kiln Fiend
-  and Chandra's Spitfire hit harder, and Conquering Manticore steals the last blocker for the final attack.
+Plan: Burn the opponent's creatures early, then the opponent. Staggershock casts itself twice, cheap attackers (Kiln Fiend,
+  Goblin Guide, Plated Geopede) keep up the pressure, and Conquering Manticore or Inferno Titan ends the game.
 Signature: Conquering Manticore (Beginner to Intermediate), Inferno Titan (Advanced and up)
 Colors: R | UR | UR | UR | UR | UR
 Lands: 24 | 24 | 24 | 22 | 21 | 20
