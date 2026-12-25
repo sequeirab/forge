@@ -1,5 +1,5 @@
 """Rate decks against a gauntlet: every deck plays every gauntlet deck, G games in each seat, with the
-same AI profile on both sides. Uses `forge.jar decklab rate`, split over W JVMs.
+same AI profile on both sides. Uses `forge.jar decklab rate`, one JVM per deck, W at a time.
 
 Usage: python3 ai-lab/rate_decks.py GAMES_PER_SEAT WORKERS GAUNTLET_DIR OUT.csv DECK_DIR_OR_FILE... [--ai Default]
 --ai CANDIDATE_AI:GAUNTLET_AI gives the two sides different AI profiles (e.g. --ai RolloutBoth:Default).
@@ -31,7 +31,7 @@ def run(chunk):
 
 
 cards = []
-chunks = [decks[i::workers] for i in range(workers)]
+chunks = [[d] for d in decks]  # one JVM per deck, W at a time: slow decks can't pile up in one worker
 part = out + ".part"  # results go here while the run lasts; the real file is replaced only at the end
 with open(part, "w", newline="") as f:
     w = csv.writer(f)
