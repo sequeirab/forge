@@ -1,0 +1,101 @@
+Name: Spellslinger Burn
+Plan: Burn away every early creature (Arc Trail and Staggershock take two each), let Mind Control handle the big ones, and
+  finish with a few hard hitters or the last Lightning Bolts to the face.
+Signature: Kuldotha Phoenix (Beginner), Precursor Golem (Amateur to Advanced), Inferno Titan (Expert, Champion)
+Colors: R | UR | UR | UR | UR | UR
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+4 Galvanic Blast
+1 Kuldotha Phoenix *
+4 Perilous Myr
+4 Arc Trail
+3 Saberclaw Golem
+2 Vulshok Replica
+4 Lightning Bolt
+4 Flame Slash
+4 Staggershock
+3 Kiln Fiend
+3 Chandra's Outrage
+
+[Amateur]
+4 Arc Trail
+4 Galvanic Blast
+2 Sky-Eel School
+2 Darkslick Drake
+1 Precursor Golem *
+1 Hoard-Smelter Dragon
+4 Perilous Myr
+4 Lightning Bolt
+3 Staggershock
+3 Flame Slash
+2 Kiln Fiend
+3 Sea Gate Oracle
+3 Mind Control
+
+[Intermediate]
+3 Arc Trail
+4 Galvanic Blast
+3 Perilous Myr
+2 Contagion Clasp
+2 Precursor Golem *
+1 Hoard-Smelter Dragon
+2 Darkslick Drake
+1 Argent Sphinx
+4 Lightning Bolt
+3 Staggershock
+4 Flame Slash
+1 Kiln Fiend
+2 Sea Gate Oracle
+3 Mind Control
+1 Inferno Titan
+
+[Advanced]
+2 Arc Trail
+4 Galvanic Blast
+3 Perilous Myr
+2 Contagion Clasp
+3 Precursor Golem *
+1 Steel Hellkite
+2 Argent Sphinx
+1 Darkslick Drake
+4 Lightning Bolt
+3 Staggershock
+4 Flame Slash
+3 Sea Gate Oracle
+3 Mind Control
+1 Inferno Titan
+2 Scalding Tarn
+
+[Expert]
+4 Galvanic Blast
+2 Arc Trail
+2 Perilous Myr
+2 Contagion Clasp
+4 Precursor Golem
+2 Steel Hellkite
+2 Argent Sphinx
+4 Lightning Bolt
+3 Staggershock
+4 Flame Slash
+2 Sea Gate Oracle
+2 Mind Control
+1 Conquering Manticore
+2 Inferno Titan *
+3 Scalding Tarn
+
+[Champion]
+4 Galvanic Blast
+1 Arc Trail
+2 Contagion Clasp
+4 Precursor Golem
+3 Steel Hellkite
+2 Wurmcoil Engine
+2 Koth of the Hammer
+4 Lightning Bolt
+3 Staggershock
+4 Flame Slash
+1 Sea Gate Oracle
+2 Mind Control
+4 Inferno Titan *
+4 Scalding Tarn

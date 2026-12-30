@@ -11,7 +11,7 @@ Expert: <=9 rare, <=2 mythic; Champion: no limit). Non-basic lands may be listed
 "Lands:" is the number of basic lands, split by the colored mana symbols of the spells (MIN_SOURCES can
 guarantee the second color a minimum number of lands).
 
-Usage: python3 ai-lab/build_archetype_decks.py [STAGE]   (STAGE = M11, ZEN-M11, WWK or ROE, see STAGES)
+Usage: python3 ai-lab/build_archetype_decks.py [STAGE]   (STAGE = M11, ZEN-M11, WWK, ROE or SOM, see STAGES)
 A stage reads ai-lab/archetypes/<STAGE>/*.txt and writes ai-lab/npc-decks/<STAGE>-archetypes/.
 Multi-set stages print each card from the first set that has it and require a minimum share of
 non-land card copies from the stage's new set.
@@ -24,6 +24,8 @@ STAGES = {  # stage: ([(set code, edition file), ...] in printing priority, (new
     "ZEN-M11": ([("ZEN", "Zendikar"), ("M11", "Magic 2011")], ("ZEN", 0.5)),
     "WWK": ([("WWK", "Worldwake"), ("ZEN", "Zendikar"), ("M11", "Magic 2011")], ("WWK", 1 / 3)),
     "ROE": ([("ROE", "Rise of the Eldrazi"), ("WWK", "Worldwake"), ("ZEN", "Zendikar"), ("M11", "Magic 2011")], ("ROE", 0.5)),
+    "SOM": ([("SOM", "Scars of Mirrodin"), ("ROE", "Rise of the Eldrazi"), ("WWK", "Worldwake"), ("ZEN", "Zendikar"),
+             ("M11", "Magic 2011")], ("SOM", 0.5)),
 }
 STAGE = sys.argv[1] if len(sys.argv) > 1 else "M11"
 SETS, SHARE = STAGES[STAGE]
@@ -32,7 +34,7 @@ AI_PLAYABLE = set(re.search(r"^EXP_PLAY_FLAGGED_CARDS=(.*)$", open(os.path.join(
 LEVELS = ["Beginner", "Amateur", "Intermediate", "Advanced", "Expert", "Champion"]
 BASIC_SET = {"WWK": "ZEN"}  # Worldwake has no basic lands
 BASIC = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
-MIN_SOURCES = {"ROE": 7}  # stage: lands (basic or not) that must make each color of a two-color deck
+MIN_SOURCES = {"ROE": 7, "SOM": 7}  # stage: lands (basic or not) that must make each color of a two-color deck
 BUDGET = {  # level: (max uncommon copies, (min rare, max rare), max mythic)
     "Beginner": (4, (1, 1), 0),
     "Amateur": (None, (0, 2), 0),

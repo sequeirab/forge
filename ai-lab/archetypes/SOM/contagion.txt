@@ -1,0 +1,106 @@
+Name: Contagion
+Plan: -1/-1 counters shrink the enemy team (Contagion Clasp, Skinrender, Carnifex Demon), Mind Control takes the best creature
+  that is left, and fliers finish.
+Signature: Contagion Engine (Beginner), Carnifex Demon (Amateur to Advanced), Wurmcoil Engine (Expert, Champion)
+Colors: U | UB | UB | UB | UB | UB
+Lands: 24 | 24 | 24 | 22 | 18 | 16
+
+[Beginner]
+1 Contagion Engine *
+2 Contagion Clasp
+4 Silver Myr
+3 Sky-Eel School
+4 Perilous Myr
+4 Lumengrid Drake
+4 Narcolepsy
+3 Into the Roil
+4 Sea Gate Oracle
+3 Welkin Tern
+2 Sky Ruin Drake
+2 Mind Control
+
+[Amateur]
+4 Skinrender
+4 Grasp of Darkness
+3 Necrogen Scudder
+2 Sky-Eel School
+3 Contagion Clasp
+1 Carnifex Demon *
+1 Argent Sphinx
+4 Vampire Nighthawk
+3 Gravedigger
+3 Doom Blade
+3 Mind Control
+3 Sea Gate Oracle
+2 Vendetta
+
+[Intermediate]
+4 Skinrender
+4 Grasp of Darkness
+3 Necrogen Scudder
+1 Sky-Eel School
+3 Contagion Clasp
+2 Carnifex Demon *
+1 Contagion Engine
+4 Vampire Nighthawk
+2 Gravedigger
+2 Doom Blade
+3 Mind Control
+3 Sea Gate Oracle
+2 Vendetta
+1 Consuming Vapors
+1 Grave Titan
+
+[Advanced]
+4 Skinrender
+4 Grasp of Darkness
+2 Necrogen Scudder
+3 Contagion Clasp
+3 Carnifex Demon *
+1 Contagion Engine
+1 Steel Hellkite
+4 Vampire Nighthawk
+1 Gravedigger
+3 Doom Blade
+3 Mind Control
+3 Sea Gate Oracle
+2 Vendetta
+1 Consuming Vapors
+1 Grave Titan
+2 Darkslick Shores
+
+[Expert]
+4 Skinrender
+4 Grasp of Darkness
+2 Necrogen Scudder
+2 Contagion Clasp
+3 Carnifex Demon
+2 Steel Hellkite
+1 Wurmcoil Engine *
+4 Vampire Nighthawk
+3 Doom Blade
+3 Mind Control
+2 Sea Gate Oracle
+3 Consuming Vapors
+1 Domestication
+1 Drana, Kalastria Bloodchief
+1 Grave Titan
+3 Darkslick Shores
+3 Creeping Tar Pit
+
+[Champion]
+4 Skinrender
+4 Grasp of Darkness
+2 Necrogen Scudder
+2 Contagion Clasp
+1 Carnifex Demon
+2 Steel Hellkite
+3 Wurmcoil Engine *
+4 Vampire Nighthawk
+3 Consuming Vapors
+3 Mind Control
+3 Vendetta
+3 Grave Titan
+2 Jace, the Mind Sculptor
+4 Darkslick Shores
+4 Creeping Tar Pit

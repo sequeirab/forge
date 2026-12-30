@@ -1,0 +1,22 @@
+[metadata]
+Name=SOM Expert Attrition
+Description=Remove every threat one for one (Journey to Nowhere, Arrest, Grasp of Darkness), get ahead with creatures that do two jobs (Skinrender, Gravedigger, Vampire Nighthawk), then win in the air.
+[Main]
+4 Skinrender|SOM
+4 Grasp of Darkness|SOM
+1 Contagion Clasp|SOM
+2 Carnifex Demon|SOM
+2 Steel Hellkite|SOM
+1 Precursor Golem|SOM
+3 Arrest|SOM
+1 Wurmcoil Engine|SOM
+4 Vampire Nighthawk|ZEN
+4 Journey to Nowhere|ZEN
+3 Vendetta|ROE
+2 Serra Angel|M11
+3 Consuming Vapors|ROE
+1 Emeria Angel|ZEN
+1 Grave Titan|M11
+3 Marsh Flats|ZEN
+6 Plains|SOM
+15 Swamp|SOM

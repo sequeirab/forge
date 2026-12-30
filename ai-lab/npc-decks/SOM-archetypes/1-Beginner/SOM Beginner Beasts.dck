@@ -1,0 +1,17 @@
+[metadata]
+Name=SOM Beginner Beasts
+Description=Mana creatures (Copper Myr, Llanowar Elves) put 6/5 and 7/7 bodies on the table turns ahead of time; white removal holds the ground until they arrive.
+[Main]
+4 Copper Myr|SOM
+4 Alpha Tyrranax|SOM
+4 Molder Beast|SOM
+1 Engulfing Slagwurm|SOM
+2 Bellowing Tanglewurm|SOM
+3 Wall of Tanglecord|SOM
+4 Llanowar Elves|M11
+4 Kozilek's Predator|ROE
+3 Nest Invader|ROE
+2 Pelakka Wurm|ROE
+3 Stomper Cub|ROE
+2 Gnarlid Pack|WWK
+24 Forest|SOM

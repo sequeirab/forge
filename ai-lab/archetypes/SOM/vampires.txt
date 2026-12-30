@@ -1,0 +1,98 @@
+Name: Vampire Horde
+Plan: Tribal aggro. Child of Night and Arrogant Bloodlord attack early, Grasp of Darkness and Galvanic Blast clear the way,
+  Vampire Nighthawk and Gatekeeper of Malakir take over and Drana kills a creature every turn.
+Signature: Drana, Kalastria Bloodchief (Beginner to Advanced), Nirkana Revenant (Expert, Champion)
+Colors: B | BR | BR | BR | BR | BR
+Lands: 24 | 24 | 24 | 22 | 18 | 16
+
+[Beginner]
+4 Grasp of Darkness
+4 Bleak Coven Vampires
+3 Fume Spitter
+3 Perilous Myr
+2 Blistergrub
+2 Skinrender
+1 Drana, Kalastria Bloodchief *
+2 Vampire Nighthawk
+4 Vendetta
+3 Guul Draz Vampire
+4 Child of Night
+2 Last Kiss
+2 Quag Vampires
+
+[Amateur]
+4 Bleak Coven Vampires
+4 Grasp of Darkness
+4 Galvanic Blast
+2 Arc Trail
+4 Skinrender
+4 Vampire Nighthawk
+3 Arrogant Bloodlord
+3 Bloodthrone Vampire
+2 Drana, Kalastria Bloodchief *
+3 Child of Night
+3 Gatekeeper of Malakir
+
+[Intermediate]
+4 Grasp of Darkness
+4 Skinrender
+3 Galvanic Blast
+3 Bleak Coven Vampires
+2 Arc Trail
+2 Contagion Clasp
+4 Vampire Nighthawk
+3 Arrogant Bloodlord
+4 Gatekeeper of Malakir
+2 Drana, Kalastria Bloodchief *
+2 Kalastria Highborn
+2 Vendetta
+1 Nirkana Revenant
+
+[Advanced]
+4 Grasp of Darkness
+4 Skinrender
+3 Galvanic Blast
+2 Bleak Coven Vampires
+2 Arc Trail
+2 Contagion Clasp
+1 Steel Hellkite
+4 Vampire Nighthawk
+3 Arrogant Bloodlord
+4 Gatekeeper of Malakir
+3 Drana, Kalastria Bloodchief *
+2 Kalastria Highborn
+1 Vendetta
+1 Nirkana Revenant
+2 Blackcleave Cliffs
+
+[Expert]
+4 Grasp of Darkness
+4 Skinrender
+3 Galvanic Blast
+2 Bleak Coven Vampires
+1 Arc Trail
+2 Contagion Clasp
+2 Steel Hellkite
+4 Vampire Nighthawk
+1 Arrogant Bloodlord
+4 Gatekeeper of Malakir
+4 Drana, Kalastria Bloodchief
+3 Kalastria Highborn
+2 Nirkana Revenant *
+3 Blackcleave Cliffs
+3 Dragonskull Summit
+
+[Champion]
+4 Grasp of Darkness
+4 Skinrender
+4 Galvanic Blast
+2 Contagion Clasp
+2 Steel Hellkite
+2 Wurmcoil Engine
+4 Vampire Nighthawk
+4 Gatekeeper of Malakir
+3 Drana, Kalastria Bloodchief
+4 Kalastria Highborn
+3 Nirkana Revenant *
+4 Blackcleave Cliffs
+4 Dragonskull Summit

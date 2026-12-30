@@ -1,0 +1,22 @@
+[metadata]
+Name=SOM Advanced Attrition
+Description=Remove every threat one for one (Journey to Nowhere, Arrest, Grasp of Darkness), get ahead with creatures that do two jobs (Skinrender, Gravedigger, Vampire Nighthawk), then win in the air.
+[Main]
+4 Skinrender|SOM
+4 Grasp of Darkness|SOM
+2 Contagion Clasp|SOM
+2 Carnifex Demon|SOM
+1 Steel Hellkite|SOM
+1 Precursor Golem|SOM
+3 Arrest|SOM
+1 Necrogen Scudder|SOM
+4 Vampire Nighthawk|ZEN
+4 Journey to Nowhere|ZEN
+1 Gravedigger|M11
+3 Vendetta|ROE
+3 Serra Angel|M11
+2 Consuming Vapors|ROE
+1 Grave Titan|M11
+2 Marsh Flats|ZEN
+6 Plains|SOM
+16 Swamp|SOM

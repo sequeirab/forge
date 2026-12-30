@@ -1,0 +1,92 @@
+Name: Steel Legion
+Plan: Cheap artifact creatures attack from turn one (Memnite, Glint Hawk Idol, Snapsail Glider), and Tempered Steel makes
+  every one of them two sizes bigger. Galvanic Blast and Journey to Nowhere clear the way.
+Signature: Tempered Steel (all levels; one copy at Beginner, four from Advanced on)
+Colors: W | RW | RW | RW | RW | RW
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+1 Tempered Steel *
+4 Memnite
+4 Glint Hawk Idol
+4 Snapsail Glider
+4 Auriok Sunchaser
+3 Chrome Steed
+2 Kemba's Skyguard
+3 Arrest
+4 Journey to Nowhere
+3 Makindi Griffin
+4 Knight of Cliffhaven
+
+[Amateur]
+2 Tempered Steel *
+4 Memnite
+4 Glint Hawk Idol
+4 Snapsail Glider
+4 Chrome Steed
+3 Auriok Sunchaser
+3 Glint Hawk
+3 Galvanic Blast
+2 Ornithopter
+4 Journey to Nowhere
+3 Lightning Bolt
+
+[Intermediate]
+3 Tempered Steel *
+1 Precursor Golem
+1 Indomitable Archangel
+4 Memnite
+4 Glint Hawk Idol
+4 Chrome Steed
+3 Snapsail Glider
+3 Auriok Sunchaser
+4 Galvanic Blast
+2 Ornithopter
+4 Journey to Nowhere
+2 Serra Angel
+1 Lightning Bolt
+
+[Advanced]
+4 Tempered Steel *
+2 Precursor Golem
+1 Indomitable Archangel
+4 Memnite
+4 Glint Hawk Idol
+4 Chrome Steed
+3 Snapsail Glider
+3 Auriok Sunchaser
+4 Galvanic Blast
+4 Journey to Nowhere
+2 Serra Angel
+1 Lightning Bolt
+2 Arid Mesa
+
+[Expert]
+4 Tempered Steel *
+3 Precursor Golem
+1 Indomitable Archangel
+4 Memnite
+3 Glint Hawk Idol
+4 Chrome Steed
+2 Snapsail Glider
+2 Auriok Sunchaser
+4 Galvanic Blast
+2 Steel Overseer
+4 Journey to Nowhere
+2 Serra Angel
+1 Baneslayer Angel
+3 Arid Mesa
+
+[Champion]
+4 Tempered Steel *
+3 Precursor Golem
+3 Etched Champion
+2 Wurmcoil Engine
+2 Indomitable Archangel
+4 Memnite
+3 Chrome Steed
+4 Galvanic Blast
+4 Steel Overseer
+3 Baneslayer Angel
+4 Journey to Nowhere
+4 Arid Mesa

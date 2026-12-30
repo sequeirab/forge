@@ -1,0 +1,19 @@
+[metadata]
+Name=SOM Amateur Spellslinger Burn
+Description=Burn away every early creature (Arc Trail and Staggershock take two each), let Mind Control handle the big ones, and finish with a few hard hitters or the last Lightning Bolts to the face.
+[Main]
+4 Arc Trail|SOM
+4 Galvanic Blast|SOM
+2 Sky-Eel School|SOM
+2 Darkslick Drake|SOM
+1 Precursor Golem|SOM
+1 Hoard-Smelter Dragon|SOM
+4 Perilous Myr|SOM
+4 Lightning Bolt|M11
+3 Staggershock|ROE
+3 Flame Slash|ROE
+2 Kiln Fiend|ROE
+3 Sea Gate Oracle|ROE
+3 Mind Control|M11
+10 Island|SOM
+14 Mountain|SOM

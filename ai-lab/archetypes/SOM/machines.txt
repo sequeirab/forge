@@ -1,0 +1,100 @@
+Name: Big Machines
+Plan: Mana Myr and Elves pay for huge artifact creatures: three Golems for five mana, a Dragon that wipes the board for six.
+  Mind Control takes whatever could stop them.
+Signature: Precursor Golem (Beginner), Steel Hellkite (Amateur to Advanced), Wurmcoil Engine (Expert, Champion)
+Colors: G | GU | GU | GU | GU | GU
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+4 Copper Myr
+3 Perilous Myr
+3 Chrome Steed
+1 Precursor Golem *
+4 Alpha Tyrranax
+3 Molder Beast
+4 Llanowar Elves
+4 Kozilek's Predator
+3 Nest Invader
+3 Stomper Cub
+2 Pelakka Wurm
+2 Leatherback Baloth
+
+[Amateur]
+4 Copper Myr
+4 Alpha Tyrranax
+1 Precursor Golem
+1 Steel Hellkite *
+3 Bellowing Tanglewurm
+3 Molder Beast
+2 Sky-Eel School
+3 Mind Control
+3 Sea Gate Oracle
+3 Pelakka Wurm
+4 Kozilek's Predator
+4 Llanowar Elves
+1 Domestication
+
+[Intermediate]
+4 Copper Myr
+4 Alpha Tyrranax
+2 Precursor Golem
+2 Steel Hellkite *
+3 Bellowing Tanglewurm
+3 Molder Beast
+3 Mind Control
+3 Sea Gate Oracle
+2 Pelakka Wurm
+4 Kozilek's Predator
+4 Llanowar Elves
+1 Domestication
+1 Frost Titan
+
+[Advanced]
+4 Copper Myr
+2 Alpha Tyrranax
+3 Precursor Golem
+3 Steel Hellkite *
+3 Bellowing Tanglewurm
+1 Molder Beast
+2 Contagion Clasp
+3 Mind Control
+3 Sea Gate Oracle
+1 Pelakka Wurm
+4 Kozilek's Predator
+4 Llanowar Elves
+2 Domestication
+1 Frost Titan
+2 Misty Rainforest
+
+[Expert]
+4 Copper Myr
+1 Alpha Tyrranax
+4 Precursor Golem
+3 Steel Hellkite
+3 Bellowing Tanglewurm
+2 Contagion Clasp
+1 Wurmcoil Engine *
+3 Mind Control
+3 Sea Gate Oracle
+2 Sphinx of Jwar Isle
+4 Kozilek's Predator
+4 Llanowar Elves
+1 Domestication
+1 Frost Titan
+3 Misty Rainforest
+
+[Champion]
+4 Copper Myr
+4 Precursor Golem
+3 Steel Hellkite
+2 Bellowing Tanglewurm
+1 Contagion Clasp
+4 Wurmcoil Engine *
+3 Mind Control
+2 Sphinx of Jwar Isle
+4 Kozilek's Predator
+4 Llanowar Elves
+2 Frost Titan
+2 Vengevine
+1 Avenger of Zendikar
+4 Misty Rainforest

@@ -1,0 +1,103 @@
+Name: Skies
+Plan: Fliers from turn two on (Stormfront Pegasus, Kemba's Skyguard, Serra Angel) race over the ground while cheap removal
+  keeps the other side small; Dragons and Angels end the game.
+Signature: Argent Sphinx (Beginner, Amateur), Steel Hellkite (Intermediate, Advanced), Linvala, Keeper of Silence (Expert, Champion)
+Colors: U | WU | WU | WU | WU | WU
+Lands: 24 | 24 | 24 | 22 | 18 | 16
+
+[Beginner]
+1 Argent Sphinx *
+2 Darkslick Drake
+4 Sky-Eel School
+3 Lumengrid Drake
+4 Silver Myr
+2 Perilous Myr
+2 Bonds of Quicksilver
+4 Narcolepsy
+4 Welkin Tern
+3 Sky Ruin Drake
+4 Skywatcher Adept
+2 Mind Control
+1 Sea Gate Oracle
+
+[Amateur]
+4 Kemba's Skyguard
+3 Arrest
+3 Sky-Eel School
+1 Steel Hellkite
+1 Argent Sphinx *
+2 Darkslick Drake
+2 Contagion Clasp
+2 Glimmerpoint Stag
+4 Journey to Nowhere
+4 Serra Angel
+4 Knight of Cliffhaven
+3 Stormfront Pegasus
+3 Mind Control
+
+[Intermediate]
+4 Kemba's Skyguard
+4 Arrest
+2 Contagion Clasp
+2 Steel Hellkite *
+2 Argent Sphinx
+2 Darkslick Drake
+2 Glimmerpoint Stag
+4 Journey to Nowhere
+4 Serra Angel
+3 Knight of Cliffhaven
+3 Stormfront Pegasus
+3 Mind Control
+1 Baneslayer Angel
+
+[Advanced]
+4 Kemba's Skyguard
+3 Arrest
+2 Contagion Clasp
+2 Steel Hellkite *
+3 Argent Sphinx
+2 Darkslick Drake
+2 Glimmerpoint Stag
+4 Journey to Nowhere
+4 Serra Angel
+3 Knight of Cliffhaven
+3 Stormfront Pegasus
+2 Mind Control
+1 Emeria Angel
+1 Baneslayer Angel
+2 Seachrome Coast
+
+[Expert]
+4 Kemba's Skyguard
+4 Arrest
+2 Contagion Clasp
+3 Steel Hellkite
+3 Argent Sphinx
+1 Darkslick Drake
+1 Indomitable Archangel
+4 Journey to Nowhere
+3 Serra Angel
+3 Knight of Cliffhaven
+2 Stormfront Pegasus
+2 Mind Control
+3 Emeria Angel
+1 Linvala, Keeper of Silence *
+3 Seachrome Coast
+3 Celestial Colonnade
+
+[Champion]
+4 Kemba's Skyguard
+3 Arrest
+1 Contagion Clasp
+3 Steel Hellkite
+3 Argent Sphinx
+2 Indomitable Archangel
+2 Wurmcoil Engine
+4 Journey to Nowhere
+2 Knight of Cliffhaven
+2 Mind Control
+3 Emeria Angel
+4 Baneslayer Angel
+3 Linvala, Keeper of Silence *
+4 Seachrome Coast
+4 Celestial Colonnade

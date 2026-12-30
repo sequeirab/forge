@@ -1,0 +1,104 @@
+Name: Grave Robbers
+Plan: Attrition midrange. Grasp of Darkness and Skinrender trade one for one, Gravedigger and Cadaver Imp bring the dead back,
+  and a few big threats end the game.
+Signature: Carnifex Demon (Beginner, Amateur), Steel Hellkite (Intermediate, Advanced), Vengevine (Expert, Champion)
+Colors: B | BG | BG | BG | BG | BG
+Lands: 24 | 24 | 24 | 22 | 21 | 20
+
+[Beginner]
+4 Grasp of Darkness
+1 Carnifex Demon *
+2 Skinrender
+2 Necrogen Scudder
+4 Perilous Myr
+2 Fume Spitter
+2 Blistergrub
+1 Moriok Reaver
+4 Gravedigger
+4 Cadaver Imp
+3 Vendetta
+3 Doom Blade
+2 Last Kiss
+2 Bala Ged Scorpion
+
+[Amateur]
+4 Skinrender
+4 Grasp of Darkness
+3 Necrogen Scudder
+2 Contagion Clasp
+3 Alpha Tyrranax
+1 Carnifex Demon *
+1 Steel Hellkite
+4 Vampire Nighthawk
+3 Gravedigger
+3 Cadaver Imp
+3 Kozilek's Predator
+3 Doom Blade
+2 Vendetta
+
+[Intermediate]
+4 Skinrender
+4 Grasp of Darkness
+3 Necrogen Scudder
+3 Contagion Clasp
+1 Alpha Tyrranax
+1 Carnifex Demon
+2 Steel Hellkite *
+4 Vampire Nighthawk
+3 Gravedigger
+3 Cadaver Imp
+3 Kozilek's Predator
+1 Doom Blade
+2 Vendetta
+1 Consuming Vapors
+1 Grave Titan
+
+[Advanced]
+4 Skinrender
+4 Grasp of Darkness
+3 Necrogen Scudder
+3 Contagion Clasp
+2 Carnifex Demon
+2 Steel Hellkite *
+4 Vampire Nighthawk
+3 Gravedigger
+2 Cadaver Imp
+3 Kozilek's Predator
+1 Doom Blade
+2 Vendetta
+2 Consuming Vapors
+1 Grave Titan
+2 Verdant Catacombs
+
+[Expert]
+4 Skinrender
+4 Grasp of Darkness
+2 Necrogen Scudder
+3 Contagion Clasp
+2 Carnifex Demon
+3 Steel Hellkite
+4 Vampire Nighthawk
+3 Gravedigger
+1 Cadaver Imp
+2 Kozilek's Predator
+2 Vendetta
+4 Consuming Vapors
+1 Grave Titan
+1 Vengevine *
+3 Verdant Catacombs
+
+[Champion]
+4 Skinrender
+4 Grasp of Darkness
+3 Contagion Clasp
+2 Carnifex Demon
+2 Steel Hellkite
+3 Wurmcoil Engine
+4 Vampire Nighthawk
+2 Gravedigger
+2 Kozilek's Predator
+1 Vendetta
+3 Consuming Vapors
+3 Grave Titan
+3 Vengevine *
+4 Verdant Catacombs

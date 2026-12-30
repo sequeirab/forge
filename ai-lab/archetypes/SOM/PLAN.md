@@ -1,9 +1,9 @@
 # Scars of Mirrodin stage: plan
 
 Fifth stage, after M11, Zendikar, Worldwake and Rise of the Eldrazi. Same process as `ai-lab/archetypes/ROE/`.
-Status: **waiting for approval** (written 2026-12-30). None of the 60 decks has been built.
+Status: roster approved 2026-12-30 (Grave Robbers stays, no Infect); decks being built.
 
-## Decisions (proposed)
+## Decisions (approved)
 
 - **Card pool**: Scars of Mirrodin (SOM), Rise of the Eldrazi, Worldwake, Zendikar and Magic 2011: 1,054 different
   non-basic cards, 229 of them from SOM (no reprints).
@@ -33,7 +33,7 @@ Each color has two Beginner archetypes; each of the ten color pairs is used once
 
 SOM has almost no Auras, lifegain, level-up creatures or Eldrazi, so those archetypes leave.
 
-### Open choice: Infect
+### Left out: Infect
 
 Infect (win with ten poison counters) is the best-known Scars theme, but it is not in the proposed roster:
 
@@ -42,8 +42,8 @@ Infect (win with ten poison counters) is the best-known Scars theme, but it is n
   `RolloutAttackPlanner`) counts life totals only. Two control decks gained about 30 points each when it played them;
   Infect gained nothing (table below).
 
-To include it, Infect would replace Grave Robbers as the black-green deck, and the ladder AIs would need an opt-in poison
-setting (stock AI unchanged). Recommended instead: wait for the next two sets, Mirrodin Besieged and New Phyrexia, which
+To include it later, Infect would replace Grave Robbers as the black-green deck, and the ladder AIs would need an opt-in poison
+setting (stock AI unchanged). Decision: wait for the next two sets, Mirrodin Besieged and New Phyrexia, which
 add more Infect cards.
 
 ## Can Forge's AI play Scars of Mirrodin?
