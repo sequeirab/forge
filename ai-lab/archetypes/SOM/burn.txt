@@ -71,15 +71,15 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Galvanic Blast
 4 Precursor Golem
 3 Perilous Myr
-2 Contagion Clasp
 3 Argent Sphinx
 2 Steel Hellkite
+2 Darkslick Drake
 4 Lightning Bolt
 3 Staggershock
 4 Flame Slash
+1 Sea Gate Oracle
 4 Mind Control
 2 Inferno Titan *
-1 Sea Gate Oracle
 3 Scalding Tarn
 
 [Champion]

@@ -69,16 +69,16 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Precursor Golem
 2 Steel Hellkite
 2 Bellowing Tanglewurm
-3 Contagion Clasp
+3 Perilous Myr
 2 Engulfing Slagwurm
 1 Wurmcoil Engine *
 4 Llanowar Elves
 4 Kozilek's Predator
 4 Mind Control
-3 Domestication
+2 Domestication
+2 Sea Gate Oracle
 1 Frost Titan
 1 Sphinx of Jwar Isle
-1 Pelakka Wurm
 3 Misty Rainforest
 
 [Champion]

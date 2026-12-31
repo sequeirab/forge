@@ -1,0 +1,18 @@
+[metadata]
+Name=Spellslinger Burn.B2
+Description=Burn away every early creature (Arc Trail and Staggershock take two each), let Mind Control handle the big ones, and finish with a few hard hitters or the last Lightning Bolts to the face.
+[Main]
+4 Precursor Golem|SOM
+4 Galvanic Blast|SOM
+4 Perilous Myr|SOM
+2 Argent Sphinx|SOM
+2 Steel Hellkite|SOM
+2 Darkslick Drake|SOM
+4 Staggershock|ROE
+4 Mind Control|M11
+2 Inferno Titan|M11
+4 Lightning Bolt|M11
+4 Flame Slash|ROE
+3 Scalding Tarn|ZEN
+9 Island|SOM
+12 Mountain|SOM

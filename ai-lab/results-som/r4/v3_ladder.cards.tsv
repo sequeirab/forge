@@ -1,0 +1,157 @@
+deck	card	drawn	drawn_wins	played	played_wins
+Attrition.A3.dck	Arrest	46	18	41	15
+Attrition.A3.dck	Baneslayer Angel	11	5	8	5
+Attrition.A3.dck	Carnifex Demon	32	16	22	15
+Attrition.A3.dck	Consuming Vapors	34	21	31	21
+Attrition.A3.dck	Drana, Kalastria Bloodchief	20	10	17	10
+Attrition.A3.dck	Grasp of Darkness	41	22	38	21
+Attrition.A3.dck	Grave Titan	15	8	10	7
+Attrition.A3.dck	Gravedigger	21	14	18	13
+Attrition.A3.dck	Journey to Nowhere	42	22	32	19
+Attrition.A3.dck	Marsh Flats	35	19	33	19
+Attrition.A3.dck	Necrogen Scudder	43	19	40	19
+Attrition.A3.dck	Plains	57	26	49	23
+Attrition.A3.dck	Serra Angel	35	19	18	13
+Attrition.A3.dck	Skinrender	46	23	25	15
+Attrition.A3.dck	Steel Hellkite	18	9	12	8
+Attrition.A3.dck	Swamp	60	27	60	27
+Attrition.A3.dck	Vampire Nighthawk	48	21	45	21
+Big Machines.M1.dck	Bellowing Tanglewurm	27	20	22	16
+Big Machines.M1.dck	Copper Myr	46	35	40	30
+Big Machines.M1.dck	Domestication	27	22	25	20
+Big Machines.M1.dck	Engulfing Slagwurm	34	26	14	11
+Big Machines.M1.dck	Forest	59	43	59	43
+Big Machines.M1.dck	Frost Titan	14	12	9	8
+Big Machines.M1.dck	Island	60	44	60	44
+Big Machines.M1.dck	Kozilek's Predator	44	32	34	23
+Big Machines.M1.dck	Llanowar Elves	49	38	45	34
+Big Machines.M1.dck	Mind Control	43	32	39	30
+Big Machines.M1.dck	Misty Rainforest	41	30	41	30
+Big Machines.M1.dck	Perilous Myr	36	24	32	21
+Big Machines.M1.dck	Precursor Golem	43	35	26	22
+Big Machines.M1.dck	Sea Gate Oracle	31	23	27	19
+Big Machines.M1.dck	Sphinx of Jwar Isle	22	17	17	13
+Big Machines.M1.dck	Steel Hellkite	37	27	32	25
+Big Machines.M1.dck	Wurmcoil Engine	21	12	17	10
+Big Machines.old.dck	Bellowing Tanglewurm	29	19	24	17
+Big Machines.old.dck	Contagion Clasp	48	29	38	19
+Big Machines.old.dck	Copper Myr	44	28	42	26
+Big Machines.old.dck	Domestication	38	24	35	23
+Big Machines.old.dck	Engulfing Slagwurm	23	15	11	6
+Big Machines.old.dck	Forest	60	38	59	38
+Big Machines.old.dck	Frost Titan	21	13	11	7
+Big Machines.old.dck	Island	60	38	58	37
+Big Machines.old.dck	Kozilek's Predator	41	27	35	23
+Big Machines.old.dck	Llanowar Elves	41	25	37	22
+Big Machines.old.dck	Mind Control	38	27	35	26
+Big Machines.old.dck	Misty Rainforest	42	25	40	25
+Big Machines.old.dck	Pelakka Wurm	14	8	11	6
+Big Machines.old.dck	Precursor Golem	43	28	30	22
+Big Machines.old.dck	Sphinx of Jwar Isle	18	13	11	8
+Big Machines.old.dck	Steel Hellkite	22	11	14	7
+Big Machines.old.dck	Wurmcoil Engine	17	13	12	10
+Spellslinger Burn.B1.dck	Argent Sphinx	41	30	38	28
+Spellslinger Burn.B1.dck	Darkslick Drake	33	25	24	18
+Spellslinger Burn.B1.dck	Flame Slash	45	32	39	27
+Spellslinger Burn.B1.dck	Galvanic Blast	44	30	43	30
+Spellslinger Burn.B1.dck	Inferno Titan	34	27	24	19
+Spellslinger Burn.B1.dck	Island	60	45	59	45
+Spellslinger Burn.B1.dck	Lightning Bolt	49	38	49	38
+Spellslinger Burn.B1.dck	Mind Control	43	32	33	26
+Spellslinger Burn.B1.dck	Mountain	60	45	60	45
+Spellslinger Burn.B1.dck	Perilous Myr	39	28	36	25
+Spellslinger Burn.B1.dck	Precursor Golem	45	36	33	28
+Spellslinger Burn.B1.dck	Scalding Tarn	42	29	41	28
+Spellslinger Burn.B1.dck	Sea Gate Oracle	19	16	18	15
+Spellslinger Burn.B1.dck	Staggershock	32	22	32	22
+Spellslinger Burn.B1.dck	Steel Hellkite	24	18	17	13
+Spellslinger Burn.B2.dck	Argent Sphinx	29	13	26	12
+Spellslinger Burn.B2.dck	Darkslick Drake	30	14	27	14
+Spellslinger Burn.B2.dck	Flame Slash	43	22	42	21
+Spellslinger Burn.B2.dck	Galvanic Blast	44	26	39	25
+Spellslinger Burn.B2.dck	Inferno Titan	31	17	15	12
+Spellslinger Burn.B2.dck	Island	60	34	59	33
+Spellslinger Burn.B2.dck	Lightning Bolt	45	27	43	26
+Spellslinger Burn.B2.dck	Mind Control	44	26	33	22
+Spellslinger Burn.B2.dck	Mountain	60	34	59	34
+Spellslinger Burn.B2.dck	Perilous Myr	40	23	36	20
+Spellslinger Burn.B2.dck	Precursor Golem	41	24	31	20
+Spellslinger Burn.B2.dck	Scalding Tarn	45	25	44	25
+Spellslinger Burn.B2.dck	Staggershock	42	21	39	21
+Spellslinger Burn.B2.dck	Steel Hellkite	30	18	23	16
+Spellslinger Burn.old.dck	Argent Sphinx	40	23	35	19
+Spellslinger Burn.old.dck	Contagion Clasp	27	13	22	8
+Spellslinger Burn.old.dck	Flame Slash	43	26	41	24
+Spellslinger Burn.old.dck	Galvanic Blast	40	23	37	22
+Spellslinger Burn.old.dck	Inferno Titan	35	22	17	11
+Spellslinger Burn.old.dck	Island	59	32	59	32
+Spellslinger Burn.old.dck	Lightning Bolt	43	23	43	23
+Spellslinger Burn.old.dck	Mind Control	40	23	31	20
+Spellslinger Burn.old.dck	Mountain	60	33	60	33
+Spellslinger Burn.old.dck	Perilous Myr	34	17	32	16
+Spellslinger Burn.old.dck	Precursor Golem	45	26	36	22
+Spellslinger Burn.old.dck	Scalding Tarn	41	20	38	19
+Spellslinger Burn.old.dck	Sea Gate Oracle	17	9	16	8
+Spellslinger Burn.old.dck	Staggershock	42	23	39	22
+Spellslinger Burn.old.dck	Steel Hellkite	26	13	17	7
+Steel Legion.S4.dck	Arid Mesa	38	22	36	21
+Steel Legion.S4.dck	Arrest	31	19	28	17
+Steel Legion.S4.dck	Baneslayer Angel	26	16	21	14
+Steel Legion.S4.dck	Etched Champion	24	13	24	13
+Steel Legion.S4.dck	Galvanic Blast	40	26	35	24
+Steel Legion.S4.dck	Glint Hawk Idol	37	26	35	24
+Steel Legion.S4.dck	Journey to Nowhere	48	34	44	31
+Steel Legion.S4.dck	Kor Skyfisher	15	9	9	7
+Steel Legion.S4.dck	Lightning Bolt	34	20	33	19
+Steel Legion.S4.dck	Memnite	44	28	44	28
+Steel Legion.S4.dck	Mountain	56	35	44	28
+Steel Legion.S4.dck	Plains	60	39	60	39
+Steel Legion.S4.dck	Precursor Golem	33	22	28	20
+Steel Legion.S4.dck	Snapsail Glider	44	25	42	23
+Steel Legion.S4.dck	Tempered Steel	46	32	46	32
+Vampire Horde.V1.dck	Blackcleave Cliffs	42	14	42	14
+Vampire Horde.V1.dck	Bleak Coven Vampires	45	18	28	8
+Vampire Horde.V1.dck	Blistergrub	11	6	11	6
+Vampire Horde.V1.dck	Dragonskull Summit	42	17	42	17
+Vampire Horde.V1.dck	Drana, Kalastria Bloodchief	42	17	37	17
+Vampire Horde.V1.dck	Galvanic Blast	43	14	34	13
+Vampire Horde.V1.dck	Gatekeeper of Malakir	37	17	36	16
+Vampire Horde.V1.dck	Grasp of Darkness	43	17	42	17
+Vampire Horde.V1.dck	Kalastria Highborn	40	17	39	16
+Vampire Horde.V1.dck	Mountain	17	10	17	10
+Vampire Horde.V1.dck	Nirkana Revenant	25	7	11	2
+Vampire Horde.V1.dck	Skinrender	43	14	33	8
+Vampire Horde.V1.dck	Steel Hellkite	11	6	9	6
+Vampire Horde.V1.dck	Swamp	60	23	60	23
+Vampire Horde.V1.dck	Vampire Nighthawk	40	16	37	15
+Vampire Horde.V2.dck	Blackcleave Cliffs	42	25	42	25
+Vampire Horde.V2.dck	Bleak Coven Vampires	43	25	22	12
+Vampire Horde.V2.dck	Dragonskull Summit	41	25	41	25
+Vampire Horde.V2.dck	Drana, Kalastria Bloodchief	47	31	39	28
+Vampire Horde.V2.dck	Galvanic Blast	46	27	32	19
+Vampire Horde.V2.dck	Gatekeeper of Malakir	46	29	46	29
+Vampire Horde.V2.dck	Grasp of Darkness	45	29	42	26
+Vampire Horde.V2.dck	Mountain	17	8	17	8
+Vampire Horde.V2.dck	Nirkana Revenant	25	13	9	5
+Vampire Horde.V2.dck	Precursor Golem	45	29	17	11
+Vampire Horde.V2.dck	Skinrender	45	27	34	20
+Vampire Horde.V2.dck	Steel Hellkite	19	9	8	3
+Vampire Horde.V2.dck	Swamp	60	36	60	36
+Vampire Horde.V2.dck	Vampire Nighthawk	44	25	42	23
+Vampire Horde.V2.dck	Vendetta	18	12	10	8
+Vampire Horde.old.dck	Blackcleave Cliffs	34	19	34	19
+Vampire Horde.old.dck	Bleak Coven Vampires	38	20	23	12
+Vampire Horde.old.dck	Contagion Clasp	25	14	19	9
+Vampire Horde.old.dck	Dragonskull Summit	36	19	36	19
+Vampire Horde.old.dck	Drana, Kalastria Bloodchief	44	24	38	23
+Vampire Horde.old.dck	Galvanic Blast	46	23	34	18
+Vampire Horde.old.dck	Gatekeeper of Malakir	36	21	34	20
+Vampire Horde.old.dck	Grasp of Darkness	41	22	40	21
+Vampire Horde.old.dck	Kalastria Highborn	42	23	36	21
+Vampire Horde.old.dck	Mountain	16	8	16	8
+Vampire Horde.old.dck	Nirkana Revenant	27	12	17	5
+Vampire Horde.old.dck	Skinrender	40	21	29	14
+Vampire Horde.old.dck	Steel Hellkite	22	13	17	10
+Vampire Horde.old.dck	Swamp	60	31	60	31
+Vampire Horde.old.dck	Vampire Nighthawk	39	19	39	19
+Vampire Horde.old.dck	Vendetta	18	12	11	7

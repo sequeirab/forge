@@ -66,14 +66,14 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Expert]
 4 Tempered Steel *
 2 Etched Champion
+3 Precursor Golem
 4 Memnite
 3 Glint Hawk Idol
-2 Snapsail Glider
+4 Snapsail Glider
 4 Galvanic Blast
-3 Student of Warfare
+3 Arrest
 4 Journey to Nowhere
-4 Kor Skyfisher
-2 Serra Angel
+1 Kor Skyfisher
 2 Lightning Bolt
 2 Baneslayer Angel
 3 Arid Mesa

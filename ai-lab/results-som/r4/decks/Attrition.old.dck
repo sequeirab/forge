@@ -1,0 +1,22 @@
+[metadata]
+Name=Attrition.old
+Description=Remove every threat one for one (Journey to Nowhere, Arrest, Grasp of Darkness), get ahead with creatures that do two jobs (Skinrender, Gravedigger, Vampire Nighthawk), then win in the air.
+[Main]
+4 Skinrender|SOM
+4 Grasp of Darkness|SOM
+4 Arrest|SOM
+2 Contagion Clasp|SOM
+2 Carnifex Demon|SOM
+1 Steel Hellkite|SOM
+1 Necrogen Scudder|SOM
+4 Vampire Nighthawk|ZEN
+4 Journey to Nowhere|ZEN
+2 Vendetta|ROE
+1 Serra Angel|M11
+4 Consuming Vapors|ROE
+1 Drana, Kalastria Bloodchief|ROE
+1 Baneslayer Angel|M11
+1 Grave Titan|M11
+3 Marsh Flats|ZEN
+5 Plains|SOM
+16 Swamp|SOM

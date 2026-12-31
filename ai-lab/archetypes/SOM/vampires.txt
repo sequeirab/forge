@@ -69,13 +69,12 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 4 Grasp of Darkness
 4 Skinrender
 4 Galvanic Blast
-3 Bleak Coven Vampires
-2 Contagion Clasp
+4 Bleak Coven Vampires
+4 Precursor Golem
 1 Steel Hellkite
 4 Vampire Nighthawk
-3 Gatekeeper of Malakir
+4 Gatekeeper of Malakir
 4 Drana, Kalastria Bloodchief
-4 Kalastria Highborn
 1 Vendetta
 2 Nirkana Revenant *
 3 Blackcleave Cliffs
