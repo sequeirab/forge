@@ -7,17 +7,16 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 
 [Beginner]
 1 Contagion Engine *
-2 Contagion Clasp
+1 Contagion Clasp
 4 Perilous Myr
 4 Sky-Eel School
-3 Snapsail Glider
 4 Lumengrid Drake
+4 Neurok Invisimancer
 4 Narcolepsy
 4 Welkin Tern
-4 Sea Gate Oracle
-3 Frostwind Invoker
-1 Sky Ruin Drake
-2 Mind Control
+3 Sky Ruin Drake
+4 Frostwind Invoker
+3 Mind Control
 
 [Amateur]
 4 Skinrender

@@ -4,18 +4,18 @@ Description=Mana creatures (Copper Myr, Llanowar Elves) put 6/5 and 7/7 bodies o
 [Main]
 4 Copper Myr|SOM
 4 Precursor Golem|SOM
-2 Engulfing Slagwurm|SOM
+2 Steel Hellkite|SOM
 4 Arrest|SOM
-3 Bellowing Tanglewurm|SOM
-1 Molder Beast|SOM
+2 Bellowing Tanglewurm|SOM
+2 Glimmerpoint Stag|SOM
 4 Llanowar Elves|M11
 4 Journey to Nowhere|ZEN
 4 Kozilek's Predator|ROE
 2 Obstinate Baloth|M11
-2 Pelakka Wurm|ROE
+2 Serra Angel|M11
 1 Vengevine|ROE
 1 Avenger of Zendikar|WWK
 3 Razorverge Thicket|SOM
 3 Sunpetal Grove|M11
-14 Forest|SOM
-4 Plains|SOM
+10 Forest|SOM
+8 Plains|SOM

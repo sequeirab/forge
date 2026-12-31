@@ -52,30 +52,31 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 [Advanced]
 4 Copper Myr
 4 Precursor Golem
-2 Engulfing Slagwurm *
+1 Engulfing Slagwurm *
 4 Arrest
 3 Bellowing Tanglewurm
-1 Molder Beast
+2 Glimmerpoint Stag
 4 Llanowar Elves
 4 Journey to Nowhere
 4 Kozilek's Predator
-3 Pelakka Wurm
+2 Pelakka Wurm
 2 Serra Angel
+1 Obstinate Baloth
 1 Vengevine
 2 Razorverge Thicket
 
 [Expert]
 4 Copper Myr
 4 Precursor Golem
-2 Engulfing Slagwurm
+2 Steel Hellkite
 4 Arrest
-3 Bellowing Tanglewurm
-1 Molder Beast
+2 Bellowing Tanglewurm
+2 Glimmerpoint Stag
 4 Llanowar Elves
 4 Journey to Nowhere
 4 Kozilek's Predator
 2 Obstinate Baloth
-2 Pelakka Wurm
+2 Serra Angel
 1 Vengevine
 1 Avenger of Zendikar *
 3 Razorverge Thicket
@@ -84,16 +85,14 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 [Champion]
 4 Copper Myr
 4 Precursor Golem
-1 Engulfing Slagwurm
 4 Arrest
-2 Bellowing Tanglewurm
-1 Steel Hellkite
-2 Wurmcoil Engine
+3 Wurmcoil Engine
+2 Steel Hellkite
+1 Glimmerpoint Stag
 4 Llanowar Elves
 4 Journey to Nowhere
 4 Vengevine
 4 Baneslayer Angel
-1 Obstinate Baloth
-1 Avenger of Zendikar *
+2 Avenger of Zendikar *
 4 Razorverge Thicket
 4 Sunpetal Grove

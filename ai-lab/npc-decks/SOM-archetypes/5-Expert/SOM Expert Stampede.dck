@@ -4,10 +4,9 @@ Description=Big attackers every turn, and Bellowing Tanglewurm makes the green o
 [Main]
 4 Copper Myr|SOM
 4 Precursor Golem|SOM
-4 Galvanic Blast|SOM
-2 Bellowing Tanglewurm|SOM
-1 Steel Hellkite|SOM
-1 Engulfing Slagwurm|SOM
+3 Galvanic Blast|SOM
+3 Bellowing Tanglewurm|SOM
+2 Steel Hellkite|SOM
 2 Molder Beast|SOM
 4 Llanowar Elves|M11
 4 Kozilek's Predator|ROE
@@ -16,6 +15,6 @@ Description=Big attackers every turn, and Bellowing Tanglewurm makes the green o
 2 Inferno Titan|M11
 1 Obstinate Baloth|M11
 3 Copperline Gorge|SOM
-3 Rootbound Crag|M11
+3 Raging Ravine|WWK
 8 Mountain|SOM
 10 Forest|SOM

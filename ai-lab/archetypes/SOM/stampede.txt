@@ -7,18 +7,17 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 
 [Beginner]
 4 Iron Myr
-4 Saberclaw Golem
+4 Flameborn Hellion
+3 Saberclaw Golem
 4 Perilous Myr
 1 Hoard-Smelter Dragon *
-2 Flameborn Hellion
-1 Galvanic Blast
-2 Arc Trail
+2 Blade-Tribe Berserkers
 4 Lightning Bolt
 4 Flame Slash
 4 Staggershock
 2 Chandra's Outrage
-2 Emrakul's Hatcher
-2 Cunning Sparkmage
+2 Canyon Minotaur
+2 Fiery Hellhound
 
 [Amateur]
 4 Alpha Tyrranax
@@ -68,10 +67,9 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 [Expert]
 4 Copper Myr
 4 Precursor Golem
-4 Galvanic Blast
-2 Bellowing Tanglewurm
-1 Steel Hellkite
-1 Engulfing Slagwurm
+3 Galvanic Blast
+3 Bellowing Tanglewurm
+2 Steel Hellkite
 2 Molder Beast
 4 Llanowar Elves
 4 Kozilek's Predator
@@ -80,20 +78,18 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 2 Inferno Titan *
 1 Obstinate Baloth
 3 Copperline Gorge
-3 Rootbound Crag
+3 Raging Ravine
 
 [Champion]
 4 Copper Myr
 4 Precursor Golem
 4 Galvanic Blast
 3 Wurmcoil Engine
-2 Bellowing Tanglewurm
-1 Engulfing Slagwurm
+3 Steel Hellkite
 4 Llanowar Elves
-2 Flame Slash
-4 Lightning Bolt
+4 Kozilek's Predator
+2 Lightning Bolt
 4 Vengevine
-3 Inferno Titan *
-1 Obstinate Baloth
+4 Inferno Titan *
 4 Copperline Gorge
-4 Rootbound Crag
+4 Raging Ravine

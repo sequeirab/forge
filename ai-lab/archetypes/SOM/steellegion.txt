@@ -1,7 +1,7 @@
 Name: Steel Legion
 Plan: Cheap artifact creatures attack from turn one (Memnite, Glint Hawk Idol, Snapsail Glider), and Tempered Steel makes
   every one of them two sizes bigger. Galvanic Blast and Journey to Nowhere clear the way.
-Signature: Tempered Steel (all levels; one copy at Beginner, four from Advanced on)
+Signature: Tempered Steel (all levels; one copy at Beginner, four from Expert on)
 Colors: W | RW | RW | RW | RW | RW
 Lands: 24 | 24 | 24 | 22 | 21 | 20
 
@@ -48,17 +48,18 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 1 Baneslayer Angel
 
 [Advanced]
-4 Tempered Steel *
+3 Tempered Steel *
 4 Memnite
 4 Glint Hawk Idol
+3 Auriok Sunchaser
 2 Chrome Steed
-2 Snapsail Glider
-4 Galvanic Blast
-2 Student of Warfare
+2 Galvanic Blast
+3 Student of Warfare
 4 Journey to Nowhere
-4 Kor Skyfisher
-3 Serra Angel
-2 Lightning Bolt
+3 Kor Skyfisher
+2 Serra Angel
+3 Lightning Bolt
+2 Oust
 1 Baneslayer Angel
 2 Arid Mesa
 

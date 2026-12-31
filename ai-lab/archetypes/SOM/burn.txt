@@ -6,17 +6,17 @@ Colors: R | UR | UR | UR | UR | UR
 Lands: 24 | 24 | 24 | 22 | 21 | 20
 
 [Beginner]
-4 Galvanic Blast
+3 Galvanic Blast
 1 Kuldotha Phoenix *
 4 Perilous Myr
 4 Arc Trail
 3 Saberclaw Golem
-2 Vulshok Replica
+3 Flameborn Hellion
 4 Lightning Bolt
 4 Flame Slash
 4 Staggershock
-3 Kiln Fiend
-3 Chandra's Outrage
+4 Kiln Fiend
+2 Chandra's Outrage
 
 [Amateur]
 4 Arc Trail

@@ -7,18 +7,17 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 
 [Beginner]
 4 Copper Myr
-3 Chrome Steed
 1 Precursor Golem *
 4 Alpha Tyrranax
 4 Molder Beast
-2 Bellowing Tanglewurm
+3 Bellowing Tanglewurm
+2 Wall of Tanglecord
 4 Llanowar Elves
 4 Kozilek's Predator
 4 Nest Invader
-1 Pelakka Wurm
 1 Leatherback Baloth
-2 Gnarlid Pack
-2 Territorial Baloth
+4 Gnarlid Pack
+1 Ondu Giant
 
 [Amateur]
 4 Copper Myr
@@ -54,14 +53,14 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 4 Copper Myr
 4 Precursor Golem
 2 Steel Hellkite *
-3 Bellowing Tanglewurm
-3 Contagion Clasp
-2 Alpha Tyrranax
+2 Bellowing Tanglewurm
+2 Darkslick Drake
+4 Perilous Myr
 4 Llanowar Elves
 4 Kozilek's Predator
 4 Mind Control
 2 Domestication
-3 Pelakka Wurm
+3 Sea Gate Oracle
 1 Frost Titan
 2 Misty Rainforest
 

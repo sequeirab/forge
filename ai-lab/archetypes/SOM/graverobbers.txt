@@ -8,18 +8,16 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Beginner]
 4 Grasp of Darkness
 1 Carnifex Demon *
-2 Skinrender
-2 Necrogen Scudder
+4 Skinrender
+3 Blistergrub
 4 Perilous Myr
-2 Fume Spitter
-2 Blistergrub
-1 Moriok Reaver
-4 Gravedigger
+2 Moriok Reaver
 4 Cadaver Imp
+4 Gravedigger
 3 Vendetta
-3 Doom Blade
+4 Doom Blade
 2 Last Kiss
-2 Bala Ged Scorpion
+1 Quag Vampires
 
 [Amateur]
 4 Skinrender
@@ -62,9 +60,8 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 2 Steel Hellkite *
 4 Vampire Nighthawk
 3 Gravedigger
-2 Cadaver Imp
 3 Kozilek's Predator
-1 Doom Blade
+3 Doom Blade
 2 Vendetta
 2 Consuming Vapors
 1 Grave Titan
