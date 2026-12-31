@@ -1,0 +1,101 @@
+deck,opponent,wins,losses
+SOM Advanced Attrition.dck,SOM Intermediate Attrition.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Beasts.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Big Machines.dck,1,3
+SOM Advanced Attrition.dck,SOM Intermediate Contagion.dck,1,3
+SOM Advanced Attrition.dck,SOM Intermediate Grave Robbers.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Spellslinger Burn.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Stampede.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Steel Legion.dck,3,1
+SOM Advanced Attrition.dck,SOM Intermediate Vampire Horde.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Attrition.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Beasts.dck,4,0
+SOM Advanced Beasts.dck,SOM Intermediate Big Machines.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Contagion.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Grave Robbers.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Spellslinger Burn.dck,2,2
+SOM Advanced Beasts.dck,SOM Intermediate Stampede.dck,3,1
+SOM Advanced Beasts.dck,SOM Intermediate Steel Legion.dck,1,3
+SOM Advanced Beasts.dck,SOM Intermediate Vampire Horde.dck,2,2
+SOM Advanced Big Machines.dck,SOM Intermediate Attrition.dck,2,2
+SOM Advanced Big Machines.dck,SOM Intermediate Beasts.dck,4,0
+SOM Advanced Big Machines.dck,SOM Intermediate Big Machines.dck,3,1
+SOM Advanced Big Machines.dck,SOM Intermediate Contagion.dck,4,0
+SOM Advanced Big Machines.dck,SOM Intermediate Grave Robbers.dck,3,1
+SOM Advanced Big Machines.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Big Machines.dck,SOM Intermediate Spellslinger Burn.dck,2,2
+SOM Advanced Big Machines.dck,SOM Intermediate Stampede.dck,3,1
+SOM Advanced Big Machines.dck,SOM Intermediate Steel Legion.dck,2,2
+SOM Advanced Big Machines.dck,SOM Intermediate Vampire Horde.dck,3,1
+SOM Advanced Contagion.dck,SOM Intermediate Attrition.dck,2,2
+SOM Advanced Contagion.dck,SOM Intermediate Beasts.dck,2,2
+SOM Advanced Contagion.dck,SOM Intermediate Big Machines.dck,1,3
+SOM Advanced Contagion.dck,SOM Intermediate Contagion.dck,2,2
+SOM Advanced Contagion.dck,SOM Intermediate Grave Robbers.dck,1,3
+SOM Advanced Contagion.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Contagion.dck,SOM Intermediate Spellslinger Burn.dck,2,2
+SOM Advanced Contagion.dck,SOM Intermediate Stampede.dck,2,2
+SOM Advanced Contagion.dck,SOM Intermediate Steel Legion.dck,2,2
+SOM Advanced Contagion.dck,SOM Intermediate Vampire Horde.dck,1,3
+SOM Advanced Grave Robbers.dck,SOM Intermediate Attrition.dck,1,3
+SOM Advanced Grave Robbers.dck,SOM Intermediate Beasts.dck,3,1
+SOM Advanced Grave Robbers.dck,SOM Intermediate Big Machines.dck,3,1
+SOM Advanced Grave Robbers.dck,SOM Intermediate Contagion.dck,2,2
+SOM Advanced Grave Robbers.dck,SOM Intermediate Grave Robbers.dck,3,1
+SOM Advanced Grave Robbers.dck,SOM Intermediate Skies.dck,4,0
+SOM Advanced Grave Robbers.dck,SOM Intermediate Spellslinger Burn.dck,4,0
+SOM Advanced Grave Robbers.dck,SOM Intermediate Stampede.dck,2,2
+SOM Advanced Grave Robbers.dck,SOM Intermediate Steel Legion.dck,3,1
+SOM Advanced Grave Robbers.dck,SOM Intermediate Vampire Horde.dck,3,1
+SOM Advanced Skies.dck,SOM Intermediate Attrition.dck,2,2
+SOM Advanced Skies.dck,SOM Intermediate Beasts.dck,2,2
+SOM Advanced Skies.dck,SOM Intermediate Big Machines.dck,3,1
+SOM Advanced Skies.dck,SOM Intermediate Contagion.dck,1,3
+SOM Advanced Skies.dck,SOM Intermediate Grave Robbers.dck,2,2
+SOM Advanced Skies.dck,SOM Intermediate Skies.dck,2,2
+SOM Advanced Skies.dck,SOM Intermediate Spellslinger Burn.dck,3,1
+SOM Advanced Skies.dck,SOM Intermediate Stampede.dck,4,0
+SOM Advanced Skies.dck,SOM Intermediate Steel Legion.dck,0,4
+SOM Advanced Skies.dck,SOM Intermediate Vampire Horde.dck,1,3
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Attrition.dck,3,1
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Beasts.dck,1,3
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Big Machines.dck,0,4
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Contagion.dck,3,1
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Grave Robbers.dck,1,3
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Spellslinger Burn.dck,1,3
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Stampede.dck,3,1
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Steel Legion.dck,2,2
+SOM Advanced Spellslinger Burn.dck,SOM Intermediate Vampire Horde.dck,3,1
+SOM Advanced Stampede.dck,SOM Intermediate Attrition.dck,3,1
+SOM Advanced Stampede.dck,SOM Intermediate Beasts.dck,2,2
+SOM Advanced Stampede.dck,SOM Intermediate Big Machines.dck,2,2
+SOM Advanced Stampede.dck,SOM Intermediate Contagion.dck,3,1
+SOM Advanced Stampede.dck,SOM Intermediate Grave Robbers.dck,2,2
+SOM Advanced Stampede.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Stampede.dck,SOM Intermediate Spellslinger Burn.dck,1,3
+SOM Advanced Stampede.dck,SOM Intermediate Stampede.dck,2,2
+SOM Advanced Stampede.dck,SOM Intermediate Steel Legion.dck,2,2
+SOM Advanced Stampede.dck,SOM Intermediate Vampire Horde.dck,4,0
+SOM Advanced Steel Legion.dck,SOM Intermediate Attrition.dck,2,2
+SOM Advanced Steel Legion.dck,SOM Intermediate Beasts.dck,4,0
+SOM Advanced Steel Legion.dck,SOM Intermediate Big Machines.dck,1,3
+SOM Advanced Steel Legion.dck,SOM Intermediate Contagion.dck,1,3
+SOM Advanced Steel Legion.dck,SOM Intermediate Grave Robbers.dck,2,2
+SOM Advanced Steel Legion.dck,SOM Intermediate Skies.dck,3,1
+SOM Advanced Steel Legion.dck,SOM Intermediate Spellslinger Burn.dck,2,2
+SOM Advanced Steel Legion.dck,SOM Intermediate Stampede.dck,4,0
+SOM Advanced Steel Legion.dck,SOM Intermediate Steel Legion.dck,2,2
+SOM Advanced Steel Legion.dck,SOM Intermediate Vampire Horde.dck,2,2
+SOM Advanced Vampire Horde.dck,SOM Intermediate Attrition.dck,3,1
+SOM Advanced Vampire Horde.dck,SOM Intermediate Beasts.dck,3,1
+SOM Advanced Vampire Horde.dck,SOM Intermediate Big Machines.dck,3,1
+SOM Advanced Vampire Horde.dck,SOM Intermediate Contagion.dck,3,1
+SOM Advanced Vampire Horde.dck,SOM Intermediate Grave Robbers.dck,2,2
+SOM Advanced Vampire Horde.dck,SOM Intermediate Skies.dck,4,0
+SOM Advanced Vampire Horde.dck,SOM Intermediate Spellslinger Burn.dck,2,2
+SOM Advanced Vampire Horde.dck,SOM Intermediate Stampede.dck,0,4
+SOM Advanced Vampire Horde.dck,SOM Intermediate Steel Legion.dck,2,2
+SOM Advanced Vampire Horde.dck,SOM Intermediate Vampire Horde.dck,2,2
