@@ -70,18 +70,18 @@ Lands: 24 | 24 | 24 | 22 | 21 | 20
 [Expert]
 4 Skinrender
 4 Grasp of Darkness
-1 Contagion Clasp
+4 Arrest
+2 Contagion Clasp
 2 Carnifex Demon
-2 Steel Hellkite
-1 Precursor Golem
-3 Arrest
-1 Wurmcoil Engine
+1 Steel Hellkite
+1 Necrogen Scudder
 4 Vampire Nighthawk
 4 Journey to Nowhere
-3 Vendetta
-2 Serra Angel
-3 Consuming Vapors
-1 Emeria Angel
+2 Vendetta
+1 Serra Angel
+4 Consuming Vapors
+1 Drana, Kalastria Bloodchief
+1 Baneslayer Angel
 1 Grave Titan *
 3 Marsh Flats
 

@@ -6,19 +6,19 @@ Colors: R | RG | RG | RG | RG | RG
 Lands: 24 | 24 | 24 | 22 | 18 | 16
 
 [Beginner]
-4 Galvanic Blast
 4 Iron Myr
-3 Saberclaw Golem
-3 Perilous Myr
+4 Saberclaw Golem
+4 Perilous Myr
 1 Hoard-Smelter Dragon *
+2 Flameborn Hellion
+1 Galvanic Blast
 2 Arc Trail
-1 Flameborn Hellion
 4 Lightning Bolt
 4 Flame Slash
-3 Staggershock
+4 Staggershock
 2 Chandra's Outrage
-3 Emrakul's Hatcher
-2 Fire Servant
+2 Emrakul's Hatcher
+2 Cunning Sparkmage
 
 [Amateur]
 4 Alpha Tyrranax
@@ -51,49 +51,49 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 1 Inferno Titan
 
 [Advanced]
-1 Alpha Tyrranax
-4 Bellowing Tanglewurm
-2 Molder Beast
-3 Precursor Golem *
-2 Engulfing Slagwurm
-1 Steel Hellkite
 4 Copper Myr
-1 Galvanic Blast
+4 Precursor Golem *
+3 Galvanic Blast
+3 Bellowing Tanglewurm
+2 Engulfing Slagwurm
+2 Molder Beast
+4 Llanowar Elves
 4 Kozilek's Predator
 2 Nest Invader
-4 Flame Slash
-3 Lightning Bolt
-4 Llanowar Elves
+3 Flame Slash
+4 Lightning Bolt
 1 Inferno Titan
 2 Copperline Gorge
 
 [Expert]
-1 Alpha Tyrranax
-4 Bellowing Tanglewurm
-4 Precursor Golem
-2 Engulfing Slagwurm
-2 Steel Hellkite
-1 Hoard-Smelter Dragon
 4 Copper Myr
-4 Kozilek's Predator
-4 Flame Slash
-4 Lightning Bolt
+4 Precursor Golem
+4 Galvanic Blast
+2 Bellowing Tanglewurm
+1 Steel Hellkite
+1 Engulfing Slagwurm
+2 Molder Beast
 4 Llanowar Elves
+4 Kozilek's Predator
+3 Flame Slash
+4 Lightning Bolt
 2 Inferno Titan *
+1 Obstinate Baloth
 3 Copperline Gorge
 3 Rootbound Crag
 
 [Champion]
-4 Bellowing Tanglewurm
-4 Precursor Golem
-1 Engulfing Slagwurm
-2 Steel Hellkite
-3 Wurmcoil Engine
 4 Copper Myr
-3 Kozilek's Predator
-4 Flame Slash
+4 Precursor Golem
+4 Galvanic Blast
+3 Wurmcoil Engine
+2 Bellowing Tanglewurm
+1 Engulfing Slagwurm
 4 Llanowar Elves
-3 Vengevine
-4 Inferno Titan *
+2 Flame Slash
+4 Lightning Bolt
+4 Vengevine
+3 Inferno Titan *
+1 Obstinate Baloth
 4 Copperline Gorge
 4 Rootbound Crag

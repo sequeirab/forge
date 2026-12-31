@@ -3,19 +3,17 @@ Name=SOM Advanced Big Machines
 Description=Mana Myr and Elves pay for huge artifact creatures: three Golems for five mana, a Dragon that wipes the board for six. Mind Control takes whatever could stop them.
 [Main]
 4 Copper Myr|SOM
-2 Alpha Tyrranax|SOM
-3 Precursor Golem|SOM
-3 Steel Hellkite|SOM
+4 Precursor Golem|SOM
+2 Steel Hellkite|SOM
 3 Bellowing Tanglewurm|SOM
-1 Molder Beast|SOM
-2 Contagion Clasp|SOM
-3 Mind Control|M11
-3 Sea Gate Oracle|ROE
-1 Pelakka Wurm|ROE
-4 Kozilek's Predator|ROE
+3 Contagion Clasp|SOM
+2 Alpha Tyrranax|SOM
 4 Llanowar Elves|M11
+4 Kozilek's Predator|ROE
+4 Mind Control|M11
 2 Domestication|ROE
+3 Pelakka Wurm|ROE
 1 Frost Titan|M11
 2 Misty Rainforest|ZEN
-13 Forest|SOM
-9 Island|SOM
+14 Forest|SOM
+8 Island|SOM

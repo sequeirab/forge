@@ -2,20 +2,18 @@
 Name=SOM Advanced Stampede
 Description=Big attackers every turn, and Bellowing Tanglewurm makes the green ones very hard to block. Cheap burn removes the few blockers that are left.
 [Main]
-1 Alpha Tyrranax|SOM
-4 Bellowing Tanglewurm|SOM
-2 Molder Beast|SOM
-3 Precursor Golem|SOM
-2 Engulfing Slagwurm|SOM
-1 Steel Hellkite|SOM
 4 Copper Myr|SOM
-1 Galvanic Blast|SOM
+4 Precursor Golem|SOM
+3 Galvanic Blast|SOM
+3 Bellowing Tanglewurm|SOM
+2 Engulfing Slagwurm|SOM
+2 Molder Beast|SOM
+4 Llanowar Elves|M11
 4 Kozilek's Predator|ROE
 2 Nest Invader|ROE
-4 Flame Slash|ROE
-3 Lightning Bolt|M11
-4 Llanowar Elves|M11
+3 Flame Slash|ROE
+4 Lightning Bolt|M11
 1 Inferno Titan|M11
 2 Copperline Gorge|SOM
-6 Mountain|SOM
-16 Forest|SOM
+8 Mountain|SOM
+14 Forest|SOM

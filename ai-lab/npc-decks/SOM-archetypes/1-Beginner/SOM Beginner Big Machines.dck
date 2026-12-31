@@ -3,15 +3,16 @@ Name=SOM Beginner Big Machines
 Description=Mana Myr and Elves pay for huge artifact creatures: three Golems for five mana, a Dragon that wipes the board for six. Mind Control takes whatever could stop them.
 [Main]
 4 Copper Myr|SOM
-3 Perilous Myr|SOM
 3 Chrome Steed|SOM
 1 Precursor Golem|SOM
 4 Alpha Tyrranax|SOM
-3 Molder Beast|SOM
+4 Molder Beast|SOM
+2 Bellowing Tanglewurm|SOM
 4 Llanowar Elves|M11
 4 Kozilek's Predator|ROE
-3 Nest Invader|ROE
-3 Stomper Cub|ROE
-2 Pelakka Wurm|ROE
-2 Leatherback Baloth|WWK
+4 Nest Invader|ROE
+1 Pelakka Wurm|ROE
+1 Leatherback Baloth|WWK
+2 Gnarlid Pack|WWK
+2 Territorial Baloth|ZEN
 24 Forest|SOM

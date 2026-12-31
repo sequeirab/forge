@@ -2,17 +2,17 @@
 Name=SOM Beginner Stampede
 Description=Big attackers every turn, and Bellowing Tanglewurm makes the green ones very hard to block. Cheap burn removes the few blockers that are left.
 [Main]
-4 Galvanic Blast|SOM
 4 Iron Myr|SOM
-3 Saberclaw Golem|SOM
-3 Perilous Myr|SOM
+4 Saberclaw Golem|SOM
+4 Perilous Myr|SOM
 1 Hoard-Smelter Dragon|SOM
+2 Flameborn Hellion|SOM
+1 Galvanic Blast|SOM
 2 Arc Trail|SOM
-1 Flameborn Hellion|SOM
 4 Lightning Bolt|M11
 4 Flame Slash|ROE
-3 Staggershock|ROE
+4 Staggershock|ROE
 2 Chandra's Outrage|M11
-3 Emrakul's Hatcher|ROE
-2 Fire Servant|M11
+2 Emrakul's Hatcher|ROE
+2 Cunning Sparkmage|WWK
 24 Mountain|SOM

@@ -3,16 +3,16 @@ Name=SOM Champion Steel Legion
 Description=Cheap artifact creatures attack from turn one (Memnite, Glint Hawk Idol, Snapsail Glider), and Tempered Steel makes every one of them two sizes bigger. Galvanic Blast and Journey to Nowhere clear the way.
 [Main]
 4 Tempered Steel|SOM
-3 Precursor Golem|SOM
-3 Etched Champion|SOM
-2 Wurmcoil Engine|SOM
-2 Indomitable Archangel|SOM
+4 Etched Champion|SOM
 4 Memnite|SOM
-3 Chrome Steed|SOM
+2 Precursor Golem|SOM
+2 Glint Hawk Idol|SOM
 4 Galvanic Blast|SOM
-4 Steel Overseer|M11
-3 Baneslayer Angel|M11
+4 Student of Warfare|ROE
+3 Kor Skyfisher|ZEN
+4 Baneslayer Angel|M11
 4 Journey to Nowhere|ZEN
+1 Lightning Bolt|M11
 4 Arid Mesa|ZEN
 3 Mountain|SOM
 17 Plains|SOM

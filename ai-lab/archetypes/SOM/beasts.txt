@@ -21,12 +21,12 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 
 [Amateur]
 4 Copper Myr
-4 Alpha Tyrranax
-3 Bellowing Tanglewurm
+4 Bellowing Tanglewurm
+3 Alpha Tyrranax
 3 Arrest
 2 Molder Beast
 1 Engulfing Slagwurm *
-1 Sunblast Angel
+1 Precursor Golem
 3 Llanowar Elves
 4 Journey to Nowhere
 4 Kozilek's Predator
@@ -40,8 +40,7 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 3 Arrest
 1 Molder Beast
 2 Engulfing Slagwurm *
-1 Sunblast Angel
-1 Precursor Golem
+2 Precursor Golem
 4 Llanowar Elves
 4 Journey to Nowhere
 3 Kozilek's Predator
@@ -52,54 +51,49 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 
 [Advanced]
 4 Copper Myr
-2 Alpha Tyrranax
-3 Bellowing Tanglewurm
-3 Arrest
-1 Molder Beast
+4 Precursor Golem
 2 Engulfing Slagwurm *
-2 Precursor Golem
-1 Steel Hellkite
+4 Arrest
+3 Bellowing Tanglewurm
+1 Molder Beast
 4 Llanowar Elves
 4 Journey to Nowhere
-3 Kozilek's Predator
-3 Serra Angel
-1 Pelakka Wurm
-1 Leatherback Baloth
-1 Emeria Angel
+4 Kozilek's Predator
+3 Pelakka Wurm
+2 Serra Angel
 1 Vengevine
 2 Razorverge Thicket
 
 [Expert]
 4 Copper Myr
-1 Alpha Tyrranax
-3 Bellowing Tanglewurm
-3 Arrest
+4 Precursor Golem
 2 Engulfing Slagwurm
-3 Precursor Golem
-2 Steel Hellkite
+4 Arrest
+3 Bellowing Tanglewurm
+1 Molder Beast
 4 Llanowar Elves
 4 Journey to Nowhere
-3 Kozilek's Predator
-3 Serra Angel
-1 Emeria Angel
-1 Obstinate Baloth
+4 Kozilek's Predator
+2 Obstinate Baloth
+2 Pelakka Wurm
 1 Vengevine
 1 Avenger of Zendikar *
 3 Razorverge Thicket
-3 Stirring Wildwood
+3 Sunpetal Grove
 
 [Champion]
 4 Copper Myr
-3 Bellowing Tanglewurm
-2 Engulfing Slagwurm
 4 Precursor Golem
-2 Steel Hellkite
-3 Wurmcoil Engine
+1 Engulfing Slagwurm
+4 Arrest
+2 Bellowing Tanglewurm
+1 Steel Hellkite
+2 Wurmcoil Engine
 4 Llanowar Elves
 4 Journey to Nowhere
-1 Obstinate Baloth
-3 Vengevine
+4 Vengevine
 4 Baneslayer Angel
-2 Avenger of Zendikar *
+1 Obstinate Baloth
+1 Avenger of Zendikar *
 4 Razorverge Thicket
-4 Stirring Wildwood
+4 Sunpetal Grove

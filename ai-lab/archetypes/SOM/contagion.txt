@@ -8,15 +8,15 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 [Beginner]
 1 Contagion Engine *
 2 Contagion Clasp
-4 Silver Myr
-3 Sky-Eel School
 4 Perilous Myr
+4 Sky-Eel School
+3 Snapsail Glider
 4 Lumengrid Drake
 4 Narcolepsy
-3 Into the Roil
+4 Welkin Tern
 4 Sea Gate Oracle
-3 Welkin Tern
-2 Sky Ruin Drake
+3 Frostwind Invoker
+1 Sky Ruin Drake
 2 Mind Control
 
 [Amateur]
@@ -72,17 +72,17 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 [Expert]
 4 Skinrender
 4 Grasp of Darkness
-2 Necrogen Scudder
+3 Necrogen Scudder
 2 Contagion Clasp
 3 Carnifex Demon
-2 Steel Hellkite
+1 Steel Hellkite
 1 Wurmcoil Engine *
 4 Vampire Nighthawk
-3 Doom Blade
+2 Doom Blade
 3 Mind Control
-2 Sea Gate Oracle
-3 Consuming Vapors
-1 Domestication
+1 Sea Gate Oracle
+4 Consuming Vapors
+2 Domestication
 1 Drana, Kalastria Bloodchief
 1 Grave Titan
 3 Darkslick Shores

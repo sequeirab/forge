@@ -2,18 +2,19 @@
 Name=SOM Champion Stampede
 Description=Big attackers every turn, and Bellowing Tanglewurm makes the green ones very hard to block. Cheap burn removes the few blockers that are left.
 [Main]
-4 Bellowing Tanglewurm|SOM
-4 Precursor Golem|SOM
-1 Engulfing Slagwurm|SOM
-2 Steel Hellkite|SOM
-3 Wurmcoil Engine|SOM
 4 Copper Myr|SOM
-3 Kozilek's Predator|ROE
-4 Flame Slash|ROE
+4 Precursor Golem|SOM
+4 Galvanic Blast|SOM
+3 Wurmcoil Engine|SOM
+2 Bellowing Tanglewurm|SOM
+1 Engulfing Slagwurm|SOM
 4 Llanowar Elves|M11
-3 Vengevine|ROE
-4 Inferno Titan|M11
+2 Flame Slash|ROE
+4 Lightning Bolt|M11
+4 Vengevine|ROE
+3 Inferno Titan|M11
+1 Obstinate Baloth|M11
 4 Copperline Gorge|SOM
 4 Rootbound Crag|M11
-5 Mountain|SOM
-11 Forest|SOM
+7 Mountain|SOM
+9 Forest|SOM

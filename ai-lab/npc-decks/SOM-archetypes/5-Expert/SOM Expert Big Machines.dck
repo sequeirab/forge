@@ -3,19 +3,19 @@ Name=SOM Expert Big Machines
 Description=Mana Myr and Elves pay for huge artifact creatures: three Golems for five mana, a Dragon that wipes the board for six. Mind Control takes whatever could stop them.
 [Main]
 4 Copper Myr|SOM
-1 Alpha Tyrranax|SOM
 4 Precursor Golem|SOM
-3 Steel Hellkite|SOM
-3 Bellowing Tanglewurm|SOM
-2 Contagion Clasp|SOM
+2 Steel Hellkite|SOM
+2 Bellowing Tanglewurm|SOM
+3 Contagion Clasp|SOM
+2 Engulfing Slagwurm|SOM
 1 Wurmcoil Engine|SOM
-3 Mind Control|M11
-3 Sea Gate Oracle|ROE
-2 Sphinx of Jwar Isle|ZEN
-4 Kozilek's Predator|ROE
 4 Llanowar Elves|M11
-1 Domestication|ROE
+4 Kozilek's Predator|ROE
+4 Mind Control|M11
+3 Domestication|ROE
 1 Frost Titan|M11
+1 Sphinx of Jwar Isle|ZEN
+1 Pelakka Wurm|ROE
 3 Misty Rainforest|ZEN
-10 Forest|SOM
-11 Island|SOM
+11 Forest|SOM
+10 Island|SOM

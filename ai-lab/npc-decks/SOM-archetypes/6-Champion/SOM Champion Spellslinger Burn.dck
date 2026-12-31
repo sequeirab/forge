@@ -3,18 +3,15 @@ Name=SOM Champion Spellslinger Burn
 Description=Burn away every early creature (Arc Trail and Staggershock take two each), let Mind Control handle the big ones, and finish with a few hard hitters or the last Lightning Bolts to the face.
 [Main]
 4 Galvanic Blast|SOM
-1 Arc Trail|SOM
-2 Contagion Clasp|SOM
 4 Precursor Golem|SOM
-3 Steel Hellkite|SOM
-2 Wurmcoil Engine|SOM
-2 Koth of the Hammer|SOM
+3 Perilous Myr|SOM
+3 Wurmcoil Engine|SOM
+4 Argent Sphinx|SOM
 4 Lightning Bolt|M11
-3 Staggershock|ROE
+2 Staggershock|ROE
 4 Flame Slash|ROE
-1 Sea Gate Oracle|ROE
-2 Mind Control|M11
+4 Mind Control|M11
 4 Inferno Titan|M11
 4 Scalding Tarn|ZEN
-3 Island|SOM
-17 Mountain|SOM
+8 Island|SOM
+12 Mountain|SOM

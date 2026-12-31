@@ -68,16 +68,15 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 [Expert]
 4 Grasp of Darkness
 4 Skinrender
-3 Galvanic Blast
-2 Bleak Coven Vampires
-1 Arc Trail
+4 Galvanic Blast
+3 Bleak Coven Vampires
 2 Contagion Clasp
-2 Steel Hellkite
+1 Steel Hellkite
 4 Vampire Nighthawk
-1 Arrogant Bloodlord
-4 Gatekeeper of Malakir
+3 Gatekeeper of Malakir
 4 Drana, Kalastria Bloodchief
-3 Kalastria Highborn
+4 Kalastria Highborn
+1 Vendetta
 2 Nirkana Revenant *
 3 Blackcleave Cliffs
 3 Dragonskull Summit
@@ -87,12 +86,13 @@ Lands: 24 | 24 | 24 | 22 | 18 | 16
 4 Skinrender
 4 Galvanic Blast
 2 Contagion Clasp
-2 Steel Hellkite
 2 Wurmcoil Engine
+2 Bleak Coven Vampires
 4 Vampire Nighthawk
-4 Gatekeeper of Malakir
-3 Drana, Kalastria Bloodchief
+2 Gatekeeper of Malakir
+4 Drana, Kalastria Bloodchief
 4 Kalastria Highborn
-3 Nirkana Revenant *
+2 Nirkana Revenant *
+2 Bloodghast
 4 Blackcleave Cliffs
 4 Dragonskull Summit

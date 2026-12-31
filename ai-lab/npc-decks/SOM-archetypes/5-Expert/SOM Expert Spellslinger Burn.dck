@@ -3,19 +3,17 @@ Name=SOM Expert Spellslinger Burn
 Description=Burn away every early creature (Arc Trail and Staggershock take two each), let Mind Control handle the big ones, and finish with a few hard hitters or the last Lightning Bolts to the face.
 [Main]
 4 Galvanic Blast|SOM
-2 Arc Trail|SOM
-2 Perilous Myr|SOM
-2 Contagion Clasp|SOM
 4 Precursor Golem|SOM
+3 Perilous Myr|SOM
+2 Contagion Clasp|SOM
+3 Argent Sphinx|SOM
 2 Steel Hellkite|SOM
-2 Argent Sphinx|SOM
 4 Lightning Bolt|M11
 3 Staggershock|ROE
 4 Flame Slash|ROE
-2 Sea Gate Oracle|ROE
-2 Mind Control|M11
-1 Conquering Manticore|ROE
+4 Mind Control|M11
 2 Inferno Titan|M11
+1 Sea Gate Oracle|ROE
 3 Scalding Tarn|ZEN
-6 Island|SOM
-15 Mountain|SOM
+9 Island|SOM
+12 Mountain|SOM
