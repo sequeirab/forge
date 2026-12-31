@@ -207,6 +207,12 @@ The fourth stage, 60 more decks (`ai-lab/npc-decks/ROE-archetypes/`), with the W
 69.5 / 67 / 62.8 / 61.8 / 68.3% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
 `ai-lab/archetypes/ROE/README.md`.
 
+## Scars of Mirrodin + Rise of the Eldrazi + Worldwake + Zendikar + M11 levels
+
+The fifth stage, 60 more decks (`ai-lab/npc-decks/SOM-archetypes/`), with the Rise of the Eldrazi AI settings. Its ladder is
+67.8 / 64 / 63.5 / 64.2 / 63.5% from Amateur over Beginner to Champion over Expert. Roster, ratings and tuning notes:
+`ai-lab/archetypes/SOM/README.md`.
+
 ## Cards Forge's AI refuses to play
 
 Forge drops every card marked `AI:RemoveDeck:All` from its AI's options, so an NPC never casts one: it is a dead

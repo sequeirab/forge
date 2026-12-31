@@ -1,7 +1,9 @@
 # Scars of Mirrodin stage: plan
 
 Fifth stage, after M11, Zendikar, Worldwake and Rise of the Eldrazi. Same process as `ai-lab/archetypes/ROE/`.
-Status: roster approved 2026-12-30 (Grave Robbers stays, no Infect); decks being built.
+Status: roster approved 2026-12-30 (Grave Robbers stays, no Infect); finished 2026-12-31, results in
+`README.md`. The decks came out about as strong as the Rise of the Eldrazi ones (48-55% against them), at the low end of the
+50-58% goal or just below it.
 
 ## Decisions (approved)
 
